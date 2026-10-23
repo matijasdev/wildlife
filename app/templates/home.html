@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-background">
+        <img
+            src="/static/images/species/red_panda_background.jpg"
+            alt="Red Panda"
+        >
+    </div>
+
+    <div class="hero-content">
+
+        <h1>
+            Compare.
+            <br>
+            <span>Guess.</span>
+            <br>
+            Protect.
+        </h1>
+
+        <p>
+            Compare two animal species and guess which one is more endangered.
+            Learn about wildlife while you play.
+        </p>
+
+        <div class="hero-actions{{ ' hero-actions-compact' if session.user_id else '' }}">
+
+            <div class="hero-action-buttons">
+
+                <a href="/game" class="primary-button">
+                    Play Now
+                </a>
+
+                {% if not session.user_id %}
+
+                <form method="POST" action="{{ url_for('auth.demo_login') }}" class="hero-demo-form">
+
+                    <input
+                        type="hidden"
+                        name="csrf_token"
+                        value="{{ csrf_token() }}"
+                    >
+
+                    <button
+                        type="submit"
+                        class="secondary-button"
+                        title="Try the game instantly with a private demo account"
+                    >
+                        Try Demo
+                    </button>
+
+                </form>
+
+                {% endif %}
+
+                <a href="/how-to-play" class="secondary-button">
+                    How to play
+                </a>
+
+            </div>
+
+            <a href="/daily" class="daily-card">
+                <div>
+                    <h2>Daily Challenge</h2>
+                    <p>One new wildlife challenge every day.</p>
+                </div>
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

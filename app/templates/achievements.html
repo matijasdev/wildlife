@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="page page-wide achievements-page">
+
+    <div class="page-head">
+
+        <span class="eyebrow">
+            Progress tracks
+        </span>
+
+        <h1>
+            Achievements
+        </h1>
+
+        <p>
+            {{ achievements.complete }} of {{ achievements.total }} tracks
+            complete. Achievements show how close you are to the next goal;
+            badges are the trophies you unlock along the way. Completed
+            achievements also award a field-journal sticker, while finishing
+            a biome unlocks every sticker in that biome.
+        </p>
+
+    </div>
+
+
+    <div class="collection-progress">
+
+        <div class="collection-progress-head">
+
+            <span>
+                Achievement progress
+            </span>
+
+            <strong>
+                {{ achievements.complete }} / {{ achievements.total }}
+            </strong>
+
+        </div>
+
+        <div class="collection-progress-bar" aria-hidden="true">
+            <span style="width: {{ achievements.percent }}%;"></span>
+        </div>
+
+    </div>
+
+
+    <div class="badges-toolbar">
+
+        <a href="/progress" class="card-button">
+            Back to journey
+        </a>
+
+        <a href="/badges" class="card-button">
+            View all badges
+        </a>
+
+    </div>
+
+
+    {% for category in achievements.categories %}
+
+    <section class="achievement-category">
+
+        <div class="badge-category-head">
+
+            <h2 class="section-title">
+                {{ category.name }}
+            </h2>
+
+            <span class="badge-category-count">
+                {{ category.complete }} / {{ category.total }}
+            </span>
+
+        </div>
+
+        <div class="achievement-grid">
+
+            {% for track in category.tracks %}
+
+            <article id="{{ track.anchor }}" class="achievement-card {{ 'complete' if track.complete }}">
+
+                <div class="achievement-top">
+
+                    <strong class="achievement-title">
+                        {{ track.title }}
+                    </strong>
+
+                    <span class="achievement-value">
+                        {% if track.unit == '%' %}
+                        {{ track.current }}% / {{ track.target }}%
+                        {% else %}
+                        {{ track.current }} / {{ track.target }}
+                        {% endif %}
+                    </span>
+
+                </div>
+
+                <p class="achievement-description">
+                    {{ track.description }}
+                </p>
+
+                <div class="achievement-bar" aria-hidden="true">
+                    <span style="width: {{ track.percent }}%;"></span>
+                </div>
+
+                <div class="achievement-milestones">
+                    {% for milestone in track.milestones %}
+                    <span class="{{ 'reached' if milestone.reached else '' }}{{ ' next' if milestone.next else '' }}">
+                        {{ milestone.value }}
+                    </span>
+                    {% endfor %}
+                </div>
+
+                <div class="achievement-meta">
+
+                    {% if track.complete %}
+
+                    <span class="achievement-done">
+                        Complete
+                    </span>
+
+                    {% else %}
+
+                    <span>
+                        Next: {{ track.next_label }}
+                    </span>
+
+                    <span>
+                        {{ track.remaining }} to go
+                    </span>
+
+                    {% endif %}
+
+                </div>
+
+            </article>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

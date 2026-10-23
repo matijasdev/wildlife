@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="page page-wide">
+
+    <div class="page-head">
+
+        <span class="eyebrow">
+            Collection
+        </span>
+
+        <h1>
+            All badges
+        </h1>
+
+        <p>
+            {{ earned }} of {{ total }} badges unlocked. Every badge is
+            grouped by the part of the game it celebrates.
+        </p>
+
+    </div>
+
+
+    <div class="collection-progress">
+
+        <div class="collection-progress-head">
+
+            <span>
+                Collection progress
+            </span>
+
+            <strong>
+                {{ earned }} / {{ total }}
+            </strong>
+
+        </div>
+
+        <div class="collection-progress-bar" aria-hidden="true">
+            <span style="width: {{ percent }}%;"></span>
+        </div>
+
+    </div>
+
+
+    <div class="badges-toolbar">
+
+        <a href="/progress" class="card-button">
+            Back to journey
+        </a>
+
+        <a href="/achievements" class="card-button">
+            View achievements
+        </a>
+
+    </div>
+
+
+    {% for category in categories %}
+
+    <section class="badge-category">
+
+        <div class="badge-category-head">
+
+            <h2 class="section-title">
+                {{ category.name }}
+            </h2>
+
+            <span class="badge-category-count">
+                {{ category.earned }} / {{ category.total }}
+            </span>
+
+        </div>
+
+        <div class="badge-grid">
+
+            {% for badge in category.badges %}
+
+            <div id="badge-{{ badge.name|lower|replace(' ', '-') }}" class="badge-tile {{ 'unlocked' if badge.earned else 'locked' }}{{ ' is-new-badge' if badge.name in new_badge_names else '' }}">
+
+                {% if badge.name in new_badge_names %}
+                <span class="badge-new-tag">
+                    New
+                </span>
+                {% endif %}
+
+                <span class="badge-icon">
+                    {{ badge.icon }}
+                </span>
+
+                <div>
+
+                    <strong>
+                        {{ badge.name }}
+                    </strong>
+
+                    <p>
+                        {{ badge.description }}
+                    </p>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+    {% endfor %}
+
+</div>
+
+
+{% endblock %}

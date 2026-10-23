@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="page tasks-page">
+
+    <div class="page-head">
+
+        <span class="eyebrow">
+            Quest board
+        </span>
+
+        <h1>
+            Daily and weekly tasks
+        </h1>
+
+        <p>
+            Daily and weekly tasks are optional bonuses on top of your normal
+            score. Complete them while you play; rewards are paid
+            automatically in the final hour, and anything still unclaimed
+            settles when the period ends.
+        </p>
+
+    </div>
+
+
+    {% if task_flash %}
+    <div class="info-card task-flash">
+        {{ task_flash }}
+    </div>
+    {% endif %}
+
+
+    <div class="tasks-layout">
+
+        <div class="info-card tasks-card">
+
+            <span class="card-title">Daily tasks</span>
+
+            <p class="tasks-progress">
+                {{ tasks.daily_done }}/{{ tasks.daily_total }} complete today
+            </p>
+
+            {% for task in tasks.daily %}
+
+            <div class="task-row{{ ' is-complete' if task.complete }}">
+
+                <div class="task-head">
+
+                    <span class="task-label">{{ task.label }}</span>
+
+                    <span class="task-value">
+                        {{ task.value }}/{{ task.target }}
+                    </span>
+
+                </div>
+
+                <div class="task-bar">
+                    <span style="width: {{ task.percent }}%"></span>
+                </div>
+
+                {% if task.complete %}
+
+                    {% if task.claimed %}
+
+                    <span class="task-claimed">Claimed</span>
+
+                    {% else %}
+
+                    <form method="POST" action="/tasks/claim">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <input type="hidden" name="task_key" value="{{ task.key }}">
+                        <input type="hidden" name="next" value="/tasks">
+                        <button type="submit" class="task-claim">
+                            Claim +{{ task.reward }} XP
+                        </button>
+                    </form>
+
+                    {% endif %}
+
+                {% endif %}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+
+        <div class="info-card tasks-card">
+
+            <span class="card-title">Weekly tasks</span>
+
+            <p class="tasks-progress">
+                {{ tasks.weekly_done }}/{{ tasks.weekly_total }} complete this week
+            </p>
+
+            {% for task in tasks.weekly %}
+
+            <div class="task-row{{ ' is-complete' if task.complete }}">
+
+                <div class="task-head">
+
+                    <span class="task-label">{{ task.label }}</span>
+
+                    <span class="task-value">
+                        {{ task.value }}/{{ task.target }}
+                    </span>
+
+                </div>
+
+                <div class="task-bar">
+                    <span style="width: {{ task.percent }}%"></span>
+                </div>
+
+                {% if task.complete %}
+
+                    {% if task.claimed %}
+
+                    <span class="task-claimed">Claimed</span>
+
+                    {% else %}
+
+                    <form method="POST" action="/tasks/claim">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <input type="hidden" name="task_key" value="{{ task.key }}">
+                        <input type="hidden" name="next" value="/tasks">
+                        <button type="submit" class="task-claim">
+                            Claim +{{ task.reward }} XP
+                        </button>
+                    </form>
+
+                    {% endif %}
+
+                {% endif %}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+
+        <div class="info-card tasks-help">
+
+            <span class="card-title">How resets work</span>
+
+            <p>
+                Daily tasks reset at midnight and weekly tasks reset on
+                Monday. Completed tasks are paid automatically in the final
+                hour of the period, and anything still unclaimed is settled
+                when that period ends.
+            </p>
+
+            <p>
+                Daily streak bonuses are automatic: 3 days +20 XP,
+                7 days +50 XP, 14 days +100 XP, 30 days +200 XP,
+                60 days +400 XP, 100 days +750 XP.
+            </p>
+
+            <a class="tracker-link" href="/game">
+                Back to the game →
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

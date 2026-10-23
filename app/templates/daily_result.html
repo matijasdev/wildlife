@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+{% from "_result_card.html" import result_card, new_sticker_notice %}
+
+{% block content %}
+
+<div class="result-page">
+
+    <div class="result-header">
+
+        <div class="result-header-copy">
+
+            {% if correct_answer %}
+
+                <span class="result-label success">
+                    Correct answer
+                </span>
+
+                <h1>
+                    Nice choice.
+                </h1>
+
+                <p>
+                    You got today's challenge right.
+                </p>
+
+            {% else %}
+
+                <span class="result-label incorrect">
+                    Not quite
+                </span>
+
+                <h1>
+                    Keep learning.
+                </h1>
+
+                <p>
+                    The more endangered species was {{ correct.name }}.
+                </p>
+
+            {% endif %}
+
+            <p>
+                <span class="daily-flame-icon" aria-hidden="true">🔥</span> Daily streak: {{ daily_streak }}
+            </p>
+
+            {% if streak_reward %}
+
+            <p class="daily-streak-reward">
+                🎁 {{ streak_reward.days }}-day streak bonus:
+                +{{ streak_reward.xp }} XP
+            </p>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+    {% if new_stickers %}
+    <div class="notification-stack" aria-live="polite">
+        {{ new_sticker_notice(new_stickers) }}
+    </div>
+    {% endif %}
+
+
+    <div class="result-comparison">
+
+        {{ result_card(first, correct, chosen) }}
+
+
+        <div class="result-divider">
+            <span>VS</span>
+        </div>
+
+
+        {{ result_card(second, correct, chosen) }}
+
+    </div>
+
+
+    <section class="result-info result-info-daily">
+
+        <div class="result-description">
+
+            <span class="result-small-label">
+                {{ icon('info', 14) }} About {{ first.name }}
+            </span>
+
+            <p>
+                {{ first.description }}
+            </p>
+
+        </div>
+
+
+        <div class="result-info-gap" aria-hidden="true"></div>
+
+
+        <div class="result-description">
+
+            <span class="result-small-label">
+                {{ icon('info', 14) }} About {{ second.name }}
+            </span>
+
+            <p>
+                {{ second.description }}
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <div class="result-buttons daily-result-buttons">
+
+        <a href="/game">
+            Play normal game
+        </a>
+
+        <a href="/daily/calendar">
+            Daily calendar
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

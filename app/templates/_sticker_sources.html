@@ -1,0 +1,94 @@
+{% macro sticker_sources(sources, compact=False) %}
+
+{% if sources %}
+
+{% if compact %}
+
+<div class="journal-source-strip">
+
+    <span class="journal-source-heading">
+        Sticker sources
+    </span>
+
+    <div class="journal-source-chips">
+
+        {% for source in sources %}
+
+        <a class="journal-source-chip" href="{{ source.url }}">
+
+            <span class="journal-source-chip-type">
+                {{ source.category ~ ' achievement' if source.type == 'achievement' else 'Biome' }}
+            </span>
+
+            <strong>{{ source.title }}</strong>
+
+            <span class="journal-source-chip-progress">
+                {% if source.unit == '%' %}
+                {{ source.current }}% / {{ source.target }}%{% if source.complete %} · Complete{% endif %}
+                {% else %}
+                {{ source.current }} / {{ source.target }} {{ source.unit }}{% if source.complete %} · Complete{% endif %}
+                {% endif %}
+            </span>
+
+        </a>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% else %}
+
+<div class="sticker-source-block">
+
+    <span class="sticker-source-heading">
+        Sticker sources
+    </span>
+
+    <ul class="sticker-source-list">
+
+        {% for source in sources %}
+
+        <li>
+
+            <a href="{{ source.url }}">
+
+                <span class="sticker-source-type">
+                    {{ source.category ~ ' achievement' if source.type == 'achievement' else 'Biome' }}
+                </span>
+
+                <strong>{{ source.title }}</strong>
+
+                <span class="sticker-source-progress">
+                    {% if source.unit == '%' %}
+                    {{ source.current }}% / {{ source.target }}%
+                    {% else %}
+                    {{ source.current }} / {{ source.target }} {{ source.unit }}
+                    {% endif %}
+                </span>
+
+            </a>
+
+            {% if source.complete %}
+            <em class="sticker-source-complete">
+                Complete
+            </em>
+            {% endif %}
+
+        </li>
+
+        {% endfor %}
+
+    </ul>
+
+</div>
+
+{% endif %}
+
+{% endif %}
+
+{% endmacro %}
+
+
+

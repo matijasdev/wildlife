@@ -1,0 +1,100 @@
+{% macro result_card(card, correct, chosen=None) %}
+
+<a
+    class="result-animal {{ 'correct-animal' if card.id == correct.id else 'incorrect-animal loser-animal' }}{{ ' chosen-animal' if chosen and card.id == chosen.id else '' }}"
+    href="/species/{{ card.id }}"
+>
+
+    <div class="result-animal-image">
+
+        <img
+            src="/static/images/species/{{ card.image }}?v={{ species_image_version }}"
+            alt="{{ card.name }}"
+        >
+
+        {% if card.id == correct.id %}
+
+        <span class="result-answer-badge success">
+            ✓ Correct answer
+        </span>
+
+        {% else %}
+
+        <span class="result-answer-badge incorrect">
+            ✗ Wrong answer
+        </span>
+
+        {% endif %}
+
+        <div class="result-animal-content">
+
+            <div class="result-animal-info">
+
+                <h2>
+                    {{ card.name }}
+                </h2>
+
+                <p class="scientific-name">
+                    {{ card.scientific_name }}
+                </p>
+
+                <span class="status {{ card.status|lower }}">
+                    {{ card.status }}
+                </span>
+
+                <span class="result-verdict {{ 'winner' if card.id == correct.id else 'loser' }}">
+                    {{ 'More endangered' if card.id == correct.id else 'Less endangered' }}
+                </span>
+
+            </div>
+
+            <span class="result-learn-cue">
+                Learn more →
+            </span>
+
+        </div>
+
+    </div>
+
+</a>
+
+{% endmacro %}
+
+
+{% macro new_sticker_notice(stickers) %}
+
+{% if stickers %}
+
+{% set first = stickers[0] %}
+{% set more = stickers|length - 1 %}
+
+<a
+    class="new-sticker-toast"
+    href="{{ '/profile/journal' if stickers|length > 1 else '/profile/journal/' ~ first.id }}"
+    aria-live="polite"
+>
+    <span class="new-sticker-toast-photo">
+        <img
+            src="/static/images/species/{{ first.image }}?v={{ species_image_version }}"
+            alt=""
+        >
+    </span>
+
+    <span class="new-sticker-toast-copy">
+        <strong>
+            {{ 'Sticker unlocked' if stickers|length == 1 else stickers|length ~ ' stickers unlocked' }}
+        </strong>
+
+        <span>
+            {{ first.name }}{% if more %} + {{ more }} more{% endif %}
+        </span>
+    </span>
+
+    <span class="status {{ first.status|lower }}">
+        {{ first.status }}
+    </span>
+</a>
+
+{% endif %}
+
+{% endmacro %}

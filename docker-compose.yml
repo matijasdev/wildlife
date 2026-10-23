@@ -1,0 +1,38 @@
+services:
+
+  database:
+
+    image: postgres:16
+
+    environment:
+
+      POSTGRES_DB: wildlife_compare
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d wildlife_compare"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+    ports:
+      - "5432:5432"
+
+
+  app:
+
+    build: .
+
+    depends_on:
+
+      database:
+        condition: service_healthy
+
+    environment:
+
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@database:5432/wildlife_compare
+      SECRET_KEY: change-this-before-deploying
+
+    ports:
+      - "8000:8000"

@@ -1,0 +1,366 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+{% from "_sticker_sources.html" import sticker_sources as render_sticker_sources %}
+
+
+{% block content %}
+
+
+<div class="species-page">
+
+
+<a href="/species" class="back-link">
+    <span class="back-arrow" aria-hidden="true">←</span>
+    <span>Back</span>
+</a>
+
+
+<div class="species-header">
+
+
+<img
+src="/static/images/species/{{ animal.image }}?v={{ species_image_version }}"
+alt="{{ animal.name }}"
+>
+
+
+<div class="species-header-body">
+
+
+<span class="status {{ animal.status|lower }}">
+
+{{ status_info.name }}
+
+</span>
+
+
+<h1>
+{{ animal.name }}
+</h1>
+
+
+<h3>
+{{ animal.scientific_name }}
+</h3>
+
+
+<p class="species-lead">
+{{ animal.description }}
+</p>
+
+
+</div>
+
+
+{% if range_markers %}
+
+<div class="species-range">
+
+<div class="range-map">
+
+<svg
+class="range-map-overlay"
+viewBox="0 0 360 180"
+preserveAspectRatio="none"
+role="img"
+aria-label="Approximate distribution of {{ animal.name }}"
+>
+
+<g class="range-markers">
+
+{% for point in range_markers %}
+
+<g class="range-marker" style="--ping-delay:-{{ ((loop.index0 % 6) * 0.25)|round(2) }}s">
+
+<circle
+class="range-point-ring"
+cx="{{ point.x }}"
+cy="{{ point.y }}"
+r="5"
+></circle>
+
+<circle
+class="range-point-dot"
+cx="{{ point.x }}"
+cy="{{ point.y }}"
+r="2.6"
+></circle>
+
+</g>
+
+{% endfor %}
+
+</g>
+
+<g class="range-points">
+
+{% for point in range_markers %}
+
+{% set tip_w = (point.label|length) * 3.9 + 10 %}
+{% set tip_cx = [[point.x, tip_w / 2 + 2]|max, 358 - tip_w / 2]|min %}
+{% set tip_top = point.y - 22 %}
+{% set tip_y = tip_top if tip_top >= 2 else point.y + 8 %}
+
+<g class="range-point">
+
+<circle
+class="range-point-hit"
+cx="{{ point.x }}"
+cy="{{ point.y }}"
+r="6.5"
+></circle>
+
+<circle
+class="range-point-hover-ring"
+cx="{{ point.x }}"
+cy="{{ point.y }}"
+r="5"
+></circle>
+
+<circle
+class="range-point-hover-dot"
+cx="{{ point.x }}"
+cy="{{ point.y }}"
+r="2.6"
+></circle>
+
+<g class="range-tip">
+
+<rect
+class="range-tip-box"
+x="{{ tip_cx - tip_w / 2 }}"
+y="{{ tip_y }}"
+width="{{ tip_w }}"
+height="15"
+rx="3"
+></rect>
+
+<text
+class="range-tip-text"
+x="{{ tip_cx }}"
+y="{{ tip_y + 10 }}"
+text-anchor="middle"
+>{{ point.label }}</text>
+
+</g>
+
+</g>
+
+{% endfor %}
+
+</g>
+
+</svg>
+
+</div>
+
+</div>
+
+{% endif %}
+
+
+</div>
+
+
+
+<div class="species-facts">
+
+
+<div class="species-fact">
+
+<span>
+Region
+</span>
+
+<strong>
+{{ animal.region }}
+</strong>
+
+</div>
+
+
+<div class="species-fact">
+
+<span>
+Habitat
+</span>
+
+<strong>
+{{ animal.habitat }}
+</strong>
+
+</div>
+
+
+<div class="species-fact">
+
+<span>
+Classification
+</span>
+
+<strong>
+{{ animal.classification }}
+</strong>
+
+</div>
+
+
+</div>
+
+
+
+{% if animal.diet %}
+
+<div class="species-facts species-profile">
+
+
+<div class="species-fact">
+
+<span>
+Diet
+</span>
+
+<strong>
+{{ animal.diet }}
+</strong>
+
+</div>
+
+
+<div class="species-fact">
+
+<span>
+Lifespan
+</span>
+
+<strong>
+{{ animal.lifespan }}
+</strong>
+
+</div>
+
+
+<div class="species-fact">
+
+<span>
+Size
+</span>
+
+<strong>
+{{ animal.size }}
+</strong>
+
+</div>
+
+
+</div>
+
+{% endif %}
+
+
+
+<section class="info-card journal-cta{{ ' is-locked' if not sticker_collected else '' }}">
+
+<div class="journal-cta-head">
+
+<h2>
+    {% if sticker_collected %}
+    {{ icon('award', 18) }}
+    {% else %}
+    {{ icon('lock', 18) }}
+    {% endif %}
+    Field journal
+</h2>
+
+</div>
+
+<div class="journal-cta-body{{ ' is-single' if sticker_collected or not sticker_sources else '' }}">
+
+<div class="journal-cta-copy">
+
+{% if sticker_collected %}
+
+<p>
+    You've collected this species' sticker. Open its journal entry for the
+    conservation story and deeper field notes.
+</p>
+
+<a href="/profile/journal/{{ animal.id }}" class="card-button">
+    Open journal entry →
+</a>
+
+{% else %}
+
+{% set achievement_sources = sticker_sources|selectattr('type', 'equalto', 'achievement')|list %}
+
+<p>
+    {% if achievement_sources %}
+    Complete one of the achievements to collect its sticker and unlock its
+    journal entry.
+    {% else %}
+    Complete the biome goal to collect its sticker and unlock its journal
+    entry.
+    {% endif %}
+</p>
+
+{% if achievement_sources|length > 1 %}
+
+<a href="/achievements" class="card-button sticker-unlock-button">
+    <span>View achievement options</span>
+    <span aria-hidden="true">→</span>
+</a>
+
+{% elif sticker_sources %}
+
+{% set first_source = sticker_sources[0] %}
+
+<a href="{{ first_source.url }}" class="card-button sticker-unlock-button">
+    <span>
+        View {{ 'this achievement' if first_source.type == 'achievement' else 'biome progress' }}
+    </span>
+    <span aria-hidden="true">→</span>
+</a>
+
+{% else %}
+
+<a href="/achievements" class="card-button sticker-unlock-button">
+    <span>View achievements</span>
+    <span aria-hidden="true">→</span>
+</a>
+
+{% endif %}
+
+{% endif %}
+
+</div>
+
+{% if not sticker_collected and sticker_sources %}
+<div class="journal-cta-source-cards">
+
+    <span class="journal-cta-source-label">
+        Sticker sources
+    </span>
+
+    {{ render_sticker_sources(sticker_sources, true) }}
+
+</div>
+{% endif %}
+
+</div>
+
+</section>
+
+
+<div class="result-buttons">
+
+<a href="/game">
+Play again
+</a>
+
+</div>
+
+</div>
+
+
+{% endblock %}

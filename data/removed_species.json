@@ -1,0 +1,260 @@
+{
+  "note": "Removed from the game roster (as a species-level entry it ranks Least Concern, which no longer fits the game). Kept for reference; image is app/static/images/species/gobi_bear.jpg.",
+  "species": {
+    "id": 13,
+    "name": "Gobi Bear",
+    "scientific_name": "Ursus arctos gobiensis",
+    "status": "LC",
+    "biome": "Desert",
+    "image": "gobi_bear.jpg",
+    "description": "A highly endangered brown bear population living in Mongolia's Gobi Desert.",
+    "threats": "Very small population size, limited food, drought, and climate change.",
+    "habitat": "Gobi desert mountains and oases.",
+    "conservation": "Monitoring, supplementary food programs, and habitat protection.",
+    "population": "Fewer than 40 individuals are estimated to remain.",
+    "region": "Mongolia",
+    "fun_fact": "The Gobi bear is one of the world's rarest bear populations."
+  },
+  "locations": [
+    {
+      "species_id": 13,
+      "label": "Gobi Desert",
+      "lat": 43.0,
+      "lng": 100.0
+    }
+  ],
+  "removed_roster": [
+    {
+      "id": 8,
+      "name": "Blue Whale",
+      "scientific_name": "Balaenoptera musculus",
+      "status": "NT",
+      "biome": "Ocean",
+      "image": "blue_whale.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Vaquita",
+      "scientific_name": "Phocoena sinus",
+      "status": "CR",
+      "biome": "Ocean",
+      "image": "vaquita.jpg"
+    },
+    {
+      "id": 19,
+      "name": "European Eel",
+      "scientific_name": "Anguilla anguilla",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "european_eel.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Sperm Whale",
+      "scientific_name": "Physeter macrocephalus",
+      "status": "VU",
+      "biome": "Ocean",
+      "image": "physeter_macrocephalus.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Dugong",
+      "scientific_name": "Dugong dugon",
+      "status": "VU",
+      "biome": "Ocean",
+      "image": "dugong_dugon.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Ganges River Dolphin",
+      "scientific_name": "Platanista gangetica",
+      "status": "EN",
+      "biome": "Freshwater",
+      "image": "platanista_gangetica.jpg"
+    },
+    {
+      "id": 54,
+      "name": "Fin Whale",
+      "scientific_name": "Balaenoptera physalus",
+      "status": "LC",
+      "biome": "Ocean",
+      "image": "balaenoptera_physalus.jpg"
+    },
+    {
+      "id": 55,
+      "name": "North Atlantic Right Whale",
+      "scientific_name": "Eubalaena glacialis",
+      "status": "CR",
+      "biome": "Ocean",
+      "image": "eubalaena_glacialis.jpg"
+    },
+    {
+      "id": 56,
+      "name": "Giant Manta Ray",
+      "scientific_name": "Mobula birostris",
+      "status": "EN",
+      "biome": "Ocean",
+      "image": "mobula_birostris.jpg"
+    },
+    {
+      "id": 62,
+      "name": "Amazon River Dolphin",
+      "scientific_name": "Inia geoffrensis",
+      "status": "EN",
+      "biome": "Freshwater",
+      "image": "inia_geoffrensis.jpg"
+    },
+    {
+      "id": 91,
+      "name": "Hector's Dolphin",
+      "scientific_name": "Cephalorhynchus hectori",
+      "status": "EN",
+      "biome": "Coastal",
+      "image": "cephalorhynchus_hectori.jpg"
+    },
+    {
+      "id": 92,
+      "name": "Irrawaddy Dolphin",
+      "scientific_name": "Orcaella brevirostris",
+      "status": "EN",
+      "biome": "Freshwater",
+      "image": "orcaella_brevirostris.jpg"
+    },
+    {
+      "id": 93,
+      "name": "Largetooth Sawfish",
+      "scientific_name": "Pristis pristis",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "pristis_pristis.jpg"
+    },
+    {
+      "id": 109,
+      "name": "Porbeagle",
+      "scientific_name": "Lamna nasus",
+      "status": "VU",
+      "biome": "Ocean",
+      "image": "lamna_nasus.jpg"
+    },
+    {
+      "id": 111,
+      "name": "Shortfin Mako",
+      "scientific_name": "Isurus oxyrinchus",
+      "status": "EN",
+      "biome": "Ocean",
+      "image": "isurus_oxyrinchus.jpg"
+    },
+    {
+      "id": 112,
+      "name": "Oceanic Whitetip Shark",
+      "scientific_name": "Carcharhinus longimanus",
+      "status": "CR",
+      "biome": "Ocean",
+      "image": "carcharhinus_longimanus.jpg"
+    },
+    {
+      "id": 113,
+      "name": "Spinetail Devil Ray",
+      "scientific_name": "Mobula mobular",
+      "status": "CR",
+      "biome": "Ocean",
+      "image": "mobula_mobular.jpg"
+    },
+    {
+      "id": 115,
+      "name": "North Pacific Right Whale",
+      "scientific_name": "Eubalaena japonica",
+      "status": "EN",
+      "biome": "Ocean",
+      "image": "eubalaena_japonica.jpg"
+    },
+    {
+      "id": 116,
+      "name": "Bigeye Tuna",
+      "scientific_name": "Thunnus obesus",
+      "status": "VU",
+      "biome": "Ocean",
+      "image": "thunnus_obesus.jpg"
+    },
+    {
+      "id": 117,
+      "name": "Scalloped Hammerhead",
+      "scientific_name": "Sphyrna lewini",
+      "status": "CR",
+      "biome": "Ocean",
+      "image": "sphyrna_lewini.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Greenland Shark",
+      "scientific_name": "Somniosus microcephalus",
+      "status": "VU",
+      "biome": "Ocean",
+      "image": "somniosus_microcephalus.jpg"
+    },
+    {
+      "id": 129,
+      "name": "Mekong Giant Catfish",
+      "scientific_name": "Pangasianodon gigas",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "pangasianodon_gigas.jpg"
+    },
+    {
+      "id": 130,
+      "name": "Narrow-ridged Finless Porpoise",
+      "scientific_name": "Neophocaena asiaeorientalis",
+      "status": "EN",
+      "biome": "Freshwater",
+      "image": "neophocaena_asiaeorientalis.jpg"
+    },
+    {
+      "id": 134,
+      "name": "Beluga Sturgeon",
+      "scientific_name": "Huso huso",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "huso_huso.jpg"
+    },
+    {
+      "id": 136,
+      "name": "Russian Sturgeon",
+      "scientific_name": "Acipenser gueldenstaedtii",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "acipenser_gueldenstaedtii.jpg"
+    },
+    {
+      "id": 137,
+      "name": "Siberian Sturgeon",
+      "scientific_name": "Acipenser baerii",
+      "status": "CR",
+      "biome": "Freshwater",
+      "image": "acipenser_baerii.jpg"
+    },
+    {
+      "id": 138,
+      "name": "Asian Arowana",
+      "scientific_name": "Scleropages formosus",
+      "status": "EN",
+      "biome": "Freshwater",
+      "image": "scleropages_formosus.jpg"
+    },
+    {
+      "id": 155,
+      "name": "Black Musk Deer",
+      "scientific_name": "Moschus fuscus",
+      "status": "EN",
+      "biome": "Mountains",
+      "image": "moschus_fuscus.jpg"
+    },
+    {
+      "id": 168,
+      "name": "Balearic Shearwater",
+      "scientific_name": "Puffinus mauretanicus",
+      "status": "CR",
+      "biome": "Coastal",
+      "image": "puffinus_mauretanicus.jpg"
+    }
+  ]
+}

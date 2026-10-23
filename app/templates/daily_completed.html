@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+{% from "_daily_calendar.html" import render_daily_calendar %}
+
+{% block body_class %}center-page{% endblock %}
+
+{% block content %}
+
+<div class="result-card daily-complete-card">
+
+    <h1>
+        Daily Challenge Complete
+    </h1>
+
+    <p>
+        You've already completed today's challenge.
+    </p>
+
+    <p class="daily-reset">
+        {{ icon('clock', 15) }} Next challenge in {{ next_daily_in }}
+    </p>
+
+
+    {{ render_daily_calendar(calendar, true, 'daily.play') }}
+
+
+    {% include "_daily_streak_note.html" %}
+
+
+    <div class="result-buttons">
+
+        <a href="/game">
+            Play normal game
+        </a>
+
+        <a href="/progress">
+            View your journey
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

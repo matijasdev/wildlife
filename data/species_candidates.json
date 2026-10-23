@@ -1,0 +1,1795 @@
+{
+  "source": "Wikidata SPARQL",
+  "retrieved": "2026-10-17",
+  "note": "Candidate species with a Wikidata IUCN status of CR/EN/VU, ranked by Wikimedia sitelinks. Not yet verified against the IUCN Red List API.",
+  "candidates": [
+    {
+      "wikidata_id": "Q140",
+      "scientific_name": "Panthera leo",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 274
+    },
+    {
+      "wikidata_id": "Q19939",
+      "scientific_name": "Panthera tigris",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 236
+    },
+    {
+      "wikidata_id": "Q34706",
+      "scientific_name": "Panthera pardus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 191
+    },
+    {
+      "wikidata_id": "Q33609",
+      "scientific_name": "Ursus maritimus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 159
+    },
+    {
+      "wikidata_id": "Q23907",
+      "scientific_name": "Acinonyx jubatus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 151
+    },
+    {
+      "wikidata_id": "Q34505",
+      "scientific_name": "Hippopotamus amphibius",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 149
+    },
+    {
+      "wikidata_id": "Q33602",
+      "scientific_name": "Ailuropoda melanoleuca",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 146
+    },
+    {
+      "wikidata_id": "Q15083",
+      "scientific_name": "Giraffa camelopardalis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 139
+    },
+    {
+      "wikidata_id": "Q30197",
+      "scientific_name": "Panthera uncia",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 132
+    },
+    {
+      "wikidata_id": "Q36101",
+      "scientific_name": "Phascolarctos cinereus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 129
+    },
+    {
+      "wikidata_id": "Q39624",
+      "scientific_name": "Rangifer tarandus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 121
+    },
+    {
+      "wikidata_id": "Q40994",
+      "scientific_name": "Odobenus rosmarus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 118
+    },
+    {
+      "wikidata_id": "Q41960",
+      "scientific_name": "Ailurus fulgens",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 112
+    },
+    {
+      "wikidata_id": "Q42196",
+      "scientific_name": "Balaenoptera musculus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 111
+    },
+    {
+      "wikidata_id": "Q129026",
+      "scientific_name": "Carcharodon carcharias",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 107
+    },
+    {
+      "wikidata_id": "Q4504",
+      "scientific_name": "Varanus komodoensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 102
+    },
+    {
+      "wikidata_id": "Q25851",
+      "scientific_name": "Oryctolagus cuniculus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 100
+    },
+    {
+      "wikidata_id": "Q19537",
+      "scientific_name": "Pan paniscus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 99
+    },
+    {
+      "wikidata_id": "Q4126704",
+      "scientific_name": "Pan troglodytes",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 99
+    },
+    {
+      "wikidata_id": "Q82037",
+      "scientific_name": "Okapia johnstoni",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 98
+    },
+    {
+      "wikidata_id": "Q81214",
+      "scientific_name": "Physeter macrocephalus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 97
+    },
+    {
+      "wikidata_id": "Q43284",
+      "scientific_name": "Ginkgo biloba",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 95
+    },
+    {
+      "wikidata_id": "Q133006",
+      "scientific_name": "Elephas maximus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 95
+    },
+    {
+      "wikidata_id": "Q80378",
+      "scientific_name": "Rhincodon typus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 94
+    },
+    {
+      "wikidata_id": "Q33504",
+      "scientific_name": "Neophron percnopterus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 93
+    },
+    {
+      "wikidata_id": "Q134964",
+      "scientific_name": "Sarcophilus harrisii",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 92
+    },
+    {
+      "wikidata_id": "Q173651",
+      "scientific_name": "Lycaon pictus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 92
+    },
+    {
+      "wikidata_id": "Q170177",
+      "scientific_name": "Bubo scandiacus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 91
+    },
+    {
+      "wikidata_id": "Q124410",
+      "scientific_name": "Ursus thibetanus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 90
+    },
+    {
+      "wikidata_id": "Q36557",
+      "scientific_name": "Loxodonta africana",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 90
+    },
+    {
+      "wikidata_id": "Q168514",
+      "scientific_name": "Streptopelia turtur",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 87
+    },
+    {
+      "wikidata_id": "Q132585",
+      "scientific_name": "Cuon alpinus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 87
+    },
+    {
+      "wikidata_id": "Q168748",
+      "scientific_name": "Sagittarius serpentarius",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 87
+    },
+    {
+      "wikidata_id": "Q95036",
+      "scientific_name": "Diceros bicornis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 85
+    },
+    {
+      "wikidata_id": "Q179959",
+      "scientific_name": "Strigops habroptila",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 85
+    },
+    {
+      "wikidata_id": "Q170598",
+      "scientific_name": "Vultur gryphus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 84
+    },
+    {
+      "wikidata_id": "Q26742",
+      "scientific_name": "Aythya ferina",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 83
+    },
+    {
+      "wikidata_id": "Q36135",
+      "scientific_name": "Neofelis nebulosa",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 83
+    },
+    {
+      "wikidata_id": "Q18700",
+      "scientific_name": "Balaeniceps rex",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 82
+    },
+    {
+      "wikidata_id": "Q48186",
+      "scientific_name": "Ophiophagus hannah",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 82
+    },
+    {
+      "wikidata_id": "Q129544",
+      "scientific_name": "Dugong dugon",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 82
+    },
+    {
+      "wikidata_id": "Q179359",
+      "scientific_name": "Aquila nipalensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 82
+    },
+    {
+      "wikidata_id": "Q26387",
+      "scientific_name": "Anguilla anguilla",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 81
+    },
+    {
+      "wikidata_id": "Q129727",
+      "scientific_name": "Lynx pardinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 81
+    },
+    {
+      "wikidata_id": "Q144923",
+      "scientific_name": "Helarctos malayanus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 81
+    },
+    {
+      "wikidata_id": "Q17134",
+      "scientific_name": "Gavialis gangeticus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 79
+    },
+    {
+      "wikidata_id": "Q22718",
+      "scientific_name": "Ambystoma mexicanum",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 79
+    },
+    {
+      "wikidata_id": "Q41407",
+      "scientific_name": "Enhydra lutris",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 79
+    },
+    {
+      "wikidata_id": "Q26685",
+      "scientific_name": "Fratercula arctica",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 78
+    },
+    {
+      "wikidata_id": "Q168976",
+      "scientific_name": "Aquila heliaca",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 78
+    },
+    {
+      "wikidata_id": "Q156938",
+      "scientific_name": "Tectona grandis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 78
+    },
+    {
+      "wikidata_id": "Q171655",
+      "scientific_name": "Otis tarda",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 78
+    },
+    {
+      "wikidata_id": "Q26597",
+      "scientific_name": "Clangula hyemalis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 77
+    },
+    {
+      "wikidata_id": "Q47910",
+      "scientific_name": "Rhinoceros unicornis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 77
+    },
+    {
+      "wikidata_id": "Q174296",
+      "scientific_name": "Bos gaurus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 77
+    },
+    {
+      "wikidata_id": "Q26547",
+      "scientific_name": "Bos mutus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 76
+    },
+    {
+      "wikidata_id": "Q179625",
+      "scientific_name": "Falco vespertinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 76
+    },
+    {
+      "wikidata_id": "Q170311",
+      "scientific_name": "Rhinoceros sondaicus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 75
+    },
+    {
+      "wikidata_id": "Q26899",
+      "scientific_name": "Aesculus hippocastanum",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 75
+    },
+    {
+      "wikidata_id": "Q190674",
+      "scientific_name": "Prionailurus viverrinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 75
+    },
+    {
+      "wikidata_id": "Q150129",
+      "scientific_name": "Sequoia sempervirens",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 75
+    },
+    {
+      "wikidata_id": "Q26559",
+      "scientific_name": "Mustela lutreola",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 74
+    },
+    {
+      "wikidata_id": "Q199788",
+      "scientific_name": "Gadus morhua",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 74
+    },
+    {
+      "wikidata_id": "Q165974",
+      "scientific_name": "Falco cherrug",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 74
+    },
+    {
+      "wikidata_id": "Q29220",
+      "scientific_name": "Dicerorhinus sumatrensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 73
+    },
+    {
+      "wikidata_id": "Q120043",
+      "scientific_name": "Dermochelys coriacea",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 73
+    },
+    {
+      "wikidata_id": "Q192058",
+      "scientific_name": "Podiceps auritus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 73
+    },
+    {
+      "wikidata_id": "Q26395",
+      "scientific_name": "Salamandra salamandra",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q137641",
+      "scientific_name": "Tremarctos ornatus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q145016",
+      "scientific_name": "Melursus ursinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q155825",
+      "scientific_name": "Dionaea muscipula",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q21090684",
+      "scientific_name": "Clanga clanga",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q185385",
+      "scientific_name": "Lemur catta",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q186778",
+      "scientific_name": "Daubentonia madagascariensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 72
+    },
+    {
+      "wikidata_id": "Q185213",
+      "scientific_name": "Pithecophaga jefferyi",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 71
+    },
+    {
+      "wikidata_id": "Q189514",
+      "scientific_name": "Loxodonta cyclotis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 71
+    },
+    {
+      "wikidata_id": "Q18835",
+      "scientific_name": "Pluvialis squatarola",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 71
+    },
+    {
+      "wikidata_id": "Q179020",
+      "scientific_name": "Balaenoptera physalus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 71
+    },
+    {
+      "wikidata_id": "Q53745",
+      "scientific_name": "Harpia harpyja",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 70
+    },
+    {
+      "wikidata_id": "Q61105",
+      "scientific_name": "Cedrus libani",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 70
+    },
+    {
+      "wikidata_id": "Q204814",
+      "scientific_name": "Felis nigripes",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 70
+    },
+    {
+      "wikidata_id": "Q183330",
+      "scientific_name": "Cryptoprocta ferox",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 69
+    },
+    {
+      "wikidata_id": "Q192285",
+      "scientific_name": "Mola mola",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 69
+    },
+    {
+      "wikidata_id": "Q149851",
+      "scientific_name": "Sequoiadendron giganteum",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 69
+    },
+    {
+      "wikidata_id": "Q192095",
+      "scientific_name": "Caretta caretta",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 68
+    },
+    {
+      "wikidata_id": "Q213141",
+      "scientific_name": "Arctictis binturong",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 68
+    },
+    {
+      "wikidata_id": "Q220328",
+      "scientific_name": "Psittacus erithacus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 68
+    },
+    {
+      "wikidata_id": "Q190154",
+      "scientific_name": "Addax nasomaculatus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 67
+    },
+    {
+      "wikidata_id": "Q26612",
+      "scientific_name": "Rissa tridactyla",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 67
+    },
+    {
+      "wikidata_id": "Q62345",
+      "scientific_name": "Calidris ferruginea",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 67
+    },
+    {
+      "wikidata_id": "Q192029",
+      "scientific_name": "Nasalis larvatus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 67
+    },
+    {
+      "wikidata_id": "Q199962",
+      "scientific_name": "Macaca sylvanus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 67
+    },
+    {
+      "wikidata_id": "Q183035",
+      "scientific_name": "Bos javanicus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q188130",
+      "scientific_name": "Lipotes vexillifer",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q21949185",
+      "scientific_name": "Leucogeranus leucogeranus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q726151",
+      "scientific_name": "Setonix brachyurus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q189868",
+      "scientific_name": "Mandrillus sphinx",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q210872",
+      "scientific_name": "Platanista gangetica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q22110899",
+      "scientific_name": "Choeropsis liberiensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 66
+    },
+    {
+      "wikidata_id": "Q549",
+      "scientific_name": "Betta splendens",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 65
+    },
+    {
+      "wikidata_id": "Q201300",
+      "scientific_name": "Melanitta fusca",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 65
+    },
+    {
+      "wikidata_id": "Q229337",
+      "scientific_name": "Rusa unicolor",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 65
+    },
+    {
+      "wikidata_id": "Q191628",
+      "scientific_name": "Anser erythropus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 64
+    },
+    {
+      "wikidata_id": "Q202406",
+      "scientific_name": "Melanogrammus aeglefinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 64
+    },
+    {
+      "wikidata_id": "Q205948",
+      "scientific_name": "Leopardus tigrinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 64
+    },
+    {
+      "wikidata_id": "Q28114227",
+      "scientific_name": "Calidris falcinellus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 64
+    },
+    {
+      "wikidata_id": "Q370239",
+      "scientific_name": "Cinnamomum verum",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q193469",
+      "scientific_name": "Budorcas taxicolor",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q208549",
+      "scientific_name": "Monachus monachus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q47685",
+      "scientific_name": "Coffea arabica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q185260",
+      "scientific_name": "Cetorhinus maximus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q219565",
+      "scientific_name": "Equus grevyi",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 63
+    },
+    {
+      "wikidata_id": "Q194314",
+      "scientific_name": "Gymnogyps californianus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q244813",
+      "scientific_name": "Spheniscus demersus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q187852",
+      "scientific_name": "Branta ruficollis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q203033",
+      "scientific_name": "Myrmecophaga tridactyla",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q204322",
+      "scientific_name": "Felis bieti",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q243213",
+      "scientific_name": "Equus zebra",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q156800",
+      "scientific_name": "Metasequoia glyptostroboides",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q185097",
+      "scientific_name": "Balaenoptera borealis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q193337",
+      "scientific_name": "Nestor notabilis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 62
+    },
+    {
+      "wikidata_id": "Q203538",
+      "scientific_name": "Eretmochelys imbricata",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q81207",
+      "scientific_name": "Crocodylus palustris",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q188957",
+      "scientific_name": "Canis simensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q205329",
+      "scientific_name": "Inia geoffrensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q213889",
+      "scientific_name": "Symphalangus syndactylus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q241399",
+      "scientific_name": "Oxyura leucocephala",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q254636",
+      "scientific_name": "Pavo muticus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 60
+    },
+    {
+      "wikidata_id": "Q737838",
+      "scientific_name": "Gorilla gorilla",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 59
+    },
+    {
+      "wikidata_id": "Q190469",
+      "scientific_name": "Carcharhinus leucas",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 59
+    },
+    {
+      "wikidata_id": "Q335992",
+      "scientific_name": "Balearica regulorum",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 59
+    },
+    {
+      "wikidata_id": "Q271462",
+      "scientific_name": "Haliaeetus leucoryphus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 59
+    },
+    {
+      "wikidata_id": "Q194422",
+      "scientific_name": "Alligator sinensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q203868",
+      "scientific_name": "Indri indri",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q208077",
+      "scientific_name": "Cricetus cricetus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q208140",
+      "scientific_name": "Equus africanus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q379761",
+      "scientific_name": "Balearica pavonina",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q70529",
+      "scientific_name": "Vormela peregusna",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q232906",
+      "scientific_name": "Grus japonensis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q273331",
+      "scientific_name": "Orcaella brevirostris",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 58
+    },
+    {
+      "wikidata_id": "Q599672",
+      "scientific_name": "Pongo pygmaeus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q460977",
+      "scientific_name": "Gazella subgutturosa",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q506308",
+      "scientific_name": "Rucervus duvaucelii",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q15856",
+      "scientific_name": "Proteus anguinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q224151",
+      "scientific_name": "Spheniscus humboldti",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q232768",
+      "scientific_name": "Buceros bicornis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q431224",
+      "scientific_name": "Amorphophallus titanum",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q83774",
+      "scientific_name": "Pteronura brasiliensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q206668",
+      "scientific_name": "Spheniscus mendiculus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q213047",
+      "scientific_name": "Leopardus jacobita",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 57
+    },
+    {
+      "wikidata_id": "Q300955",
+      "scientific_name": "Acipenser sturio",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q191816",
+      "scientific_name": "Huso huso",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q218792",
+      "scientific_name": "Pseudoryx nghetinhensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q370444",
+      "scientific_name": "Somniosus microcephalus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q374141",
+      "scientific_name": "Aquila rapax",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q206070",
+      "scientific_name": "Birgus latro",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q290871",
+      "scientific_name": "Chlamydotis undulata",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q31354",
+      "scientific_name": "Anser cygnoides",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q192710",
+      "scientific_name": "Tapirus indicus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q206654",
+      "scientific_name": "Megadyptes antipodes",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q211316",
+      "scientific_name": "Acipenser ruthenus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q301676",
+      "scientific_name": "Macaca fascicularis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 56
+    },
+    {
+      "wikidata_id": "Q335535",
+      "scientific_name": "Emberiza aureola",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q622878",
+      "scientific_name": "Bubalus mindorensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q322141",
+      "scientific_name": "Ammotragus lervia",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q190508",
+      "scientific_name": "Moschus moschiferus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q192573",
+      "scientific_name": "Hydropotes inermis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q208796",
+      "scientific_name": "Amblyrhynchus cristatus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q242599",
+      "scientific_name": "Acrocephalus paludicola",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q269896",
+      "scientific_name": "Haliaeetus pelagicus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q271937",
+      "scientific_name": "Lophophora williamsii",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q147824",
+      "scientific_name": "Picea omorika",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q245414",
+      "scientific_name": "Geronticus eremita",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 55
+    },
+    {
+      "wikidata_id": "Q463154",
+      "scientific_name": "Anodorhynchus hyacinthinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q40261",
+      "scientific_name": "Trichechus manatus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q81671",
+      "scientific_name": "Bertholletia excelsa",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q751036",
+      "scientific_name": "Buceros rhinoceros",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q215343",
+      "scientific_name": "Mirounga leonina",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q237286",
+      "scientific_name": "Oryx leucoryx",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q273580",
+      "scientific_name": "Tetracerus quadricornis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q623489",
+      "scientific_name": "Cedrus atlantica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q158780",
+      "scientific_name": "Araucaria araucana",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q274177",
+      "scientific_name": "Prionailurus planiceps",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 54
+    },
+    {
+      "wikidata_id": "Q279307",
+      "scientific_name": "Vanellus gregarius",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q193683",
+      "scientific_name": "Eubalaena glacialis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q327118",
+      "scientific_name": "Gyps bengalensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q543424",
+      "scientific_name": "Pongo abelii",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q210959",
+      "scientific_name": "Astacus astacus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q372169",
+      "scientific_name": "Axis porcinus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q204175",
+      "scientific_name": "Mesocricetus auratus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q221434",
+      "scientific_name": "Mandrillus leucophaeus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 53
+    },
+    {
+      "wikidata_id": "Q269728",
+      "scientific_name": "Manis javanica",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q842283",
+      "scientific_name": "Manis pentadactyla",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q754737",
+      "scientific_name": "Lutrogale perspicillata",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q208682",
+      "scientific_name": "Diomedea exulans",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q275163",
+      "scientific_name": "Neofelis diardi",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q369817",
+      "scientific_name": "Oryx dammah",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q752467",
+      "scientific_name": "Manis crassicaudata",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 52
+    },
+    {
+      "wikidata_id": "Q163944",
+      "scientific_name": "Lathyrus odoratus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q208277",
+      "scientific_name": "Crocodylus siamensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q248086",
+      "scientific_name": "Gyps indicus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q328516",
+      "scientific_name": "Capra nubiana",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q371183",
+      "scientific_name": "Bitis gabonica",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q465786",
+      "scientific_name": "Eliomys quercinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q161070",
+      "scientific_name": "Araucaria heterophylla",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q210954",
+      "scientific_name": "Polysticta stelleri",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q220271",
+      "scientific_name": "Tapirus terrestris",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q501733",
+      "scientific_name": "Polemaetus bellicosus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q208043",
+      "scientific_name": "Hylobates lar",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q223960",
+      "scientific_name": "Tapirus pinchaque",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 51
+    },
+    {
+      "wikidata_id": "Q272402",
+      "scientific_name": "Crocodylus mindorensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q628068",
+      "scientific_name": "Sarcogyps calvus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q423800",
+      "scientific_name": "Phoenicoparrus andinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q207836",
+      "scientific_name": "Crocodylus acutus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q262555",
+      "scientific_name": "Testudo hermanni",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q282385",
+      "scientific_name": "Lepidochelys olivacea",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q463135",
+      "scientific_name": "Cacatua alba",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q506518",
+      "scientific_name": "Macaca silenus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q212302",
+      "scientific_name": "Porphyrio hochstetteri",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q214287",
+      "scientific_name": "Cystophora cristata",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q215997",
+      "scientific_name": "Tapirus bairdii",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q305255",
+      "scientific_name": "Charadrius mongolus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q7224923",
+      "scientific_name": "Vanilla planifolia",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 50
+    },
+    {
+      "wikidata_id": "Q280590",
+      "scientific_name": "Macaca nigra",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q318090",
+      "scientific_name": "Carcharhinus longimanus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q381760",
+      "scientific_name": "Desmana moschata",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q55111925",
+      "scientific_name": "Gyps rueppelli",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q626289",
+      "scientific_name": "Nestor meridionalis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q747627",
+      "scientific_name": "Ammodorcas clarkei",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q217494",
+      "scientific_name": "Eudyptes chrysolophus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q1988064",
+      "scientific_name": "Struthio molybdophanes",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q739887",
+      "scientific_name": "Conraua goliath",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 49
+    },
+    {
+      "wikidata_id": "Q307157",
+      "scientific_name": "Gorilla beringei",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q242102",
+      "scientific_name": "Crocodylus rhombifer",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q321255",
+      "scientific_name": "Bos sauveli",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q725493",
+      "scientific_name": "Phocoena sinus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q398300",
+      "scientific_name": "Ophiocordyceps sinensis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q504501",
+      "scientific_name": "Blastocerus dichotomus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q744382",
+      "scientific_name": "Arctonyx collaris",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q756674",
+      "scientific_name": "Anthropoides paradiseus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q1348567",
+      "scientific_name": "Vitellaria paradoxa",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q402885",
+      "scientific_name": "Mustela nigripes",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q631167",
+      "scientific_name": "Lycalopex fulvipes",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q646488",
+      "scientific_name": "Rucervus eldii",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q669634",
+      "scientific_name": "Rhynochetos jubatus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q742727",
+      "scientific_name": "Pusa caspica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q1914208",
+      "scientific_name": "Bubalus arnee",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 48
+    },
+    {
+      "wikidata_id": "Q272395",
+      "scientific_name": "Crocodylus intermedius",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q190510",
+      "scientific_name": "Wollemia nobilis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q756868",
+      "scientific_name": "Leucopsar rothschildi",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q387240",
+      "scientific_name": "Gazella dorcas",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q387297",
+      "scientific_name": "Trichechus senegalensis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q136842",
+      "scientific_name": "Lamna nasus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q211986",
+      "scientific_name": "Hydrobates leucorhous",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q212694",
+      "scientific_name": "Squalus acanthias",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q244349",
+      "scientific_name": "Osteolaemus tetraspis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q317393",
+      "scientific_name": "Bubalus depressicornis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q500278",
+      "scientific_name": "Padda oryzivora",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q506604",
+      "scientific_name": "Eubalaena japonica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q623466",
+      "scientific_name": "Spermophilus citellus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q732371",
+      "scientific_name": "Lodoicea maldivica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q157952",
+      "scientific_name": "Dracaena draco",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q208486",
+      "scientific_name": "Leontopithecus rosalia",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q244447",
+      "scientific_name": "Porcula salvania",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q301068",
+      "scientific_name": "Caprolagus hispidus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 47
+    },
+    {
+      "wikidata_id": "Q281874",
+      "scientific_name": "Gyps africanus",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q372906",
+      "scientific_name": "Cacatua sulphurea",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q476593",
+      "scientific_name": "Ara glaucogularis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q623439",
+      "scientific_name": "Beatragus hunteri",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q461432",
+      "scientific_name": "Pomatomus saltatrix",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q480086",
+      "scientific_name": "Bucorvus abyssinicus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q494544",
+      "scientific_name": "Platalea minor",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q499568",
+      "scientific_name": "Aquila adalberti",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q618595",
+      "scientific_name": "Alopias vulpinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q652266",
+      "scientific_name": "Argusianus argus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q42564025",
+      "scientific_name": "Pongo tapanuliensis",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q688641",
+      "scientific_name": "Eudyptes chrysocome",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q726384",
+      "scientific_name": "Carcharhinus melanopterus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q743084",
+      "scientific_name": "Coregonus lavaretus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q457477",
+      "scientific_name": "Grus americana",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q571449",
+      "scientific_name": "Arctocephalus gazella",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q726387",
+      "scientific_name": "Terathopius ecaudatus",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q735231",
+      "scientific_name": "Cacatua moluccensis",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q751763",
+      "scientific_name": "Lutra sumatrana",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q756889",
+      "scientific_name": "Dama mesopotamica",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q242464",
+      "scientific_name": "Tomistoma schlegelii",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q300961",
+      "scientific_name": "Cephalorhynchus hectori",
+      "wikidata_status": "EN",
+      "wikidata_sitelinks": 46
+    },
+    {
+      "wikidata_id": "Q635949",
+      "scientific_name": "Zaglossus bruijnii",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q668921",
+      "scientific_name": "Latimeria chalumnae",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q864359",
+      "scientific_name": "Ardeotis nigriceps",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q25495361",
+      "scientific_name": "Asarcornis scutulata",
+      "wikidata_status": "CR",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q7966",
+      "scientific_name": "Callorhinus ursinus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q28000",
+      "scientific_name": "Tringa flavipes",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q667778",
+      "scientific_name": "Apteryx australis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q748861",
+      "scientific_name": "Callocephalon fimbriatum",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q755719",
+      "scientific_name": "Priodontes maximus",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q924326",
+      "scientific_name": "Aceros nipalensis",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    },
+    {
+      "wikidata_id": "Q838924",
+      "scientific_name": "Ara militaris",
+      "wikidata_status": "VU",
+      "wikidata_sitelinks": 45
+    }
+  ]
+}

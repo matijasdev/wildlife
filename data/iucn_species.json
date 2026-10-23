@@ -1,0 +1,527 @@
+{
+  "source": "IUCN Red List API v4",
+  "retrieved": "2026-10-17",
+  "note": "IUCN-backed fields only. description, fun_fact, image and a numeric population are null and need manual curation.",
+  "species": [
+    {
+      "seed_name": "Amur Leopard",
+      "seed_scientific_name": "Panthera pardus orientalis",
+      "name": "Amur Leopard",
+      "scientific_name": "Panthera pardus ssp. orientalis",
+      "status": "CR",
+      "habitat": null,
+      "threats": null,
+      "conservation": null,
+      "region": null,
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 15957,
+        "matched_at": "subspecies",
+        "assessment_id": 5333757,
+        "year_published": "2008",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/15957/5333757",
+        "note": "The latest IUCN assessment has no structured habitat/threats/conservation data in the API."
+      }
+    },
+    {
+      "seed_name": "Red Panda",
+      "seed_scientific_name": "Ailurus fulgens",
+      "name": "Red Panda",
+      "scientific_name": "Ailurus fulgens",
+      "status": "EN",
+      "habitat": "Forest - Subtropical/Tropical Moist Montane; Shrubland - Subtropical/Tropical High Altitude",
+      "threats": "Agro-industry farming; Small-holder farming; Shifting agriculture; Unintentional effects: (large scale) [harvest]; Tourism & recreation areas; Commercial & industrial areas; Roads & railroads; Housing & urban areas; Small-holder grazing, ranching or farming; Nomadic grazing; Small-holder plantations; Earthquakes/tsunamis; Avalanches/landslides; Habitat shifting & alteration; Recreational activities; Work & other activities; Increase in fire frequency/intensity; Unspecified species; Mining & quarrying; Unintentional effects (species is not the target); Unintentional effects: (subsistence/small scale) [harvest]; Intentional use (species is the target); Unintentional effects (species is not the target)",
+      "conservation": "Habitat & natural process restoration; Invasive/problematic species control; Site/area management; Linked enterprises & livelihood alternatives; Harvest management; Trade management; Reintroduction; Captive breeding/artificial propagation; Site/area protection; Formal education; Training; Awareness & communications; Resource & habitat protection; International level; National level; Sub-national level",
+      "region": "Nepal; Myanmar; China; India; Bhutan",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 714,
+        "matched_at": "species",
+        "assessment_id": 110023718,
+        "year_published": "2015",
+        "status_name": "Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/714/110023718"
+      }
+    },
+    {
+      "seed_name": "Mountain Gorilla",
+      "seed_scientific_name": "Gorilla beringei beringei",
+      "name": "Mountain Gorilla",
+      "scientific_name": "Gorilla beringei ssp. beringei",
+      "status": "EN",
+      "habitat": "Forest - Subtropical/Tropical Swamp; Forest - Subtropical/Tropical Moist Montane",
+      "threats": "Abstraction of ground water (domestic use); Temperature extremes; Scale Unknown/Unrecorded; Abstraction of ground water (agricultural use); Garbage & solid waste; Work & other activities; Increase in fire frequency/intensity; Unintentional effects (species is not the target); Smog; Type Unknown/Unrecorded; Volcanoes; Oil & gas drilling; Utility & service lines; Persecution/control; Shifting agriculture; Unspecified species; Droughts; Sewage; Agro-industry farming; Tourism & recreation areas; Small-holder plantations; War, civil unrest & military exercises; Small-holder grazing, ranching or farming; Mining & quarrying; Trend Unknown/Unrecorded; Recreational activities; Unspecified species; Unspecified species; Habitat shifting & alteration; Roads & railroads; Small-holder farming; Unspecified species; Commercial & industrial areas; Abstraction of surface water (domestic use); Problematic native species/diseases; Unintentional effects: (subsistence/small scale) [harvest]",
+      "conservation": "National level; Site/area protection; Formal education; Training; Awareness & communications; Resource & habitat protection; International level; Site/area management; Sub-national level; Scale unspecified; Linked enterprises & livelihood alternatives; Habitat & natural process restoration; Market forces; Non-monetary values; Conservation payments",
+      "region": "Congo, The Democratic Republic of the; Rwanda; Uganda",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 39999,
+        "matched_at": "subspecies",
+        "assessment_id": 176396749,
+        "year_published": "2020",
+        "status_name": "Endangered",
+        "population_trend": "Increasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/39999/176396749"
+      }
+    },
+    {
+      "seed_name": "Sumatran Orangutan",
+      "seed_scientific_name": "Pongo abelii",
+      "name": "Sumatran Orangutan",
+      "scientific_name": "Pongo abelii",
+      "status": "CR",
+      "habitat": "Forest - Subtropical/Tropical Moist Montane; Forest - Subtropical/Tropical Moist Lowland; Forest - Subtropical/Tropical Swamp",
+      "threats": "Unintentional effects (species is not the target); Intentional use (species is the target); Persecution/control; Housing & urban areas; Roads & railroads; Unintentional effects: (subsistence/small scale) [harvest]; Small-holder farming; Unintentional effects: (large scale) [harvest]; Agro-industry farming; Increase in fire frequency/intensity; Habitat shifting & alteration; Tourism & recreation areas; Mining & quarrying",
+      "conservation": "Species recovery; Reintroduction; Site/area protection; National level; Sub-national level; Resource & habitat protection; National level; Site/area management; Habitat & natural process restoration",
+      "region": "Sumatera; Indonesia",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 121097935,
+        "matched_at": "species",
+        "assessment_id": 259045437,
+        "year_published": "2024",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/121097935/259045437"
+      }
+    },
+    {
+      "seed_name": "Sumatran Tiger",
+      "seed_scientific_name": "Panthera tigris sumatrae",
+      "name": "Tiger",
+      "scientific_name": "Panthera tigris",
+      "status": "EN",
+      "habitat": "Forest - Subtropical/Tropical Moist Montane; Forest - Temperate; Shrubland - Subtropical/Tropical Dry; Shrubland - Subtropical/Tropical Moist; Forest - Boreal; Grassland - Subtropical/Tropical Dry; Forest - Subtropical/Tropical Dry; Grassland - Subtropical/Tropical Seasonally Wet/Flooded; Forest - Subtropical/Tropical Moist Lowland; Forest - Subtropical/Tropical Mangrove Vegetation Above High Tide Level; Grassland - Temperate; Artificial/Terrestrial - Plantations; Artificial/Terrestrial - Rural Gardens; Shrubland - Boreal; Shrubland - Temperate; Grassland - Subtropical/Tropical High Altitude; Wetlands (inland) - Bogs, Marshes, Swamps, Fens, Peatlands; Forest - Subtropical/Tropical Swamp; Marine Coastal/Supratidal - Coastal Brackish/Saline Lagoons/Marine Lakes; Artificial/Terrestrial - Subtropical/Tropical Heavily Degraded Former Forest; Savanna - Moist",
+      "threats": "Persecution/control; Agro-industry plantations; Unintentional effects (species is not the target); Agro-industry farming; Mining & quarrying; War, civil unrest & military exercises; Shifting agriculture; Intentional use (species is the target); Small-holder grazing, ranching or farming; Small-holder farming; Small-holder plantations; Oil spills; Storms & flooding; Oil & gas drilling; Roads & railroads; Increase in fire frequency/intensity; Abstraction of surface water (domestic use); Unintentional effects: (subsistence/small scale) [harvest]; Unintentional effects: (large scale) [harvest]",
+      "conservation": "Formal education; Genome resource bank; National level; Sub-national level; Resource & habitat protection; Habitat & natural process restoration; Site/area protection; National level; Sub-national level; Reintroduction; Site/area management; Harvest management; International level; Linked enterprises & livelihood alternatives; Training; Species recovery; Trade management; Captive breeding/artificial propagation; Awareness & communications; Policies and regulations; Private sector standards & codes; International level; Substitution; Market forces; Conservation payments; Non-monetary values; Invasive/problematic species control",
+      "region": "Kazakhstan; Shanxi; Pakistan; Thailand; Fujian; Cambodia; Myanmar; Tianjin; Bali; Guangxi; Malaysia; Russian Federation; Viet Nam; Henan; China; Turkmenistan; Jiangsu; Hebei; Jiangxi; Anhui; Peninsular Malaysia; Türkiye; Jawa; Jilin; Lao People's Democratic Republic; Singapore; Yunnan; Tajikistan; Korea, Democratic People's Republic of; Sumatera; Shandong; Shanghai; Heilongjiang; Sichuan; Indonesia; Hunan; Liaoning; Iran, Islamic Republic of; Nepal; Shaanxi; Bangladesh; Guizhou; Afghanistan; Beijing; Uzbekistan; Guangdong; Kyrgyzstan; Zhejiang; Hubei; Xinjiang; India; Bhutan; Chongqing; Tibet [or Xizang]; Ukraine; Armenia; Azerbaijan; Iraq; Mongolia; Hainan; Ningxia; Gansu; Nei Mongol; Qinghai; Hong Kong Special Administrative Region of China; Karachaevo-Cherkessiya; Khabarovsk; Assam; Arunachal Pradesh; Goa; Kabardino-Balkariya; Manipur; Rajasthan; Gujarat; Kerala; Uttaranchal; Jammu-Kashmir; Sikkim; Jharkand; Chechnya; Stavropol; Chattisgarh; Karnataka; Krasnodar; Delhi; Pondicherry; Dadra-Nagar-Haveli; Maharashtra; Dagestan; Tamil Nadu; Tripura; Bihar; Amur; Meghalaya; Punjab; Andhra Pradesh; West Bengal; Daman; Primoryi; Ingushetiya; Madhya Pradesh; Chandigarh; Haryana; Mizoram; Himachal Pradesh; Nagaland; Orissa; Uttar Pradesh",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 15955,
+        "matched_at": "species_fallback",
+        "assessment_id": 214862019,
+        "year_published": "2022",
+        "status_name": "Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/15955/214862019",
+        "note": "IUCN has no assessment for subspecies 'Panthera tigris sumatrae'; showing species-level data for 'Panthera tigris'."
+      }
+    },
+    {
+      "seed_name": "Green Sea Turtle",
+      "seed_scientific_name": "Chelonia mydas",
+      "name": "Green Turtle",
+      "scientific_name": "Chelonia mydas",
+      "status": "LC",
+      "habitat": "Marine Coastal/Supratidal - Coastal Sand Dunes; Marine Neritic - Macroalgal/Kelp; Marine Neritic - Seagrass (Submerged); Marine Oceanic - Epipelagic (0-200m); Marine Intertidal - Sandy Shoreline and/or Beaches, Sand Bars, Spits, Etc",
+      "threats": "Intentional use: (subsistence/small scale) [harvest]; Unintentional effects: (large scale) [harvest]; Tourism & recreation areas; Shipping lanes; Named species; Garbage & solid waste; Unintentional effects: (subsistence/small scale) [harvest]; Intentional use (species is the target); Intentional use: (large scale) [harvest]; Temperature extremes; Habitat shifting & alteration; Commercial & industrial areas; Storms & flooding; Housing & urban areas",
+      "conservation": "Scale unspecified; Harvest management; Site/area protection; Awareness & communications; Private sector standards & codes; International level; National level; Sub-national level; Site/area management",
+      "region": "Madeira; Anguilla; Portugal; Quintana Roo; Maldives; Bermuda; Eritrea; Yemen; Tonga; Papua; Venezuelan Antilles; Thailand; Colombia; Dominica; Haiti; Aves I.; Seychelles; Azores; Bonaire; Lesser Sunda Is.; Cuba; Palau; Virgin Islands, U.S.; New Zealand; Midway Is.; Sint Eustatius; Tamaulipas; Philippines; Bahrain; Ecuador; Sumatera; Cocos (Keeling) Islands; Israel; Sarawak; Honshu; Madagascar; Sudan; Saudi Arabia; Myanmar; US Line Is.; Comoros; Mayotte; Cyprus; Kalimantan; Kermadec Is.; Saba; Equatorial Guinea; Ghana; New Caledonia; Tuvalu; Northern Territory; Antigua and Barbuda; Spain; Canary Is.; Bahamas; Angola; Coral Sea Is. Territory; Türkiye; Cook Islands; Cayman Islands; Ashmore-Cartier Is.; Bioko; Jawa; Guatemala; Singapore; Yucatán; Saint Martin (French part); Saint Helena, Ascension and Tristan da Cunha; Suriname; Nigeria; Togo; Ascension; Sierra Leone; Sonora; Tabasco; Sint Maarten (Dutch part); Congo, The Democratic Republic of the; Sulawesi; Laccadive Is.; Northern Mariana Islands; Tanzania, United Republic of; Guinea-Bissau; Iran, Islamic Republic of; Tokelau; Solomon Islands; Baja California; Belize; Oman; Jamaica; Sao Tome and Principe; Dominican Republic; Kiribati; South Africa; Qatar; Guinea; North Is.; British Indian Ocean Territory; Ogasawara-shoto; Martinique; Djibouti; Taiwan, Province of China; Grenada; Campeche; Mozambique; Congo; Curaçao; Somalia; Bali; Guadeloupe; Nicaragua; Costa Rica; Guam; Sinaloa; Veracruz; Sabah; Queensland; Viet Nam; Barbados; Mexico; Nansei-shoto; Turks and Caicos Islands; South Is.; United States Minor Outlying Islands; Rodrigues; French Polynesia; Pitcairn; Micronesia, Federated States of ; Revillagigedo Is.; Florida; Peru; Venezuela, Bolivarian Republic of; El Salvador; Michoacán; Hawaiian Is.; Guyana; United Arab Emirates; United States; Australia; Sri Lanka; Kuwait; Benin; Cameroon; French Guiana; Montserrat; Virgin Islands, British; Cabo Verde; Japan; Western Australia; Puerto Rico; Gambia; Côte d'Ivoire; Senegal; Wallis and Futuna; Bangladesh; Mauritius; Nicobar Is.; Gabon; Peninsular Malaysia; Honduras; Panama; Western Sahara; Saint Vincent and the Grenadines; Gujarat; Egypt; Kenya; Mozambique Channel Is.; Saint Lucia; Chile; Bonaire, Sint Eustatius and Saba; Timor-Leste; Pakistan; Niue; Samoa; Andaman Is.; Indonesia; Mauritania; French Southern Territories; Galápagos; China; Saint Kitts and Nevis; American Samoa; Christmas Island; Maluku; Liberia; Cambodia; Papua New Guinea; Vanuatu; India; Namibia; Fiji; Malaysia; Brazil; Trinidad and Tobago; Marshall Islands; Ireland; United Kingdom; Bosnia and Herzegovina; Albania; Libya; Lebanon; Croatia; Palestine, State of; Aruba; Bolivia, Plurinational States of; Greece; Saint Barthélemy; Italy; Malta; Tunisia; Montenegro; Syrian Arab Republic; Naoero; Brunei Darussalam; Korea, Republic of",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 4615,
+        "matched_at": "species",
+        "assessment_id": 285108125,
+        "year_published": "2025",
+        "status_name": "Least Concern",
+        "population_trend": "Increasing",
+        "systems": [
+          "Terrestrial",
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/4615/285108125"
+      }
+    },
+    {
+      "seed_name": "Hawksbill Turtle",
+      "seed_scientific_name": "Eretmochelys imbricata",
+      "name": "Hawksbill Turtle",
+      "scientific_name": "Eretmochelys imbricata",
+      "status": "CR",
+      "habitat": "Marine Intertidal - Mud Flats and Salt Flats; Marine Intertidal - Sandy Shoreline and/or Beaches, Sand Bars, Spits, Etc; Marine Neritic - Subtidal Muddy; Marine Neritic - Macroalgal/Kelp; Outer Reef Channel; Marine Oceanic - Epipelagic (0-200m); Foreslope (Outer Reef Slope); Marine Neritic - Subtidal Rock and Rocky Reefs; Marine Neritic - Seagrass (Submerged); Marine Intertidal - Mangrove Submerged Roots; Marine Neritic - Pelagic",
+      "threats": "Intentional use: (large scale) [harvest]; Unintentional effects: (large scale) [harvest]; Oil & gas drilling; Other impacts; Tourism & recreation areas; Intentional use: (subsistence/small scale) [harvest]; Oil spills; Recreational activities",
+      "conservation": "Trade management; Sub-national level; National level; International level; Site/area management; Harvest management; Site/area protection",
+      "region": "Solomon Islands; Saudi Arabia; Panama; China; Papua New Guinea; Sri Lanka; Colombia; Costa Rica; Guadeloupe; Equatorial Guinea; Philippines; Nicobar Is.; Guam; Somalia; Cayman Islands; Sierra Leone; Kuwait; Saint Kitts and Nevis; Campeche; Comoros; Cuba; Samoa; Seychelles; Sudan; Andaman Is.; Kenya; Mozambique Channel Is.; Micronesia, Federated States of ; Cambodia; Fiji; Bioko; Barbados; Martinique; Yemen; Iran, Islamic Republic of; Myanmar; Australia; British Indian Ocean Territory; Qatar; India; Malaysia; Mozambique; Mexico; American Samoa; Vanuatu; Honduras; Viet Nam; Ecuador; Virgin Islands, British; Madagascar; Venezuela, Bolivarian Republic of; Dominican Republic; Indonesia; Hawaiian Is.; Yucatán; Maldives; Mauritius; Nicaragua; Palau; Antigua and Barbuda; United Arab Emirates; Eritrea; Puerto Rico; Egypt; Tanzania, United Republic of; Mayotte; Trinidad and Tobago; Taiwan, Province of China; Japan; French Southern Territories; Grenada; Bahamas; Jamaica; Brazil; Thailand; Belize; Oman; El Salvador; Bahrain; Sao Tome and Principe; United States; Saint Martin (French part); Bonaire; Sint Eustatius; Bonaire, Sint Eustatius and Saba; Saba; Curaçao; Sint Maarten (Dutch part)",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 8005,
+        "matched_at": "species",
+        "assessment_id": 12881238,
+        "year_published": "2008",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial",
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/8005/12881238"
+      }
+    },
+    {
+      "seed_name": "Blue Whale",
+      "seed_scientific_name": "Balaenoptera musculus",
+      "name": "Blue Whale",
+      "scientific_name": "Balaenoptera musculus",
+      "status": "NT",
+      "habitat": "Marine Oceanic - Mesopelagic (200-1000m); Marine Oceanic - Epipelagic (0-200m); Marine Neritic - Pelagic",
+      "threats": "Habitat shifting & alteration; Intentional use: (large scale) [harvest]; Unintentional effects: (large scale) [harvest]; Oil & gas drilling; War, civil unrest & military exercises; Shipping lanes; Garbage & solid waste; Noise pollution; Herbicides and pesticides",
+      "conservation": "Species recovery",
+      "region": "Madeira; Russian Federation; France; Svalbard and Jan Mayen; Norway; United Kingdom; Gibraltar; Faroe Islands; Canary Is.; Iceland; Azores; Ireland; Portugal (mainland); Spain (mainland); Portugal; Spain",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 2477,
+        "matched_at": "species",
+        "assessment_id": 221061186,
+        "year_published": "2023",
+        "status_name": "Near Threatened",
+        "population_trend": "Increasing",
+        "systems": [
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/2477/221061186"
+      }
+    },
+    {
+      "seed_name": "Vaquita",
+      "seed_scientific_name": "Phocoena sinus",
+      "name": "Vaquita",
+      "scientific_name": "Phocoena sinus",
+      "status": "CR",
+      "habitat": "Marine Neritic - Pelagic; Marine Oceanic - Epipelagic (0-200m)",
+      "threats": "Unintentional effects: (large scale) [harvest]",
+      "conservation": "Harvest management; Species recovery; Site/area protection; Formal education; Training; Awareness & communications; Resource & habitat protection; National level; Linked enterprises & livelihood alternatives; Site/area management",
+      "region": "Baja California; Sonora; Mexico",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 17028,
+        "matched_at": "species",
+        "assessment_id": 214541137,
+        "year_published": "2022",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/17028/214541137"
+      }
+    },
+    {
+      "seed_name": "Whale Shark",
+      "seed_scientific_name": "Rhincodon typus",
+      "name": "Whale Shark",
+      "scientific_name": "Rhincodon typus",
+      "status": "EN",
+      "habitat": "Marine Oceanic - Bathypelagic (1000-4000m); Marine Oceanic - Mesopelagic (200-1000m); Marine Oceanic - Epipelagic (0-200m); Marine Neritic - Pelagic",
+      "threats": "Oil & gas drilling; Recreational activities; Unintentional effects: (large scale) [harvest]; Unintentional effects: (subsistence/small scale) [harvest]; Intentional use: (large scale) [harvest]; Intentional use: (subsistence/small scale) [harvest]; Shipping lanes; Habitat shifting & alteration",
+      "conservation": "National level; Site/area protection; Species recovery; Trade management; Harvest management; International level; National level",
+      "region": "Taiwan, Province of China; Japan; Yemen; United Arab Emirates; Saudi Arabia; Qatar; Pakistan; Oman; Jordan; Israel; Iraq; Iran, Islamic Republic of; Bahrain; Togo; Tanzania, United Republic of; Sudan; South Africa; Somalia; Sierra Leone; Senegal; Sao Tome and Principe; Nigeria; Namibia; Mozambique; Mauritania; Madagascar; Liberia; Kenya; Guinea-Bissau; Guinea; Tonga; Tokelau; Solomon Islands; Samoa; Pitcairn; Papua New Guinea; Niue; New Zealand; New Caledonia; Naoero; Micronesia, Federated States of ; Marshall Islands; Puerto Rico; Kiribati; French Polynesia; Fiji; Cook Islands; Australia; American Samoa; Montserrat; Martinique; Jamaica; Haiti; Guadeloupe; Mexico; Barbados; Honduras; Guatemala; El Salvador; Costa Rica; Belize; Bahamas; Aruba; Antigua and Barbuda; Portugal; Anguilla; Nicaragua; Panama; Egypt; Morocco; Western Sahara; Cayman Islands; Canada; Cuba; United States; Curaçao; Dominica; Grenada; Tuvalu; Vanuatu; Wallis and Futuna; Saint Kitts and Nevis; Saint Lucia; Saint Martin (French part); Brazil; Saint Vincent and the Grenadines; Sint Maarten (Dutch part); Chile; Turks and Caicos Islands; Virgin Islands, British; Colombia; Ecuador; French Guiana; Guyana; Virgin Islands, U.S.; Peru; Suriname; Venezuela, Bolivarian Republic of; Bangladesh; Brunei Darussalam; Cambodia; India; China; Indonesia; Malaysia; Maldives; Myanmar; Philippines; Thailand; Viet Nam; Angola; Benin; Cameroon; Cabo Verde; Congo; Congo, The Democratic Republic of the; Côte d'Ivoire; Djibouti; Equatorial Guinea; Eritrea; Gabon; Gambia; Ghana; Trindade; Kuwait; Azores; Madeira; Portugal (mainland); Ascension; Saint Helena (main island); Christmas Island; Cocos (Keeling) Islands; Norfolk Island; Easter Is.; Comoros; Dominican Republic; Ecuador (mainland); Galápagos; Timor-Leste; Mayotte; Réunion; Clipperton I.; France; Saint Barthélemy; Andaman Is.; Nicobar Is.; Bonaire, Sint Eustatius and Saba; Kuril Is.; Singapore; Chagos Archipelago; Palau; Mauritius; Korea, Republic of; Canary Is.; Seychelles; Spain; Bermuda; Trinidad and Tobago; Sri Lanka; Northern Mariana Islands; United States Minor Outlying Islands; Howland-Baker Is.; Wake Is.; Guam; Johnston I.; Hawaiian Is.; Russian Federation; Central Asian Russia; British Indian Ocean Territory; Saint Helena, Ascension and Tristan da Cunha",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 19488,
+        "matched_at": "species",
+        "assessment_id": 126673248,
+        "year_published": "2025",
+        "status_name": "Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/19488/126673248"
+      }
+    },
+    {
+      "seed_name": "Addax",
+      "seed_scientific_name": "Addax nasomaculatus",
+      "name": "Addax",
+      "scientific_name": "Addax nasomaculatus",
+      "status": "CR",
+      "habitat": "Desert - Hot; Grassland - Subtropical/Tropical Dry; Savanna - Dry",
+      "threats": "Nomadic grazing; Droughts; Intentional use (species is the target); Oil & gas drilling",
+      "conservation": "Site/area protection; Reintroduction; National level",
+      "region": "Algeria; Western Sahara; Sudan; Morocco; Egypt; Chad; Niger; Tunisia; Mauritania; Libya",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 512,
+        "matched_at": "species",
+        "assessment_id": 50180603,
+        "year_published": "2016",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/512/50180603"
+      }
+    },
+    {
+      "seed_name": "Arabian Oryx",
+      "seed_scientific_name": "Oryx leucoryx",
+      "name": "Arabian Oryx",
+      "scientific_name": "Oryx leucoryx",
+      "status": "VU",
+      "habitat": "Desert - Hot",
+      "threats": "Intentional use (species is the target); Housing & urban areas; Droughts; Scale Unknown/Unrecorded",
+      "conservation": "Awareness & communications; Reintroduction; National level; Site/area protection; International level",
+      "region": "Saudi Arabia; Yemen; Syrian Arab Republic; Iraq; Sinai; United Arab Emirates; Oman; Kuwait; Jordan; Israel; Egypt",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 15569,
+        "matched_at": "species",
+        "assessment_id": 50191626,
+        "year_published": "2017",
+        "status_name": "Vulnerable",
+        "population_trend": "Stable",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/15569/50191626"
+      }
+    },
+    {
+      "seed_name": "Gobi Bear",
+      "seed_scientific_name": "Ursus arctos gobiensis",
+      "name": "Brown Bear",
+      "scientific_name": "Ursus arctos",
+      "status": "LC",
+      "habitat": "Artificial/Marine - Mari/Brackishculture Ponds; Artificial/Marine - Marine Anthropogenic Structures; Artificial/Marine - Mariculture Cages; Artificial/Aquatic - Canals and Drainage Channels, Ditches; Artificial/Aquatic - Karst and Other Subterranean Hydrological Systems (human-made); Grassland - Tundra; Introduced vegetation; Rocky areas (eg. inland cliffs, mountain peaks); Wetlands (inland) - Tundra Wetlands (incl. pools and temporary waters from snowmelt); Wetlands (inland) - Bogs, Marshes, Swamps, Fens, Peatlands; Shrubland - Boreal; Forest - Boreal; Marine Intertidal - Salt Marshes (Emergent Grasses); Forest - Subarctic; Shrubland - Mediterranean-type Shrubby Vegetation; Artificial/Aquatic - Seasonally Flooded Agricultural Land; Caves and Subterranean Habitats (non-aquatic) - Caves; Artificial/Terrestrial - Pastureland; Artificial/Terrestrial - Arable Land; Artificial/Terrestrial - Plantations; Grassland - Temperate; Shrubland - Subarctic; Forest - Temperate; Shrubland - Temperate",
+      "threats": "Nomadic grazing; Acid rain; Renewable energy; Commercial & industrial areas; Small-holder farming; Light pollution; Increase in fire frequency/intensity; Unintentional effects (species is not the target); Noise pollution; Scale Unknown/Unrecorded; Work & other activities; Persecution/control; Agro-industry farming; Abstraction of surface water (domestic use); Habitat shifting & alteration; Small-holder plantations; Small-holder grazing, ranching or farming; Recreational activities; Motivation Unknown/Unrecorded; War, civil unrest & military exercises; Garbage & solid waste; Intentional use (species is the target); Mining & quarrying; Sewage; Temperature extremes; Tourism & recreation areas; Scale Unknown/Unrecorded; Utility & service lines; Agro-industry grazing, ranching or farming; Oil & gas drilling; Unintentional effects: (large scale) [harvest]; Housing & urban areas; Agro-industry plantations; Roads & railroads; Scale Unknown/Unrecorded; Shifting agriculture; Unintentional effects: (subsistence/small scale) [harvest]; Unintentional effects (species is not the target)",
+      "conservation": "Site/area management; Trade management; Non-monetary values; Benign introduction; National level; Linked enterprises & livelihood alternatives; Species recovery; Limiting population growth; Conservation payments; Policies and regulations; International level; Genome resource bank; Market forces; Training; Private sector standards & codes; Awareness & communications; Harvest management; National level; Formal education; International level; Reintroduction",
+      "region": "Slovakia; Romania; Italy (mainland); Andorra; Albania; Montenegro; Finland; Hungary; France; Spain (mainland); Poland; Ukraine; Bulgaria; Portugal (mainland); Portugal; Czechia; Belarus; North Macedonia; Greece; Kosovo; Türkiye; Germany; Switzerland; Latvia; Ukraine (main part); Russian Federation; Italy; Liechtenstein; Slovenia; Moldova; France (mainland); Sweden; Spain; Estonia; Türkiye-in-Europe; Greece (mainland); Bosnia and Herzegovina; Norway; Austria; Serbia; Croatia; Lithuania; Serbia; European Russia; Northwest European Russia; Central European Russia; East European Russia; North European Russia",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 41688,
+        "matched_at": "species_fallback",
+        "assessment_id": 216873475,
+        "year_published": "2025",
+        "status_name": "Least Concern",
+        "population_trend": "Stable",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/41688/216873475",
+        "note": "IUCN has no assessment for subspecies 'Ursus arctos gobiensis'; showing species-level data for 'Ursus arctos'."
+      }
+    },
+    {
+      "seed_name": "Black Rhinoceros",
+      "seed_scientific_name": "Diceros bicornis",
+      "name": "Black Rhinoceros",
+      "scientific_name": "Diceros bicornis",
+      "status": "CR",
+      "habitat": "Savanna - Dry; Shrubland - Subtropical/Tropical Dry; Desert - Cold",
+      "threats": "Intentional use (species is the target); Other ecosystem modifications; War, civil unrest & military exercises; Unspecified species",
+      "conservation": "Trade management; Harvest management",
+      "region": "Ethiopia; Zambia; Kenya; Rwanda; Chad; Zimbabwe; Namibia; Tanzania, United Republic of; Cameroon; Mozambique; Angola; Malawi; Eswatini; Botswana; South Africa; Somalia; Nigeria; Niger; Uganda; Togo; South Sudan; Sudan; Benin; Burkina Faso; Central African Republic; Congo, The Democratic Republic of the; Eritrea",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 6557,
+        "matched_at": "species",
+        "assessment_id": 152728945,
+        "year_published": "2020",
+        "status_name": "Critically Endangered",
+        "population_trend": "Increasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/6557/152728945"
+      }
+    },
+    {
+      "seed_name": "African Wild Dog",
+      "seed_scientific_name": "Lycaon pictus",
+      "name": "African Wild Dog",
+      "scientific_name": "Lycaon pictus",
+      "status": "EN",
+      "habitat": "Forest - Subtropical/Tropical Moist Montane; Desert - Hot; Forest - Subtropical/Tropical Mangrove Vegetation Above High Tide Level; Savanna - Dry; Savanna - Moist; Shrubland - Subtropical/Tropical Dry; Grassland - Subtropical/Tropical Dry; Forest - Subtropical/Tropical Dry; Shrubland - Subtropical/Tropical Moist",
+      "threats": "Oil & gas drilling; Temperature extremes; Intentional use (species is the target); Unspecified species; Unspecified species; War, civil unrest & military exercises; Commercial & industrial areas; Mining & quarrying; Nomadic grazing; Housing & urban areas; Small-holder grazing, ranching or farming; Persecution/control; Unintentional effects: (subsistence/small scale) [harvest]; Small-holder farming; Agro-industry grazing, ranching or farming; Roads & railroads; Unintentional effects (species is not the target); Agro-industry farming",
+      "conservation": "Formal education; Species recovery; Linked enterprises & livelihood alternatives; Site/area management; Reintroduction; Site/area protection; Training; Non-monetary values; Awareness & communications; International level; Sub-national level; National level; Resource & habitat protection; Habitat & natural process restoration; Policies and regulations; Conservation payments; Private sector standards & codes; International level; National level; Invasive/problematic species control",
+      "region": "Angola; Algeria; Rwanda; Ethiopia; Kenya; Togo; Namibia; Guinea; Egypt; Côte d'Ivoire; Guinea-Bissau; Mozambique; Mauritania; Zimbabwe; Tanzania, United Republic of; Ghana; Benin; Botswana; Senegal; Sudan; Burkina Faso; Mali; Eswatini; Burundi; Cameroon; Malawi; Gambia; Niger; South Sudan; Central African Republic; Chad; Uganda; Eritrea; Nigeria; Sierra Leone; South Africa; Congo, The Democratic Republic of the; Zambia; Gabon",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 12436,
+        "matched_at": "species",
+        "assessment_id": 221299510,
+        "year_published": "2025",
+        "status_name": "Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/12436/221299510"
+      }
+    },
+    {
+      "seed_name": "Saiga Antelope",
+      "seed_scientific_name": "Saiga tatarica",
+      "name": "Saiga",
+      "scientific_name": "Saiga tatarica",
+      "status": "NT",
+      "habitat": "Grassland - Temperate",
+      "threats": "Problematic native species/diseases; Work & other activities; Temperature extremes; Unintentional effects (species is not the target); Trend Unknown/Unrecorded; Intentional use (species is the target)",
+      "conservation": "Awareness & communications; Trade management; Site/area management; Sub-national level; Harvest management; National level; Site/area protection; National level; Species recovery; Formal education; Sub-national level; Reintroduction",
+      "region": "Russian Federation; Moldova; Ukraine; Romania; Ukraine (main part); European Russia; South European Russia",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 19832,
+        "matched_at": "species",
+        "assessment_id": 233985067,
+        "year_published": "2025",
+        "status_name": "Near Threatened",
+        "population_trend": "Increasing",
+        "systems": [
+          "Terrestrial"
+        ],
+        "url": "https://www.iucnredlist.org/species/19832/233985067"
+      }
+    },
+    {
+      "seed_name": "Axolotl",
+      "seed_scientific_name": "Ambystoma mexicanum",
+      "name": "Axolotl",
+      "scientific_name": "Ambystoma mexicanum",
+      "status": "CR",
+      "habitat": "Artificial/Aquatic - Water Storage Areas (over 8ha); Artificial/Aquatic - Canals and Drainage Channels, Ditches; Wetlands (inland) - Permanent Freshwater Lakes (over 8ha)",
+      "threats": "Intentional use (species is the target); Housing & urban areas; Type Unknown/Unrecorded; Tourism & recreation areas; Type Unknown/Unrecorded; Garbage & solid waste; Unspecified species; Sewage; Type Unknown/Unrecorded; Named species; Named species",
+      "conservation": "Resource & habitat protection; Habitat & natural process restoration; Reintroduction; Invasive/problematic species control",
+      "region": "México Distrito Federal; Mexico",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 1095,
+        "matched_at": "species",
+        "assessment_id": 53947343,
+        "year_published": "2020",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Freshwater (=Inland waters)"
+        ],
+        "url": "https://www.iucnredlist.org/species/1095/53947343"
+      }
+    },
+    {
+      "seed_name": "Chinese Giant Salamander",
+      "seed_scientific_name": "Andrias davidianus",
+      "name": "Chinese Giant Salamander",
+      "scientific_name": "Andrias davidianus",
+      "status": "CR",
+      "habitat": "Wetlands (inland) - Permanent Rivers/Streams/Creeks (includes waterfalls); Wetlands (inland) - Karst and Other Subterranean Hydrological Systems (inland)",
+      "threats": "Large dams; Seepage from mining; Unintentional effects: (large scale) [harvest]; Herbicides and pesticides; Soil erosion, sedimentation; Introduced genetic material; Problematic native species/diseases; Subsistence/artisinal aquaculture; Industrial aquaculture; Intentional use: (large scale) [harvest]; Intentional use: (subsistence/small scale) [harvest]; Small dams; Named species",
+      "conservation": "National level; Resource & habitat protection; Trade management; Harvest management; Species recovery; Captive breeding/artificial propagation; Site/area protection; Awareness & communications; Site/area management; Invasive/problematic species control",
+      "region": "Shaanxi; Sichuan; Gansu; Henan; Shanxi; Anhui; Fujian; Yunnan; Guangdong; Guangxi; Hebei; Qinghai; Zhejiang; Guizhou; Hunan; Jiangxi; Chongqing; China",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 179010104,
+        "matched_at": "species",
+        "assessment_id": 48438418,
+        "year_published": "2023",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Freshwater (=Inland waters)"
+        ],
+        "url": "https://www.iucnredlist.org/species/179010104/48438418"
+      }
+    },
+    {
+      "seed_name": "European Eel",
+      "seed_scientific_name": "Anguilla anguilla",
+      "name": "European Eel",
+      "scientific_name": "Anguilla anguilla",
+      "status": "CR",
+      "habitat": "Artificial/Aquatic - Salt Exploitation Sites; Artificial/Aquatic - Aquaculture Ponds; Artificial/Aquatic - Water Storage Areas (over 8ha); Wetlands (inland) - Permanent Freshwater Lakes (over 8ha); Marine Neritic - Estuaries; Marine Neritic - Subtidal Rock and Rocky Reefs; Artificial/Aquatic - Ponds (below 8ha); Artificial/Marine - Mari/Brackishculture Ponds; Wetlands (inland) - Permanent Saline, Brackish or Alkaline Marshes/Pools; Marine Neritic - Macroalgal/Kelp; Wetlands (inland) - Permanent Inland Deltas; Marine Intertidal - Rocky Shoreline; Wetlands (inland) - Seasonal/Intermittent Saline, Brackish or Alkaline Lakes and Flats; Artificial/Aquatic - Excavations (open); Artificial/Aquatic - Wastewater Treatment Areas; Wetlands (inland) - Freshwater Springs and Oases; Marine Intertidal - Tidepools; Artificial/Aquatic - Irrigated Land (includes irrigation channels); Wetlands (inland) - Permanent Rivers/Streams/Creeks (includes waterfalls); Artificial/Aquatic - Seasonally Flooded Agricultural Land; Marine Oceanic - Mesopelagic (200-1000m); Wetlands (inland) - Seasonal/Intermittent Freshwater Marshes/Pools (under 8ha); Marine Oceanic - Epipelagic (0-200m); Marine Neritic - Subtidal Muddy; Wetlands (inland) - Shrub Dominated Wetlands; Wetlands (inland) - Bogs, Marshes, Swamps, Fens, Peatlands; Marine Intertidal - Mud Flats and Salt Flats; Marine Neritic - Seagrass (Submerged); Marine Neritic - Pelagic; Marine Neritic - Subtidal Loose Rock/pebble/gravel; Marine Intertidal - Mangrove Submerged Roots; Wetlands (inland) - Alpine Wetlands (includes temporary waters from snowmelt); Marine Intertidal - Sandy Shoreline and/or Beaches, Sand Bars, Spits, Etc; Marine Intertidal - Salt Marshes (Emergent Grasses); Wetlands (inland) - Seasonal/Intermittent Saline, Brackish or Alkaline Marshes/Pools; Artificial/Aquatic - Canals and Drainage Channels, Ditches; Marine Intertidal - Shingle and/or Pebble Shoreline and/or Beaches; Marine Neritic - Subtidal Sandy; Wetlands (inland) - Seasonal/Intermittent/Irregular Rivers/Streams/Creeks; Wetlands (inland) - Karst and Other Subterranean Hydrological Systems (inland); Wetlands (inland) - Seasonal/Intermittent Freshwater Lakes (over 8ha); Artificial/Aquatic - Karst and Other Subterranean Hydrological Systems (human-made); Artificial/Marine - Marine Anthropogenic Structures; Marine Neritic - Subtidal Sandy-Mud; Wetlands (inland) - Permanent Freshwater Marshes/Pools (under 8ha); Wetlands (inland) - Permanent Saline, Brackish or Alkaline Lakes",
+      "threats": "Unspecified species; Intentional use: (subsistence/small scale) [harvest]; Acid rain; Habitat shifting & alteration; Agro-industry plantations; Oil & gas drilling; Small dams; Large dams; Roads & railroads; Abstraction of ground water (agricultural use); Agro-industry farming; Problematic native species/diseases; Herbicides and pesticides; Abstraction of surface water (commercial use); Named species; Storms & flooding; Unintentional effects: (large scale) [harvest]; Thermal pollution; Seepage from mining; Abstraction of surface water (domestic use); Renewable energy; Abstraction of surface water (agricultural use); Abstraction of ground water (domestic use); Light pollution; Sewage; Abstraction of ground water (commercial use); Utility & service lines; Agro-industry grazing, ranching or farming; Droughts; Run-off; Housing & urban areas; Commercial & industrial areas; Tourism & recreation areas; Other impacts",
+      "conservation": "Harvest management; Trade management; International level; National level; International level; National level; Site/area management; Habitat & natural process restoration",
+      "region": "Albania; Austria; Belgium; Bosnia and Herzegovina; Iceland; Portugal (mainland); Bulgaria; Portugal; Romania; Cyprus; Azores; Slovenia; Malta; Serbia; Greece (mainland); Italy (mainland); North Macedonia; Kaliningrad; Sicilia; Croatia; Czechia; Lithuania; Switzerland; Northern Ireland; Denmark; Ireland; Ukraine; Germany; Monaco; Türkiye; Norway; Estonia; France; Belarus; Netherlands; Guernsey; Montenegro; Serbia; Russian Federation; Latvia; Corsica; Spain (mainland); East Aegean Is.; Luxembourg; Poland; United Kingdom; Slovakia; Moldova; Hungary; Gibraltar; Faroe Islands; Kriti; Selvagens; Spain; Italy; Spanish North African Territories; Canary Is.; Ukraine (main part); Finland; Jersey; Northwest European Russia; France (mainland); Sardegna; Madeira; Isle of Man; European Russia; Türkiye-in-Europe; Great Britain; North European Russia; South European Russia; Kosovo; Sweden; Krym; Baleares; Greece",
+      "population": null,
+      "description": null,
+      "fun_fact": null,
+      "image": null,
+      "iucn": {
+        "sis_id": 60344,
+        "matched_at": "species",
+        "assessment_id": 288387541,
+        "year_published": "2026",
+        "status_name": "Critically Endangered",
+        "population_trend": "Decreasing",
+        "systems": [
+          "Freshwater (=Inland waters)",
+          "Marine"
+        ],
+        "url": "https://www.iucnredlist.org/species/60344/288387541"
+      }
+    }
+  ],
+  "unmatched": []
+}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+{% from "_daily_calendar.html" import render_daily_calendar %}
+
+{% block content %}
+
+<div class="page daily-calendar-page">
+
+    <div class="page-head">
+
+        <span class="eyebrow">
+            Daily challenge
+        </span>
+
+        <h1>
+            Daily calendar
+        </h1>
+
+        <p>
+            {% if daily_streak %}
+            Your daily streak is {{ daily_streak }} day{{ '' if daily_streak == 1 else 's' }}.
+            {% else %}
+            Play the daily challenge on consecutive days to start a streak.
+            {% endif %}
+            Track correct, incorrect and unvisited days for the month.
+        </p>
+
+    </div>
+
+
+    {{ render_daily_calendar(calendar, true) }}
+
+
+    {% include "_daily_streak_note.html" %}
+
+
+    <div class="result-buttons">
+
+        <a href="/daily">
+            Play daily challenge
+        </a>
+
+        <a href="/progress">
+            View your journey
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

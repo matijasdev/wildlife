@@ -1,0 +1,239 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+
+{% block content %}
+
+
+<div class="page how-to-page">
+
+    <div class="page-head">
+
+        <span class="eyebrow">
+            Getting started
+        </span>
+
+        <h1>
+            How to play
+        </h1>
+
+        <p>
+            Compare two endangered species, guess which one is closer to
+            extinction and learn about the wildlife behind every answer.
+        </p>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <div class="step-head">
+
+                <span class="step-num">1</span>
+
+                <h3>
+                    Compare
+                </h3>
+
+            </div>
+
+            <p>
+                You are shown two species side by side, with a photo,
+                scientific name and the biome they live in.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-head">
+
+                <span class="step-num">2</span>
+
+                <h3>
+                    Guess
+                </h3>
+
+            </div>
+
+            <p>
+                Pick the species you think is more endangered. Only the
+                answer is judged — never the appearance of the animal.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-head">
+
+                <span class="step-num">3</span>
+
+                <h3>
+                    Learn
+                </h3>
+
+            </div>
+
+            <p>
+                After each round, you'll see both species' conservation status
+                and can open a full profile with its habitat, range and key
+                facts, so you learn why the answer was correct.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <section class="panel">
+
+        <h2 class="section-title">
+            {{ icon('info') }} Conservation statuses
+        </h2>
+
+        <p class="panel-lead">
+            Species are ranked by their IUCN Red List status. The more
+            threatened status is always the correct answer.
+        </p>
+
+        <ul class="status-legend">
+
+            <li><span class="status lc">LC</span> Least Concern</li>
+
+            <li><span class="status nt">NT</span> Near Threatened</li>
+
+            <li><span class="status vu">VU</span> Vulnerable</li>
+
+            <li><span class="status en">EN</span> Endangered</li>
+
+            <li><span class="status cr">CR</span> Critically Endangered</li>
+
+        </ul>
+
+    </section>
+
+
+    <section class="panel">
+
+        <h2 class="section-title">
+            {{ icon('award') }} Levels, badges and achievements
+        </h2>
+
+        <div class="score-rules">
+
+            <div class="score-rule is-vcentered">
+                <strong>+10</strong>
+                <span>XP for every correct answer</span>
+            </div>
+
+            <div class="score-rule">
+                <strong>+1 <span class="mini-streak-fire" aria-hidden="true">🔥</span></strong>
+                <span>More XP for each consecutive correct answer, up to 20 XP per answer</span>
+            </div>
+
+            <div class="score-rule">
+                <strong class="negative">-1</strong>
+                <span>Lose 1 XP on the first miss, then 2, then 3 for consecutive misses. XP never drops below 0.</span>
+            </div>
+
+            <div class="score-rule info-rule">
+
+                <div class="info-rule-head">
+
+                    <span class="info-rule-icon">
+                        🏆
+                    </span>
+
+                    <strong>
+                        Badges
+                    </strong>
+
+                </div>
+
+                <span class="rule-copy">
+                    Unlock badges by playing, exploring and improving.
+                </span>
+
+                <a href="/badges" class="card-button">
+                    View badges →
+                </a>
+
+            </div>
+
+            <div class="score-rule info-rule">
+
+                <div class="info-rule-head">
+
+                    <span class="info-rule-icon">
+                        <span class="daily-streak-flame" aria-hidden="true">🔥</span>
+                    </span>
+
+                    <strong>
+                        Daily streaks
+                    </strong>
+
+                </div>
+
+                <span class="rule-copy">
+                    Keep the blue flame alive by playing the daily challenge
+                    on back-to-back days.
+                </span>
+
+                <a href="/daily" class="card-button">
+                    Play daily →
+                </a>
+
+            </div>
+
+            <div class="score-rule info-rule">
+
+                <div class="info-rule-head">
+
+                    <span class="info-rule-icon">
+                        {{ icon('trending', 20) }}
+                    </span>
+
+                    <strong>
+                        Achievements
+                    </strong>
+
+                </div>
+
+                <span class="rule-copy">
+                    Follow your progress toward streak, discovery and accuracy
+                    goals. Badges are the rewards.
+                </span>
+
+                <a href="/achievements" class="card-button">
+                    View achievements →
+                </a>
+
+            </div>
+
+        </div>
+
+        <p class="panel-lead panel-lead-bottom">
+            Your XP comes from your score and levels up over time.
+        </p>
+
+    </section>
+
+
+    <div class="result-buttons">
+
+        <a href="/game">
+            Play now
+        </a>
+
+    </div>
+
+</div>
+
+
+{% endblock %}

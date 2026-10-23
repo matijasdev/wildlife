@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="locked-page">
+
+    <span class="locked-page-icon">
+        {{ icon('lock', 30) }}
+    </span>
+
+    <h1>Undiscovered species</h1>
+
+    <p>
+        You haven't met this species yet. Play a round to discover it
+        and unlock its details.
+    </p>
+
+    <a href="/game" class="locked-page-button">
+        Play a round
+    </a>
+
+</div>
+
+{% endblock %}

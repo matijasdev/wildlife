@@ -1,0 +1,328 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+{% from "_result_card.html" import result_card, new_sticker_notice %}
+
+{% block body_class %}{{ 'leveled-up' if leveled_up }}{% endblock %}
+
+{% block content %}
+
+<div class="result-page{{ ' milestone-' ~ streak_milestone if streak_milestone else '' }}">
+
+    {% if streak_milestone %}
+
+    <div class="milestone-celebration milestone-{{ streak_milestone }}" aria-hidden="true">
+
+        <span class="milestone-flash"></span>
+        <span class="milestone-burst"></span>
+
+        <span class="milestone-copy">
+
+            <strong>
+                {% if streak_milestone == 3 %}
+                ON FIRE!
+                {% elif streak_milestone == 5 %}
+                5 IN A ROW
+                {% elif streak_milestone == 10 %}
+                UNSTOPPABLE
+                {% else %}
+                LEGENDARY STREAK
+                {% endif %}
+            </strong>
+
+            <span>
+                {% if streak_milestone == 3 %}
+                3 correct in a row
+                {% elif streak_milestone == 5 %}
+                Combo unlocked
+                {% elif streak_milestone == 10 %}
+                10 correct in a row
+                {% else %}
+                20 correct in a row — rare achievement
+                {% endif %}
+            </span>
+
+        </span>
+
+    </div>
+
+    {% endif %}
+
+    {% if leveled_up or new_badges or new_stickers %}
+
+    <div class="notification-stack" aria-live="polite">
+
+        {% if leveled_up %}
+
+        <div class="levelup-banner">
+
+            <span class="levelup-sparks" aria-hidden="true">
+
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+
+            </span>
+
+            <div class="levelup-badge">
+
+                <span class="levelup-icon">{{ icon('award', 20) }}</span>
+
+                <span class="levelup-text">
+                    <strong>Level up!</strong>
+                    <span>You reached Level {{ new_level }}</span>
+                </span>
+
+            </div>
+
+            {% if new_unlocks %}
+
+            <p class="levelup-rewards">
+                New rewards:
+                {% for reward in new_unlocks %}
+                <span>{{ reward }}</span>
+                {% endfor %}
+                <a href="/profile/customize">choose yours →</a>
+            </p>
+
+            {% endif %}
+
+        </div>
+
+        {% endif %}
+
+        {% for badge in new_badges %}
+
+        <a
+            class="badge-notice"
+            href="/badges#badge-{{ badge.name|lower|replace(' ', '-') }}"
+        >
+
+            <span class="badge-notice-icon">
+                {{ badge.icon }}
+            </span>
+
+            <span class="levelup-text">
+                <strong>Badge unlocked!</strong>
+                <span>{{ badge.name }}</span>
+            </span>
+
+        </a>
+
+        {% endfor %}
+
+        {% if new_stickers %}
+        {{ new_sticker_notice(new_stickers) }}
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+    <div class="result-header">
+
+        <div class="result-header-copy">
+
+            {% if correct_answer %}
+
+                <span class="result-label success">
+                    Correct answer
+                </span>
+
+                <h1>
+                    Nice choice.
+                </h1>
+
+                <p>
+                    You identified the more endangered species.
+                </p>
+
+            {% else %}
+
+                <span class="result-label incorrect">
+                    Not quite
+                </span>
+
+                <h1>
+                    Keep learning.
+                </h1>
+
+                <p>
+                    The more endangered species was {{ correct.name }}.
+                </p>
+
+            {% endif %}
+
+        </div>
+
+
+        <div class="result-points {{ 'scored' if correct_answer else 'incorrect' }}">
+
+            {% if points != 0 %}
+
+                <span
+                    class="points-flight {{ 'from-left' if chosen.id == first.id else 'from-right' }}{{ ' negative' if points < 0 else '' }}"
+                    aria-hidden="true"
+                >
+                    {{ '+' if points > 0 else '' }}{{ points }}
+                </span>
+
+            <span class="points-fireworks{{ ' negative' if points < 0 else '' }}" aria-hidden="true">
+                {% for _ in range(16) %}
+                <span></span>
+                {% endfor %}
+            </span>
+            {% endif %}
+
+            <strong
+                class="points-value"
+                data-points="{{ points }}"
+            >{{ '+' if points > 0 else '' }}{{ points }}</strong>
+            <span>points</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="result-comparison">
+
+        {{ result_card(first, correct, chosen) }}
+
+
+        <div class="result-divider">
+            <span>VS</span>
+        </div>
+
+
+        {{ result_card(second, correct, chosen) }}
+
+    </div>
+
+
+    <section class="result-info result-info-action">
+
+        <div class="result-description">
+
+            <span class="result-small-label">
+                {{ icon('info', 14) }} About {{ first.name }}
+            </span>
+
+            <p>
+                {{ first.description }}
+            </p>
+
+        </div>
+
+
+        <div class="result-next">
+
+            <a href="/game">
+                <span>Next</span>
+            </a>
+
+        </div>
+
+
+        <div class="result-description">
+
+            <span class="result-small-label">
+                {{ icon('info', 14) }} About {{ second.name }}
+            </span>
+
+            <p>
+                {{ second.description }}
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<script>
+(function () {
+    const flight = document.querySelector(".points-flight");
+    const card = document.querySelector(".result-animal.chosen-animal");
+    const points = document.querySelector(".result-points");
+    const value = document.querySelector(".points-value");
+
+    if (!points || !value) {
+        return;
+    }
+
+    const target = Number(value.dataset.points) || 0;
+
+    function formatPoints(number) {
+        const rounded = Math.round(number);
+
+        return rounded > 0 ? "+" + rounded : String(rounded);
+    }
+
+    function countUp(duration) {
+        const start = performance.now();
+
+        function tick(now) {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+
+            value.textContent = formatPoints(target * eased);
+
+            if (progress < 1) {
+                requestAnimationFrame(tick);
+            }
+        }
+
+        requestAnimationFrame(tick);
+    }
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        value.textContent = formatPoints(target);
+        return;
+    }
+
+    value.textContent = "0";
+
+    if (!flight || !card || getComputedStyle(flight).display === "none") {
+        countUp(700);
+        return;
+    }
+
+    const cardBox = card.getBoundingClientRect();
+    const pointsBox = points.getBoundingClientRect();
+
+    const cardX = cardBox.left + cardBox.width / 2;
+    const cardY = cardBox.top + cardBox.height / 2;
+    const pointsX = pointsBox.left + pointsBox.width / 2;
+    const pointsY = pointsBox.top + pointsBox.height / 2;
+
+    flight.style.setProperty("--fly-x", (cardX - pointsX) + "px");
+    flight.style.setProperty("--fly-y", (cardY - pointsY) + "px");
+
+    const flightAnimation = typeof flight.getAnimations === "function"
+        ? flight.getAnimations()[0]
+        : null;
+
+    if (flightAnimation && flightAnimation.effect) {
+        const timing = flightAnimation.effect.getTiming();
+
+        window.setTimeout(
+            () => {
+                flight.remove();
+                countUp(Number(timing.duration) || 700);
+            },
+            (Number(timing.delay) || 0)
+            + (Number(timing.duration) || 700) * 0.7
+        );
+    } else {
+        countUp(700);
+    }
+})();
+</script>
+
+{% endblock %}

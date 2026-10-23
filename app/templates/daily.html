@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="game-container">
+
+    <div class="game-header">
+
+        <div class="game-streak">
+            <span class="daily-flame-icon" aria-hidden="true">🔥</span> Daily
+        </div>
+
+        <div class="round-label">
+            Daily Challenge
+        </div>
+
+        <div class="game-score">
+            One attempt
+        </div>
+
+    </div>
+
+
+    <div class="round-progress">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <h1>
+        Which animal is more endangered?
+    </h1>
+
+    <p class="subtitle">
+        Today's wildlife challenge.
+    </p>
+
+    <div class="daily-calendar-link">
+        <a href="/daily/calendar" class="card-button daily-calendar-button">
+            {{ icon('calendar', 15) }} Daily calendar
+        </a>
+
+        <div class="daily-streak-strip">
+            <span class="daily-streak-strip-label">
+                Milestones pay out automatically
+            </span>
+
+            <div class="daily-streak-milestones">
+                {% for days, xp in [(3, 20), (7, 50), (14, 100), (30, 200), (60, 400), (100, 750)] %}
+                <span class="daily-streak-milestone">
+                    <strong>{{ days }}</strong>
+                    <small>days</small>
+                    <em>+{{ xp }} XP</em>
+                </span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+
+    <form method="POST" action="/daily/answer">
+
+        <input
+            type="hidden"
+            name="csrf_token"
+            value="{{ csrf_token() }}"
+        >
+
+
+        <div class="comparison">
+
+            <button
+                type="submit"
+                class="animal-card-game"
+                name="answer"
+                value="{{ first.id }}"
+            >
+
+                <div class="animal-image">
+                    <img
+                        src="/static/images/species/{{ first.image }}?v={{ species_image_version }}"
+                        alt="{{ first.name }}"
+                    >
+                </div>
+
+                <div class="animal-card-content">
+
+                    <h2>
+                        {{ first.name }}
+                    </h2>
+
+                    <p class="scientific-name">
+                        {{ first.scientific_name }}
+                    </p>
+
+                </div>
+
+            </button>
+
+
+            <div class="versus">
+                VS
+            </div>
+
+
+            <button
+                type="submit"
+                class="animal-card-game"
+                name="answer"
+                value="{{ second.id }}"
+            >
+
+                <div class="animal-image">
+                    <img
+                        src="/static/images/species/{{ second.image }}?v={{ species_image_version }}"
+                        alt="{{ second.name }}"
+                    >
+                </div>
+
+                <div class="animal-card-content">
+
+                    <h2>
+                        {{ second.name }}
+                    </h2>
+
+                    <p class="scientific-name">
+                        {{ second.scientific_name }}
+                    </p>
+
+                </div>
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <div class="daily-habitats">
+
+        <div class="info-card habitat-card">
+            <span class="card-title">Where they live</span>
+            <h2 class="card-species">{{ first.name }}</h2>
+            <p class="habitat-line">
+                {{ first.habitat }}
+            </p>
+        </div>
+
+        <div class="daily-habitats-gap" aria-hidden="true"></div>
+
+        <div class="info-card habitat-card">
+            <span class="card-title">Where they live</span>
+            <h2 class="card-species">{{ second.name }}</h2>
+            <p class="habitat-line">
+                {{ second.habitat }}
+            </p>
+        </div>
+
+    </div>
+
+
+</div>
+
+{% endblock %}

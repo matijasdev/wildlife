@@ -1,0 +1,184 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+{% set query = ('biome=' ~ selected_biome ~ '&') if selected_biome else '' %}
+
+<div class="species-page">
+
+    <div class="species-intro">
+
+        <h1>Explore Wildlife</h1>
+
+        <p>
+            Your reference guide to the wildlife you have encountered. Answer
+            comparisons to discover species, then complete achievements and
+            biomes to earn their stickers in the field journal.
+        </p>
+
+        <span class="explore-discovered-count">
+            {{ discovered_ids|length }} of {{ counts.values()|sum }} species discovered
+        </span>
+
+    </div>
+
+
+    <div class="explore-filters" role="navigation" aria-label="Filter by biome">
+
+        <a
+            href="/species"
+            class="explore-filter{{ ' is-active' if not selected_biome else '' }}"
+        >
+            All
+            <span>{{ counts.values()|sum }}</span>
+        </a>
+
+        {% for biome in biomes %}
+
+        <a
+            href="/species?biome={{ biome }}"
+            class="explore-filter{{ ' is-active' if selected_biome == biome else '' }}"
+        >
+            {{ biome }}
+            <span>{{ counts[biome] }}</span>
+        </a>
+
+        {% endfor %}
+
+    </div>
+
+
+    <p class="explore-summary">
+        {% if total %}
+        Showing {{ (page - 1) * per_page + 1 }}–{{ [(page - 1) * per_page + animals|length, total]|min }}
+        of {{ total }} species{% if selected_biome %} in {{ selected_biome }}{% endif %}
+        {% else %}
+        No species in this biome yet.
+        {% endif %}
+    </p>
+
+
+    <div class="species-grid">
+
+        {% for animal in animals %}
+
+        {% if animal.id in discovered_ids %}
+
+        {% set is_new = animal.id in new_species_ids %}
+
+        <a
+            href="/species/{{ animal.id }}"
+            class="species-card{{ ' is-new' if is_new else '' }}"
+        >
+
+            {% if is_new %}
+            <span class="species-new-badge">
+                New species
+            </span>
+            {% endif %}
+
+            <img
+                loading="lazy"
+                src="/static/images/species/{{ animal.image }}?v={{ species_image_version }}"
+                alt="{{ animal.name }}"
+            >
+
+            <div class="species-card-content">
+
+                <div class="species-card-head">
+
+                    <h2>{{ animal.name }}</h2>
+
+                    <span class="status {{ animal.status|lower }}">
+                        {{ animal.status }}
+                    </span>
+
+                </div>
+
+                <p class="scientific-name">
+                    {{ animal.scientific_name }}
+                </p>
+
+                <p class="species-biome biome-{{ animal.biome|lower }}">
+                    {{ animal.biome }}
+                </p>
+
+            </div>
+
+        </a>
+
+        {% else %}
+
+        <div class="species-card locked-card">
+
+            <div class="locked-thumb">
+
+                <span class="locked-lock">
+                    {{ icon('lock', 28) }}
+                </span>
+
+            </div>
+
+            <div class="species-card-content">
+
+                <p class="locked-label">
+                    Undiscovered species
+                </p>
+
+                <p class="locked-hint">
+                    Play a round to discover it
+                </p>
+
+            </div>
+
+        </div>
+
+        {% endif %}
+
+        {% endfor %}
+
+    </div>
+
+
+    {% if total_pages > 1 %}
+
+    <div class="explore-pagination" role="navigation" aria-label="Species pages">
+
+        {% if page > 1 %}
+        <a
+            class="page-step"
+            href="/species?{{ query }}page={{ page - 1 }}"
+        >‹ Prev</a>
+        {% else %}
+        <span class="page-step is-disabled">‹ Prev</span>
+        {% endif %}
+
+        {% for number in range(1, total_pages + 1) %}
+
+        <a
+            href="/species?{{ query }}page={{ number }}"
+            class="page-number{{ ' is-active' if number == page else '' }}"
+            {% if number == page %}aria-current="page"{% endif %}
+        >{{ number }}</a>
+
+        {% endfor %}
+
+        {% if page < total_pages %}
+        <a
+            class="page-step"
+            href="/species?{{ query }}page={{ page + 1 }}"
+        >Next ›</a>
+        {% else %}
+        <span class="page-step is-disabled">Next ›</span>
+        {% endif %}
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+
+{% endblock %}

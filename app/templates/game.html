@@ -1,0 +1,458 @@
+{% extends "base.html" %}
+
+{% macro new_celebration() %}
+
+<span class="new-celebration" aria-hidden="true">
+
+    <span class="new-flash"></span>
+    <span class="new-ring"></span>
+    <span class="new-burst"></span>
+
+    {% for _ in range(12) %}
+    <span class="new-spark"></span>
+    {% endfor %}
+
+    <span class="new-celebration-label">New species!</span>
+
+</span>
+
+{% endmacro %}
+
+{% macro quest_tasks(tasks, inline_claim=False) %}
+
+{% for task in tasks.daily %}
+
+<div class="quest-mini{{ ' is-complete' if task.complete }}{{ ' is-claimed' if task.claimed }}">
+
+    <div class="quest-mini-top">
+
+        <span class="quest-mini-label">{{ task.label }}</span>
+
+        {% if task.complete and not task.claimed %}
+
+            <form method="POST" action="/tasks/claim" class="quest-mini-form">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="task_key" value="{{ task.key }}">
+                <input type="hidden" name="next" value="/game">
+                <button type="submit" class="quest-mini-claim" title="Claim {{ task.reward }} XP">
+                    Claim +{{ task.reward }} XP
+                </button>
+            </form>
+
+        {% elif task.claimed %}
+
+        <span class="quest-mini-value">Claimed</span>
+
+        {% else %}
+
+        <span class="quest-mini-value">{{ task.value }}/{{ task.target }}</span>
+
+        {% endif %}
+
+    </div>
+
+    <div class="quest-mini-bar">
+        <span style="width: {{ task.percent }}%"></span>
+    </div>
+
+</div>
+
+{% endfor %}
+
+{% endmacro %}
+
+{% block content %}
+
+<div class="game-container">
+
+    <div class="game-top">
+
+        <div class="game-question">
+
+            <h1>
+                Which animal is more endangered?
+            </h1>
+
+            <p>
+                Choose the animal with the higher conservation risk.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    {% if task_flash %}
+    <div class="info-card task-flash game-task-flash">
+        {{ task_flash }}
+    </div>
+    {% endif %}
+
+
+    <form id="game-answer-form" method="POST" action="/game/answer">
+
+        <input
+            type="hidden"
+            name="csrf_token"
+            value="{{ csrf_token() }}"
+        >
+        <input type="hidden" name="next" value="/game">
+
+    </form>
+
+
+    <div class="game-meta">
+
+            <div class="game-status">
+
+                <span class="game-points-line" title="Total points">
+                    <span class="nav-chip-emoji">⚡</span>
+                    <span>Points:</span>
+                    <strong
+                        id="game-points-value"
+                        data-target="{{ score }}"
+                        data-start="{{ score_before }}"
+                    >{{ score }}</strong>
+
+                    {% if score_change %}
+                    <span
+                        class="game-points-change {{ 'positive' if score_change > 0 else 'negative' }}"
+                        id="game-points-change"
+                        data-change="{{ score_change }}"
+                    >({{ '+' if score_change > 0 else '' }}{{ score_change }})</span>
+                    {% endif %}
+                </span>
+
+                <div class="game-streak">
+                    <span class="streak-icon">🔥</span>
+                    <span class="streak-text">Streak: <strong>{{ streak }}</strong></span>
+                </div>
+
+            </div>
+
+            <div
+                class="game-score streak-score{{ ' is-cold' if streak_points == 0 else '' }}"
+                style="--streak-scale: {{ streak_scale }};"
+                title="Points earned in this streak"
+                aria-label="Points earned in this streak: {{ streak_points }}"
+            >
+                <span class="streak-score-label">
+                    Total streak points
+                </span>
+
+                <span class="streak-score-value">
+                    <span class="streak-fire" aria-hidden="true">🔥</span>
+                    <strong
+                        id="streak-points-value"
+                        data-target="{{ streak_points }}"
+                        data-start="{{ streak_points_before }}"
+                    >{{ streak_points }}</strong>
+
+                    {% if streak_points_gained %}
+                    <span
+                        class="streak-gain"
+                        id="streak-points-gain"
+                        data-gain="{{ streak_points_gained }}"
+                    >(+{{ streak_points_gained }})</span>
+                    {% endif %}
+                </span>
+            </div>
+
+        </div>
+
+        <div class="comparison">
+
+            <button
+                type="submit"
+                class="animal-card-game{{ ' is-new' if first_new else '' }}"
+                form="game-answer-form"
+                name="answer"
+                value="{{ first.id }}"
+            >
+
+                <div class="animal-image">
+
+                    <img
+                        src="/static/images/species/{{ first.image }}?v={{ species_image_version }}"
+                        alt="{{ first.name }}"
+                    >
+
+                </div>
+
+                <div class="animal-card-content">
+
+                    <div>
+                        <h2>
+                            {{ first.name }}
+                        </h2>
+
+                        <p class="scientific-name">
+                            {{ first.scientific_name }}
+                        </p>
+                    </div>
+
+                    <span class="choose-label">
+                        Choose
+                    </span>
+
+                </div>
+
+                {% if first_new %}
+                {{ new_celebration() }}
+
+                <span class="new-badge">
+                    NEW!
+                </span>
+                {% endif %}
+
+            </button>
+
+
+            <div class="versus-column">
+
+                <div class="versus">
+                    VS
+                </div>
+
+                <section class="quest-rail" aria-label="Daily tasks">
+
+                    <div class="quest-rail-head">
+                        <span class="quest-kicker">
+                            Daily quests
+                            <strong>{{ tasks.daily_done }}/{{ tasks.daily_total }}</strong>
+                        </span>
+                        <a href="/tasks" class="quest-link">All tasks &rarr;</a>
+                    </div>
+
+                    <span class="quest-rail-week">
+                        Weekly {{ tasks.weekly_done }}/{{ tasks.weekly_total }}
+                    </span>
+
+                    <div class="quest-rail-grid">
+                        {{ quest_tasks(tasks, true) }}
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="animal-card-game{{ ' is-new' if second_new else '' }}"
+                form="game-answer-form"
+                name="answer"
+                value="{{ second.id }}"
+            >
+
+                <div class="animal-image">
+
+                    <img
+                        src="/static/images/species/{{ second.image }}?v={{ species_image_version }}"
+                        alt="{{ second.name }}"
+                    >
+
+                </div>
+
+                <div class="animal-card-content">
+
+                    <div>
+                        <h2>
+                            {{ second.name }}
+                        </h2>
+
+                        <p class="scientific-name">
+                            {{ second.scientific_name }}
+                        </p>
+                    </div>
+
+                    <span class="choose-label">
+                        Choose
+                    </span>
+
+                </div>
+
+                {% if second_new %}
+                {{ new_celebration() }}
+
+                <span class="new-badge">
+                    NEW!
+                </span>
+                {% endif %}
+
+            </button>
+
+        </div>
+
+
+    <section class="quest-strip quest-strip-compact mobile-quest-strip" aria-label="Daily tasks">
+
+        <div class="quest-compact-head">
+
+            <span class="quest-kicker">
+                Daily quests <strong>{{ tasks.daily_done }}/{{ tasks.daily_total }}</strong>
+            </span>
+
+            <span class="quest-week-inline">
+                Weekly {{ tasks.weekly_done }}/{{ tasks.weekly_total }}
+            </span>
+
+            <a href="/tasks" class="quest-link">Tasks →</a>
+
+        </div>
+
+        <div class="quest-mini-grid">
+            {{ quest_tasks(tasks) }}
+        </div>
+
+    </section>
+
+
+    <div class="daily-habitats">
+
+        <div class="habitat-stack">
+
+            <div class="info-card habitat-card">
+                <span class="card-title">Where they live</span>
+                <p class="habitat-line">
+                    {{ first.habitat }}
+                </p>
+            </div>
+
+        </div>
+
+        <div class="daily-habitats-gap" aria-hidden="true"></div>
+
+        <div class="habitat-stack">
+
+            <div class="info-card habitat-card">
+                <span class="card-title">Where they live</span>
+                <p class="habitat-line">
+                    {{ second.habitat }}
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% if streak_points_gained %}
+
+<script>
+(function () {
+    const value = document.getElementById("streak-points-value");
+    const gain = document.getElementById("streak-points-gain");
+
+    if (!value || !gain) {
+        return;
+    }
+
+    const target = Number(value.dataset.target) || 0;
+    const start = Number(value.dataset.start) || 0;
+    const amount = Number(gain.dataset.gain) || 0;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        value.textContent = target;
+        gain.remove();
+        return;
+    }
+
+    if (!amount) {
+        gain.remove();
+        return;
+    }
+
+    value.textContent = start;
+
+    const duration = 1800;
+    const started = performance.now() + 1000;
+
+    function tick(now) {
+        const elapsed = Math.max(now - started, 0);
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        value.textContent = Math.round(
+            start + (target - start) * eased
+        );
+
+        const remaining = Math.max(
+            0,
+            Math.round(amount * (1 - eased))
+        );
+
+        gain.textContent = "(+" + remaining + ")";
+        gain.style.opacity = String(1 - progress);
+
+        if (progress < 1) {
+            requestAnimationFrame(tick);
+        } else {
+            gain.remove();
+        }
+    }
+
+    requestAnimationFrame(tick);
+})();
+</script>
+
+{% endif %}
+
+{% if score_change %}
+
+<script>
+(function () {
+    const value = document.getElementById("game-points-value");
+    const change = document.getElementById("game-points-change");
+
+    if (!value || !change) {
+        return;
+    }
+
+    const target = Number(value.dataset.target) || 0;
+    const start = Number(value.dataset.start) || 0;
+    const amount = Number(change.dataset.change) || 0;
+    const sign = amount > 0 ? "+" : "-";
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        value.textContent = target;
+        change.remove();
+        return;
+    }
+
+    value.textContent = start;
+
+    const started = performance.now() + 1000;
+    const duration = 1800;
+
+    function tick(now) {
+        const elapsed = Math.max(now - started, 0);
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        value.textContent = Math.round(
+            start + (target - start) * eased
+        );
+
+        change.textContent = "(" + sign + Math.max(
+            0,
+            Math.round(Math.abs(amount) * (1 - eased))
+        ) + ")";
+
+        change.style.opacity = String(1 - progress);
+
+        if (progress < 1) {
+            requestAnimationFrame(tick);
+        } else {
+            change.remove();
+        }
+    }
+
+    requestAnimationFrame(tick);
+})();
+</script>
+
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,197 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block content %}
+
+<div class="species-page journal-entry-page">
+
+    <a href="/profile/journal#journal" class="back-link">
+        <span class="back-arrow" aria-hidden="true">←</span>
+        <span>Back to journal</span>
+    </a>
+
+    <section class="journal-entry-hero">
+
+        <div class="journal-entry-photo">
+
+            <img
+                src="/static/images/species/{{ animal.image }}?v={{ species_image_version }}"
+                alt="{{ animal.name }}"
+            >
+
+            <span class="journal-entry-stamp">
+                {{ icon('award', 15) }} Sticker collected
+            </span>
+
+        </div>
+
+        <div class="journal-entry-copy">
+
+            <span class="eyebrow">
+                {{ animal.biome }} journal entry
+            </span>
+
+            <h1>{{ animal.name }}</h1>
+
+            <p class="scientific-name">
+                {{ animal.scientific_name }}
+            </p>
+
+            <p class="journal-entry-meta">
+                <span class="biome-{{ animal.biome|lower }}">{{ animal.biome }}</span>
+                <span>{{ animal.region }}</span>
+            </p>
+
+            <div class="journal-status-legend {{ animal.status|lower }}">
+
+                <span class="status {{ animal.status|lower }}">
+                    {{ animal.status }}
+                </span>
+
+                <div>
+                    <span class="journal-status-label">
+                        IUCN Red List status
+                    </span>
+                    <strong>{{ status_info.name }}</strong>
+                    <p>{{ status_info.description }}</p>
+                </div>
+
+            </div>
+
+            <div class="journal-entry-actions">
+
+                <a href="/species/{{ animal.id }}" class="card-button">
+                    View reference profile →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="journal-entry-grid">
+
+        <section class="info-card journal-story">
+
+            <h2>Conservation story</h2>
+
+            <div class="journal-story-stat">
+
+                <span>Population estimate</span>
+
+                {% if population %}
+
+                <strong>
+                    {{ population.text }}
+                    {% if population.trend %}
+                    <em class="population-trend {{ population.trend }}">
+                        {{ population.trend_label }}
+                    </em>
+                    {% endif %}
+                </strong>
+
+                {% else %}
+
+                <strong>Not available</strong>
+
+                {% endif %}
+
+            </div>
+
+            <div class="journal-detail-stack">
+
+                <section class="journal-detail-card journal-detail-threats">
+
+                    <h3>Threats</h3>
+
+                    <p>{{ animal.threats }}</p>
+
+                </section>
+
+
+                <section class="journal-detail-card journal-detail-conservation">
+
+                    <h3>Conservation</h3>
+
+                    <p>{{ animal.conservation }}</p>
+
+                </section>
+
+            </div>
+
+            <div class="journal-fact">
+
+                <span>Did you know?</span>
+
+                <p>{{ animal.fun_fact }}</p>
+
+            </div>
+
+            <p class="journal-source-note">
+                IUCN status is shown separately from population estimates and
+                trends.
+            </p>
+
+        </section>
+
+
+        <section class="info-card journal-notes">
+
+            <h2>Field notes</h2>
+
+            <p>{{ field_notes }}</p>
+
+        </section>
+
+    </div>
+
+
+    <section class="info-card journal-glance">
+
+        <h2>At a glance</h2>
+
+        <div class="journal-glance-grid">
+
+            <div>
+                <span>Region</span>
+                <strong>{{ animal.region }}</strong>
+            </div>
+
+            <div>
+                <span>Classification</span>
+                <strong>{{ animal.classification }}</strong>
+            </div>
+
+            <div>
+                <span>Diet</span>
+                <strong>{{ animal.diet }}</strong>
+            </div>
+
+            <div>
+                <span>Lifespan</span>
+                <strong>{{ animal.lifespan }}</strong>
+            </div>
+
+            <div>
+                <span>Size</span>
+                <strong>{{ animal.size }}</strong>
+            </div>
+
+            <div>
+                <span class="journal-glance-label">
+                    {{ icon('tree', 13) }}
+                    Habitat
+                </span>
+                <strong>{{ animal.habitat }}</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}

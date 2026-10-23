@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+
+{% block content %}
+
+<div class="profile-page journal-page">
+
+    <section class="journal-page-hero">
+
+        <div>
+
+            <span class="eyebrow">Collection</span>
+
+            <h1>Field journal</h1>
+
+            <p>
+                {{ collected }} of {{ total_species }} stickers collected.
+                Achievements and completed biomes earn stickers.
+            </p>
+
+        </div>
+
+        <a href="/profile" class="card-button">
+            &larr; Back to profile
+        </a>
+
+    </section>
+
+
+    <div class="journal-howto">
+
+        <div class="journal-howto-copy">
+            <strong>How to read this album</strong>
+            <p>
+                Each sticker is a species, grouped from Critically Endangered
+                to Least Concern. Empty slots are stickers you have not
+                collected yet.
+            </p>
+        </div>
+
+        <ol class="journal-howto-steps">
+            <li><span>1</span> Meet a species in a game or daily challenge to discover it.</li>
+            <li><span>2</span> Complete achievements or finish a biome to earn its stickers.</li>
+            <li><span>3</span> Complete the album to claim +100 XP.</li>
+        </ol>
+
+    </div>
+
+
+    <section class="profile-section" id="journal">
+
+        {% if album_flash %}
+        <div class="info-card task-flash">
+            {{ album_flash }}
+        </div>
+        {% endif %}
+
+        <div class="album-tabs" role="navigation" aria-label="Biome albums">
+
+            {% for tab in journal %}
+
+            <a
+                href="/profile/journal?biome={{ tab.biome }}#journal"
+                class="album-tab biome-{{ tab.biome|lower }}{{ ' is-active' if tab.biome == active_album.biome }}{{ ' is-complete' if tab.complete }}"
+                {% if tab.biome == active_album.biome %}aria-current="page"{% endif %}
+            >
+                <span class="album-tab-icon">
+                    {{ icon(biome_icons[tab.biome], 15) }}
+                </span>
+                <span class="album-tab-name">{{ tab.biome }}</span>
+                <span class="album-tab-count">{{ tab.collected }}/{{ tab.total }}</span>
+            </a>
+
+            {% endfor %}
+
+        </div>
+
+
+        {% set group = active_album %}
+        {% set percent = (group.collected / group.total * 100)|round|int if group.total else 0 %}
+
+        <div class="album theme-{{ group.biome|lower }}{{ ' is-complete' if group.complete }}">
+
+            <div class="album-head">
+
+                <div class="album-title">
+
+                    <span class="album-emblem biome-{{ group.biome|lower }}">
+                        {{ icon(biome_icons[group.biome], 18) }}
+                    </span>
+
+                    <div>
+                        <h3>{{ group.biome }}</h3>
+                        <span class="album-count">
+                            {{ group.collected }} / {{ group.total }} stickers
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="album-progress">
+
+                    <div class="album-track">
+                        <span style="width: {{ percent }}%"></span>
+                    </div>
+
+                    {% if group.complete %}
+
+                        {% if group.claimed %}
+
+                        <span class="album-claimed">100% &middot; reward claimed</span>
+
+                        {% else %}
+
+                        <form method="POST" action="/profile/album/claim">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <input type="hidden" name="biome" value="{{ group.biome }}">
+                            <button type="submit" class="album-claim">
+                                Claim +{{ group.reward }} XP
+                            </button>
+                        </form>
+
+                        {% endif %}
+
+                    {% else %}
+
+                    <span class="album-remaining">
+                        {{ percent }}% complete &middot; {{ group.total - group.collected }} to go
+                    </span>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+            <div class="album-field-guide">
+
+                <div class="album-guide-copy">
+                    <p class="album-guide-intro">
+                        {{ biome_guides[group.biome].intro }}
+                    </p>
+                    <p class="album-guide-note">
+                        <strong>Field note:</strong>
+                        {{ biome_guides[group.biome].note }}
+                    </p>
+                </div>
+
+                <div class="album-status-row">
+
+                    {% for section in group.status_groups %}
+
+                    <span class="album-status-chip {{ section.status|lower }}">
+                        <strong>{{ section.name }}</strong>
+                        <span>{{ section.collected }}/{{ section.total }}</span>
+                    </span>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+            {% for section in group.status_groups %}
+
+            <section class="sticker-section">
+
+                <div class="sticker-section-head">
+
+                    <div>
+                        <h4>
+                            <span class="status-marker {{ section.status|lower }}"></span>
+                            {{ section.name }}
+                            <span class="sticker-section-count">
+                                {{ section.collected }}/{{ section.total }}
+                            </span>
+                        </h4>
+                        <p>{{ section.guide }}</p>
+                    </div>
+
+                </div>
+
+                <div class="sticker-grid">
+
+                    {% for animal in section["items"] %}
+
+                    {% if animal.id in sticker_ids %}
+
+                    <a
+                        class="sticker is-found"
+                        href="/profile/journal/{{ animal.id }}"
+                        title="{{ animal.name }}"
+                    >
+                        <span class="sticker-photo-slot">
+                            <span class="sticker-photo">
+                                <img
+                                    loading="lazy"
+                                    src="/static/images/species/{{ animal.image }}?v={{ species_image_version }}"
+                                    alt="{{ animal.name }}"
+                                >
+                            </span>
+                        </span>
+                        <span class="sticker-name">{{ animal.name }}</span>
+                        <span class="status {{ animal.status|lower }}">
+                            {{ animal.status }}
+                        </span>
+                    </a>
+
+                    {% else %}
+
+                    <div class="sticker is-empty" aria-label="Empty sticker slot">
+                        <span class="sticker-photo-slot">
+                            <span class="sticker-photo">
+                                <span class="sticker-q">?</span>
+                            </span>
+                        </span>
+                        <span class="sticker-name">Empty slot</span>
+                    </div>
+
+                    {% endif %}
+
+                    {% endfor %}
+
+                </div>
+
+            </section>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="album-pager">
+
+            <a href="/profile/journal?biome={{ previous_album.biome }}#journal">
+                &lsaquo; {{ previous_album.biome }}
+            </a>
+
+            <span>Page {{ active_index + 1 }} of {{ journal|length }}</span>
+
+            <a href="/profile/journal?biome={{ next_album.biome }}#journal">
+                {{ next_album.biome }} &rsaquo;
+            </a>
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}

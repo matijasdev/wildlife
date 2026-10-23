@@ -1,0 +1,120 @@
+{% macro render_daily_calendar(calendar, large=False, nav_endpoint='daily.calendar_view') %}
+
+<div class="daily-calendar{{ ' daily-calendar-large' if large else '' }}">
+
+    {% if large %}
+
+    <div class="daily-calendar-nav">
+
+        {% if calendar.prev %}
+        <a
+            class="calendar-nav-button"
+            href="{{ url_for(nav_endpoint, month=calendar.prev) }}"
+           
+            aria-label="Previous month"
+        >‹ Prev</a>
+        {% else %}
+        <span class="calendar-nav-button disabled" aria-hidden="true">‹ Prev</span>
+        {% endif %}
+
+        <h2>
+            {{ calendar.month }} {{ calendar.year }}
+        </h2>
+
+        {% if calendar.next %}
+        <a
+            class="calendar-nav-button"
+            href="{{ url_for(nav_endpoint, month=calendar.next) }}"
+           
+            aria-label="Next month"
+        >Next ›</a>
+        {% else %}
+        <span class="calendar-nav-button disabled" aria-hidden="true">Next ›</span>
+        {% endif %}
+
+    </div>
+
+    {% else %}
+
+    <h2>
+        {{ calendar.month }} {{ calendar.year }}
+    </h2>
+
+    {% endif %}
+
+
+    <div class="daily-calendar-legend">
+
+        <span>
+            <i class="calendar-swatch correct" aria-hidden="true"></i>
+            Correct
+        </span>
+
+        <span>
+            <i class="calendar-swatch incorrect" aria-hidden="true"></i>
+            Incorrect
+        </span>
+
+        <span>
+            <i class="calendar-swatch empty" aria-hidden="true"></i>
+            Not visited
+        </span>
+
+    </div>
+
+
+    <div class="daily-calendar-stats">
+
+        <div>
+            <strong>{{ calendar.correct }}</strong>
+            <span>Correct</span>
+        </div>
+
+        <div>
+            <strong>{{ calendar.incorrect }}</strong>
+            <span>Incorrect</span>
+        </div>
+
+        <div>
+            <strong>{{ calendar.not_visited }}</strong>
+            <span>Not visited</span>
+        </div>
+
+    </div>
+
+
+    <div class="daily-calendar-grid">
+
+        {% for weekday in calendar.weekdays %}
+        <span class="daily-calendar-weekday">{{ weekday }}</span>
+        {% endfor %}
+
+
+        {% for week in calendar.weeks %}
+
+            {% for day in week %}
+
+                {% if day %}
+
+                <span
+                    class="daily-calendar-day {{ day.status }}"
+                    title="{{ 'Not visited' if day.status == 'empty' else ('Incorrect' if day.status == 'missed' else day.status|capitalize) }}"
+                >
+                    {{ day.day }}
+                </span>
+
+                {% else %}
+
+                <span class="daily-calendar-day blank"></span>
+
+                {% endif %}
+
+            {% endfor %}
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endmacro %}

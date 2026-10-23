@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="credits-page">
+
+    <h1>Image &amp; data credits</h1>
+
+    <p class="credits-lead">
+        {{ attribution.note }}
+    </p>
+
+    <section class="info-card">
+
+        <h2>Text sources</h2>
+
+        <ul class="credits-list">
+
+            {% for source in attribution.text_sources %}
+
+            <li>
+                <a href="{{ source.url }}" rel="noopener">{{ source.source }}</a>
+                — {{ source.license }}
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>Images</h2>
+
+        <ul class="credits-list">
+
+            {% for image in images %}
+
+            <li>
+                <strong>{{ image.name }}</strong> —
+                {% if image.artist %}{{ image.artist }}, {% endif %}{{ image.license }}
+                {% if image.page_url %}
+                · <a href="{{ image.page_url }}" rel="noopener">source</a>
+                {% endif %}
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+    </section>
+
+</div>
+
+{% endblock %}

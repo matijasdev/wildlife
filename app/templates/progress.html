@@ -1,0 +1,386 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+
+{% block content %}
+
+
+<div class="dashboard">
+
+
+<div class="dashboard-head">
+
+    <div>
+
+        <span class="eyebrow">
+            Your journey
+        </span>
+
+        <h1>
+            Welcome back{% if username %}, {{ username }}{% endif %}
+        </h1>
+
+    </div>
+
+</div>
+
+
+<div class="stat-grid">
+
+    <div class="stat-card">
+        <span class="stat-icon">🎮</span>
+        <strong>{{ stats.games }}</strong>
+        <p>Games played</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🎯</span>
+        <strong>
+            {{ (stats.correct / stats.games * 100)|round|int if stats.games else 0 }}%
+        </strong>
+        <p>Accuracy</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🔥</span>
+        <strong>{{ progress.best_streak }}</strong>
+        <p>Best streak</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">📅</span>
+        <strong>{{ daily_streak }}</strong>
+        <p>Daily streak</p>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🧭</span>
+        <strong>{{ biomes_explored }} / {{ biomes|length }}</strong>
+        <p>Biomes explored</p>
+    </div>
+
+</div>
+
+
+
+
+<div class="progress-meta-cards">
+<div class="discovered-card">
+
+        <div class="discovered-badge">
+            {{ icon('compass', 22) }}
+
+            <span>
+                Species
+                <strong>{{ discovered_species }}</strong>
+            </span>
+        </div>
+
+        <div class="discovered-meter">
+
+            <div class="discovered-meter-head">
+                <span>{{ discovered_species }} / {{ total_species }} discovered</span>
+                <span>{{ total_species - discovered_species }} remaining</span>
+            </div>
+
+            <div class="discovered-bar" aria-hidden="true">
+                <span style="width: {{ discovered_percent }}%;"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+<div class="level-card">
+
+        <div class="level-badge">
+
+            {{ icon('award', 22) }}
+
+            <span>
+                Level
+                <strong>{{ level.level }}</strong>
+            </span>
+
+        </div>
+
+
+        <div class="level-meter">
+
+            <div class="level-meter-head">
+
+                {% if level.next_level_score %}
+
+                    <span>{{ level.into_level }} / {{ level.level_span }} XP</span>
+
+                    <span>Next level: {{ level.next_level_score }} XP</span>
+
+                {% else %}
+
+                    <span>{{ level.score }} XP</span>
+
+                    <span>Max level reached</span>
+
+                {% endif %}
+
+            </div>
+
+            <div class="level-bar">
+
+                <div
+                    class="level-fill"
+                    style="width: {{ level.percent }}%;"
+                ></div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+
+<div class="dashboard-cols">
+
+    <section class="panel">
+
+        <h2 class="section-title">
+            {{ icon('trending') }} Biome progress
+        </h2>
+
+        {% for biome in biomes %}
+
+        <div class="biome-row">
+
+            <span class="game-biome-dot biome-{{ biome.biome|lower }}"></span>
+
+            <span class="biome-row-name">
+                {{ biome.biome }}
+            </span>
+
+            <div class="progress-bar small">
+
+                <div
+                    class="progress-fill"
+                    style="width: {{ (biome.completed / biome.total * 100)|round if biome.total else 0 }}%;"
+                ></div>
+
+            </div>
+
+            <span class="biome-row-count">
+                {{ biome.completed }}/{{ biome.total }}
+            </span>
+
+        </div>
+
+        {% endfor %}
+
+    </section>
+
+
+    <section class="panel">
+
+        <h2 class="section-title">
+            {{ icon('clock') }} Recent activity
+        </h2>
+
+        {% if recent_games %}
+
+        <ul class="activity-list">
+
+            {% for game in recent_games %}
+
+            <li>
+
+                <span class="activity-animals">
+
+                    <img
+                        loading="lazy"
+                        class="{{ 'is-correct' if game.species_one == game.correct_species else 'is-wrong' }}"
+                        src="/static/images/species/{{ game.first_image }}?v={{ species_image_version }}"
+                        alt="{{ game.first_name }}"
+                    >
+
+                    <img
+                        loading="lazy"
+                        class="{{ 'is-correct' if game.species_two == game.correct_species else 'is-wrong' }}"
+                        src="/static/images/species/{{ game.second_image }}?v={{ species_image_version }}"
+                        alt="{{ game.second_name }}"
+                    >
+
+                </span>
+
+                <span class="activity-name">
+                    <a
+                        class="{{ 'name-correct' if game.species_one == game.correct_species else 'name-wrong' }}"
+                        href="/species/{{ game.species_one }}"
+                    >
+                        {{ game.first_name }}
+                    </a>
+                    <span class="activity-vs">vs</span>
+                    <a
+                        class="{{ 'name-correct' if game.species_two == game.correct_species else 'name-wrong' }}"
+                        href="/species/{{ game.species_two }}"
+                    >
+                        {{ game.second_name }}
+                    </a>
+                </span>
+
+                <span class="activity-meta">
+
+                    <span class="activity-result {{ 'good' if game.correct else 'bad' }}">
+                        {{ '✓ Correct' if game.correct else '✗ Missed' }}
+                    </span>
+
+                    <span class="activity-points {{ 'good' if game.correct else 'bad' }}">
+                        {{ '+' ~ game.points if game.correct else game.points }}
+                    </span>
+
+                </span>
+
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+        {% else %}
+
+        <p class="panel-empty">
+            No games yet — play a round to start your journey.
+        </p>
+
+        {% endif %}
+
+    </section>
+
+</div>
+
+
+<section class="collection-category">
+
+    <div class="collection-category-head">
+
+        <h2 class="section-title">
+            {{ icon('trending') }} Achievements
+            <span class="section-count">
+                {{ achievements_complete }}/{{ achievements_total }}
+            </span>
+        </h2>
+
+        <a href="/achievements" class="card-button">
+            See all <span class="section-link-arrow" aria-hidden="true">→</span>
+        </a>
+
+    </div>
+
+    <div class="achievement-preview-grid">
+
+        {% for track in achievements_preview %}
+
+        <article class="achievement-card {{ 'complete' if track.complete }}">
+
+            <a href="/achievements" class="achievement-card-hit" aria-label="View achievements"></a>
+
+            <div class="achievement-top">
+
+                <strong class="achievement-title">
+                    {{ track.title }}
+                </strong>
+
+                <span class="achievement-value">
+                    {% if track.unit == '%' %}
+                    {{ track.current }}% / {{ track.target }}%
+                    {% else %}
+                    {{ track.current }} / {{ track.target }}
+                    {% endif %}
+                </span>
+
+            </div>
+
+            <div class="achievement-bar" aria-hidden="true">
+                <span style="width: {{ track.percent }}%;"></span>
+            </div>
+
+            <div class="achievement-meta">
+
+                {% if track.complete %}
+
+                <span class="achievement-done">
+                    Complete
+                </span>
+
+                {% else %}
+
+                <span>
+                    Next: {{ track.next_label }} · {{ track.remaining }} to go
+                </span>
+
+                {% endif %}
+
+            </div>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+<section class="collection-category">
+
+    <div class="collection-category-head">
+
+        <h2 class="section-title">
+            {{ icon('award') }} Badges
+            <span class="section-count">
+                {{ badges_earned }}/{{ badges_total }}
+            </span>
+        </h2>
+
+        <a href="/badges" class="card-button">
+            See all <span class="section-link-arrow" aria-hidden="true">→</span>
+        </a>
+
+    </div>
+
+    <div class="badge-grid journey-badge-grid">
+
+        {% for badge in badges_preview %}
+
+        <div class="badge-tile {{ 'unlocked' if badge.earned else 'locked' }}">
+
+            <a href="/badges" class="badge-tile-hit" aria-label="View all badges"></a>
+
+            <span class="badge-icon">
+                {{ badge.icon }}
+            </span>
+
+            <div>
+
+                <strong>
+                    {{ badge.name }}
+                </strong>
+
+                <p>
+                    {{ badge.description }}
+                </p>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+</div>
+
+
+{% endblock %}

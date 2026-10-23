@@ -1,0 +1,246 @@
+{% from "_icons.html" import icon %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Wildlife Compare
+    </title>
+
+    <meta
+        name="description"
+        content="An educational endangered-species comparison game with daily challenges, field journals, badges and conservation profiles."
+    >
+
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}?v={{ species_image_version }}">
+</head>
+
+
+<body class="{% block body_class %}{% endblock %}">
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+
+<nav>
+
+
+<a class="logo" href="/">
+    🐾 Wildlife Compare
+</a>
+
+
+
+<div class="nav-links">
+
+{% set path = request.path %}
+
+
+<a href="/game" class="{{ 'active' if path.startswith('/game') else '' }}">
+{{ icon('play') }} Play
+</a>
+
+
+<a href="/daily" class="{{ 'active' if path.startswith('/daily') else '' }}">
+{{ icon('calendar') }} Daily
+</a>
+
+
+<a href="/tasks" class="{{ 'active' if path.startswith('/tasks') else '' }}">
+{{ icon('list') }} Tasks
+</a>
+
+
+<a href="/progress" class="{{ 'active' if path.startswith('/progress') else '' }}">
+{{ icon('trophy') }} Journey
+</a>
+
+
+<a href="/species" class="{{ 'active' if path.startswith('/species') else '' }}">
+{{ icon('compass') }} Explore
+</a>
+
+
+<a href="/how-to-play" class="{{ 'active' if path.startswith('/how-to-play') else '' }}">
+{{ icon('help') }} How to play
+</a>
+
+
+{% if nav_stats %}
+
+<div class="nav-stats">
+
+<span class="nav-chip nav-level" tabindex="0">
+{{ icon('award', 15) }} Lvl {{ nav_stats.level.level }}
+
+<span class="level-pop">
+
+<span class="level-pop-title">
+Level {{ nav_stats.level.level }}
+</span>
+
+{% if nav_stats.level.next_level_score %}
+
+<span class="level-pop-line">
+{{ nav_stats.level.into_level }} / {{ nav_stats.level.level_span }} XP
+</span>
+
+<span class="level-pop-bar">
+<span style="width: {{ nav_stats.level.percent }}%;"></span>
+</span>
+
+<span class="level-pop-hint">
+{{ nav_stats.level.level_span - nav_stats.level.into_level }}
+XP to Level {{ nav_stats.level.level + 1 }}
+</span>
+
+{% else %}
+
+<span class="level-pop-line">
+{{ nav_stats.level.score }} XP
+</span>
+
+<span class="level-pop-hint">
+Max level reached
+</span>
+
+{% endif %}
+
+</span>
+
+</span>
+
+<span class="nav-chip nav-chip-daily nav-daily" tabindex="0">
+<span class="nav-chip-emoji daily-fire">🔥</span>{{ nav_stats.daily_streak }}
+
+<span class="level-pop daily-pop">
+
+<span class="level-pop-title">
+Daily streak
+</span>
+
+{% if nav_stats.daily_streak %}
+<span class="level-pop-line">
+Current: {{ nav_stats.daily_streak }} day{{ '' if nav_stats.daily_streak == 1 else 's' }}
+</span>
+{% else %}
+<span class="level-pop-line">
+No active streak
+</span>
+{% endif %}
+
+<span class="level-pop-hint">
+Best: {{ nav_stats.best_daily_streak }} day{{ '' if nav_stats.best_daily_streak == 1 else 's' }}
+</span>
+
+{% if nav_stats.next_daily_in %}
+<span class="level-pop-hint">
+Next daily in {{ nav_stats.next_daily_in }}.
+</span>
+{% endif %}
+
+</span>
+
+</span>
+
+<span class="nav-chip nav-points" tabindex="0">
+<span class="nav-chip-emoji">⚡</span><span id="nav-points-value">{{ nav_stats.score }}</span>
+
+<span class="level-pop points-pop">
+
+<span class="level-pop-title">
+Your points
+</span>
+
+<span class="level-pop-line" id="nav-points-total">
+{{ nav_stats.score }} total points
+</span>
+
+<span class="level-pop-hint points-streak-line">
+<span>Best streak</span>
+<span class="points-streak-fire" aria-hidden="true">🔥</span>
+<span>: {{ nav_stats.best_streak }}</span>
+</span>
+
+<span class="level-pop-hint">
+Accuracy: {{ nav_stats.accuracy }}%{% if nav_stats.games %} ({{ nav_stats.games }} game{{ '' if nav_stats.games == 1 else 's' }}){% endif %}
+</span>
+
+</span>
+
+</span>
+
+</div>
+
+{% endif %}
+
+
+{% if session.user_id %}
+
+<a href="/profile" class="nav-profile {{ 'active' if path.startswith('/profile') else '' }}">
+    <span class="nav-avatar {{ active_cosmetics.border.css if active_cosmetics else '' }}">
+        <img
+            src="/static/images/species/{{ active_cosmetics.avatar.image if active_cosmetics else 'ailuropoda_melanoleuca.jpg' }}?v={{ species_image_version }}"
+            alt=""
+        >
+    </span>
+    Profile
+</a>
+
+<a href="/logout">
+{{ icon('logout') }} Logout
+</a>
+
+
+{% else %}
+
+<a href="/login" class="{{ 'active' if path == '/login' else '' }}">
+{{ icon('user') }} Login
+</a>
+
+
+<a href="/register" class="nav-register {{ 'active' if path == '/register' else '' }}">
+Register
+</a>
+
+
+{% endif %}
+
+
+</div>
+
+
+</nav>
+
+
+
+<main id="main-content">
+
+{% block content %}
+
+{% endblock %}
+
+</main>
+
+
+<footer class="site-footer">
+
+    <span>Wildlife Compare</span>
+
+    <a href="/credits">Image &amp; data credits</a>
+
+</footer>
+
+
+
+
+</body>
+
+</html>

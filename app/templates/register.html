@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+{% block body_class %}center-page{% endblock %}
+
+{% block content %}
+
+
+<div class="result-card">
+
+
+<h1>
+Create account
+</h1>
+
+
+{% if error %}
+
+<div class="form-error">
+{{ icon('alert', 15) }} {{ error }}
+</div>
+
+{% endif %}
+
+
+<form method="POST">
+
+<input
+type="hidden"
+name="csrf_token"
+value="{{ csrf_token() }}"
+>
+
+<input
+name="username"
+placeholder="Username"
+value="{{ username or '' }}"
+>
+
+
+<input
+name="password"
+type="password"
+placeholder="Password"
+>
+
+
+<button>
+Register
+</button>
+
+
+</form>
+
+
+</div>
+
+
+{% endblock %}

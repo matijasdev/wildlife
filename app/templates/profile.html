@@ -1,0 +1,320 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+
+{% block content %}
+
+<div class="profile-page journal-page">
+
+    <section class="journal-hero">
+
+        <div class="journal-profile-column">
+
+            <a
+                href="/profile/customize"
+                class="profile-avatar-link"
+                title="Edit profile"
+                aria-label="Edit profile"
+            >
+                <div class="profile-avatar {{ cosmetics.border.css if cosmetics else '' }}">
+                    <img
+                        src="/static/images/species/{{ cosmetics.avatar.image if cosmetics else 'ailuropoda_melanoleuca.jpg' }}?v={{ species_image_version }}"
+                        alt="Your avatar"
+                    >
+                </div>
+            </a>
+
+        </div>
+
+        <div class="profile-identity">
+
+            <span class="eyebrow">Profile</span>
+
+            <h1>{{ username }}</h1>
+
+            <p class="journal-rank">
+                {{ rank }}
+                <span class="journal-rank-sep">&middot;</span>
+                Level {{ level.level }}
+            </p>
+
+            {% if is_guest %}
+            <span class="profile-guest-tag">Guest account</span>
+            {% endif %}
+
+            {% if joined %}
+            <span class="journal-joined">Field notes since {{ joined }}</span>
+            {% endif %}
+
+            <div class="journal-level">
+
+                <div class="journal-level-track">
+                    <span style="width: {{ level.percent }}%"></span>
+                </div>
+
+                <span class="journal-level-caption">
+                    {% if level.next_level_score %}
+                    {{ level.into_level }} / {{ level.level_span }} XP to level
+                    {{ level.level + 1 }}
+                    {% else %}
+                    Maximum level reached
+                    {% endif %}
+                </span>
+
+            </div>
+
+            <div class="journal-identity-actions">
+
+                <a href="/profile/customize" class="journal-action-link">
+                    {{ icon("user", 13) }}
+                    Edit profile
+                </a>
+
+                <a href="/profile/journal" class="journal-action-link profile-journal-link">
+                    {{ icon("list", 13) }}
+                    Open field journal
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="journal-hero-stats">
+
+            <div>
+                <strong>{{ discovered }}</strong>
+                <span>species logged</span>
+            </div>
+
+            <div>
+                <strong>{{ accuracy }}%</strong>
+                <span>accuracy</span>
+            </div>
+
+            <div>
+                <strong>{{ progress.best_streak }}</strong>
+                <span>best streak</span>
+            </div>
+
+            <div>
+                <strong>{{ badges_earned }}</strong>
+                <span>badges</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    {% if is_guest %}
+    <p class="profile-note">
+        You are using a temporary guest account, so this field journal is
+        private to this browser. Register an account to keep it for good.
+    </p>
+    {% endif %}
+
+
+    <section class="profile-section journal-impact">
+
+        <h2>
+            Conservation impact
+            <span class="section-count">
+                {{ discovered_percent }}% of species logged
+            </span>
+        </h2>
+
+        <div class="impact-grid">
+
+            <div class="impact-card">
+                <span class="impact-label">Species discovered</span>
+                <strong>{{ discovered }} / {{ total_species }}</strong>
+                <div class="impact-track">
+                    <span style="width: {{ discovered_percent }}%"></span>
+                </div>
+            </div>
+
+            <div class="impact-card">
+                <span class="impact-label">Correct answers</span>
+                <strong>{{ stats.correct }} / {{ stats.games }}</strong>
+                <p>
+                    {{ accuracy }}% accuracy across
+                    {{ stats.games }} game{{ "" if stats.games == 1 else "s" }}
+                </p>
+            </div>
+
+            <div class="impact-card">
+                <span class="impact-label">Daily streak</span>
+                <strong>{{ daily_streak }}</strong>
+                <p>consecutive daily challenges</p>
+            </div>
+
+            <div class="impact-card">
+                <span class="impact-label">Badges earned</span>
+                <strong>{{ badges_earned }} / {{ badges_total }}</strong>
+                <p>collected across all categories</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="profile-section" id="journal-summary">
+
+        <h2>
+            Field journal
+            <span class="section-count">
+                {{ journal_complete }}/{{ journal|length }} albums complete
+            </span>
+        </h2>
+
+        <p class="journal-intro">
+            Complete achievements and biomes to earn stickers.
+            Fill an album with unique stickers to collect a bonus reward of
+            {{ journal[0].reward }} XP.
+        </p>
+
+        <div class="album-summary-grid">
+
+            {% for group in journal %}
+
+            {% set percent = (group.collected / group.total * 100)|round|int if group.total else 0 %}
+
+            <a
+                href="/profile/journal?biome={{ group.biome }}#journal"
+                class="album-summary biome-{{ group.biome|lower }}{{ ' is-complete' if group.complete }}{{ ' is-claimed' if group.claimed }}"
+            >
+                <span class="album-summary-icon biome-{{ group.biome|lower }}">
+                    {{ icon(biome_icons[group.biome], 16) }}
+                </span>
+                <span class="album-summary-name">{{ group.biome }}</span>
+                <span class="album-summary-count">
+                    {{ group.collected }}/{{ group.total }}
+                </span>
+                <span class="album-summary-track">
+                    <span style="width: {{ percent }}%"></span>
+                </span>
+                {% if group.claimed %}
+                <span class="album-summary-state">Claimed</span>
+                {% elif group.complete %}
+                <span class="album-summary-state is-ready">Ready</span>
+                {% endif %}
+            </a>
+
+            {% endfor %}
+
+        </div>
+
+        <a href="/profile/journal" class="journal-open-link">
+            Open the full field journal &rarr;
+        </a>
+
+    </section>
+
+
+    <section class="profile-section">
+
+        <h2>
+            Knowledge breakdown
+            <span class="section-count">Where you are strongest</span>
+        </h2>
+
+        <div class="knowledge-grid">
+
+            <div class="knowledge-panel">
+
+                <h3>By IUCN status</h3>
+
+                {% for row in status_rows %}
+
+                <div class="knowledge-row">
+
+                    <span class="knowledge-name">{{ row.name }}</span>
+
+                    <span class="knowledge-value">
+                        {{ row.discovered }} / {{ row.total }}
+                        <em>
+                            {{ (row.discovered / row.total * 100)|round|int if row.total else 0 }}% found
+                        </em>
+                    </span>
+
+                    <div class="knowledge-track">
+                        <span
+                            class="knowledge-fill {{ row.key|lower }}"
+                            style="width: {{ (row.discovered / row.total * 100)|round|int if row.total else 0 }}%"
+                        ></span>
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            <div class="knowledge-panel">
+
+                <h3>By biome</h3>
+
+                {% for row in biome_rows %}
+
+                <div class="knowledge-row">
+
+                    <span class="knowledge-name">{{ row.biome }}</span>
+
+                    <span class="knowledge-value">
+                        {{ row.discovered }} / {{ row.total }}
+                        {% if row.accuracy is not none %}
+                        <em>{{ row.accuracy }}% correct</em>
+                        {% endif %}
+                    </span>
+
+                    <div class="knowledge-track">
+                        <span
+                            style="width: {{ (row.discovered / row.total * 100)|round|int if row.total else 0 }}%"
+                        ></span>
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="profile-section">
+
+        <h2>
+            Next goals
+            <span class="section-count">Keep the journal growing</span>
+        </h2>
+
+        <div class="goal-grid">
+
+            {% for goal in goals %}
+
+            <div class="goal-card">
+
+                <strong>{{ goal.label }}</strong>
+
+                <span>{{ goal.detail }}</span>
+
+                <div class="goal-track">
+                    <span style="width: {{ goal.percent }}%"></span>
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% from "_icons.html" import icon %}
+
+
+{% block content %}
+
+<div class="profile-page journal-page customize-page">
+
+    <section class="journal-page-hero">
+
+        <div>
+
+            <span class="eyebrow">Profile style</span>
+
+            <h1>Change your look</h1>
+
+            <p>
+                Pick an unlocked avatar and border. New options unlock as you
+                level up and collect achievements.
+            </p>
+
+        </div>
+
+        <a href="/profile" class="card-button">
+            &larr; Back to profile
+        </a>
+
+    </section>
+
+
+    <div class="customize-current">
+
+        <span class="profile-avatar {{ cosmetics.border.css if cosmetics else '' }}">
+            <img
+                src="/static/images/species/{{ cosmetics.avatar.image if cosmetics else 'ailuropoda_melanoleuca.jpg' }}?v={{ species_image_version }}"
+                alt="Current avatar"
+            >
+        </span>
+
+        <span class="customize-current-copy">
+
+            <strong>{{ cosmetics.avatar.name if cosmetics else "Giant Panda" }}</strong>
+
+            <span>
+                {{ cosmetics.border.name if cosmetics else "No border" }}
+            </span>
+
+        </span>
+
+        <span class="customize-level">Level {{ level.level }}</span>
+
+    </div>
+
+
+    <section class="profile-section">
+
+        <h2>
+            Avatars
+            <span class="section-count">
+                {{ rewards.unlocked_avatars }}/{{ rewards.avatars|length }}
+            </span>
+        </h2>
+
+        <div class="reward-grid">
+
+            {% for avatar in rewards.avatars %}
+
+            <form
+                method="POST"
+                action="/profile/cosmetics"
+                class="reward-item{{ ' is-locked' if not avatar.earned }}{{ ' is-selected' if avatar.selected }}"
+            >
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="avatar" value="{{ avatar.key }}">
+
+                <div class="reward-avatar">
+                    {% if avatar.earned %}
+                    <img
+                        loading="lazy"
+                        src="/static/images/species/{{ avatar.image }}?v={{ species_image_version }}"
+                        alt="{{ avatar.name }}"
+                    >
+                    {% else %}
+                    <span class="reward-placeholder" aria-hidden="true">
+                        {{ icon("lock", 26) }}
+                    </span>
+                    {% endif %}
+                </div>
+
+                <span class="reward-name">{{ avatar.name }}</span>
+
+                {% if avatar.earned %}
+
+                    {% if avatar.selected %}
+                    <span class="reward-state">Selected</span>
+                    {% else %}
+                    <button type="submit" class="reward-action">Use</button>
+                    {% endif %}
+
+                {% else %}
+
+                {% if avatar.unlock_url %}
+                <a
+                    class="reward-hint reward-hint-link"
+                    href="{{ avatar.unlock_url }}"
+                    title="{{ avatar.unlock_title }}"
+                >
+                    {{ avatar.unlock_label }} →
+                </a>
+                {% else %}
+                <span class="reward-hint">{{ avatar.unlock_label }}</span>
+                {% endif %}
+
+                {% endif %}
+
+            </form>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <section class="profile-section">
+
+        <h2>
+            Borders
+            <span class="section-count">
+                {{ rewards.unlocked_borders }}/{{ rewards.borders|length }}
+            </span>
+        </h2>
+
+        <div class="border-grid">
+
+            {% for border in rewards.borders %}
+
+            <form
+                method="POST"
+                action="/profile/cosmetics"
+                class="border-item{{ ' is-locked' if not border.earned }}{{ ' is-selected' if border.selected }}"
+            >
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="border" value="{{ border.key }}">
+
+                <span class="border-preview {{ border.css }}">
+                    <img
+                        loading="lazy"
+                        src="/static/images/species/{{ cosmetics.avatar.image if cosmetics else 'ailuropoda_melanoleuca.jpg' }}?v={{ species_image_version }}"
+                        alt=""
+                    >
+                </span>
+
+                <span class="reward-name">{{ border.name }}</span>
+
+                {% if border.earned %}
+
+                    {% if border.selected %}
+                    <span class="reward-state">Selected</span>
+                    {% else %}
+                    <button type="submit" class="reward-action">Use</button>
+                    {% endif %}
+
+                {% else %}
+
+                {% if border.unlock_url %}
+                <a
+                    class="reward-hint reward-hint-link"
+                    href="{{ border.unlock_url }}"
+                    title="{{ border.unlock_title }}"
+                >
+                    {{ border.unlock_label }} →
+                </a>
+                {% else %}
+                <span class="reward-hint">{{ border.unlock_label }}</span>
+                {% endif %}
+
+                {% endif %}
+
+            </form>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}
