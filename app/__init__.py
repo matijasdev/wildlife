@@ -58,7 +58,7 @@ def create_app():
 
     register_task_settlement(app)
 
-    app.jinja_env.globals["species_image_version"] = "20261024i"
+    app.jinja_env.globals["species_image_version"] = "20261025a"
 
     return app
 
