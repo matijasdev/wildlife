@@ -14,490 +14,22 @@
   ],
   "images": [
     {
-      "species_id": 20,
-      "name": "Giant Panda",
-      "file": "ailuropoda_melanoleuca.jpg",
-      "source_file": "Grosser_Panda.JPG",
-      "license": "CC BY-SA 3.0",
-      "artist": "J. Patrick Fischer",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
-    },
-    {
-      "species_id": 21,
-      "name": "Koala",
-      "file": "phascolarctos_cinereus.jpg",
-      "source_file": "Koala_climbing_tree.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Diliff",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
-    },
-    {
-      "species_id": 22,
-      "name": "Bonobo",
-      "file": "pan_paniscus.jpg",
-      "source_file": "Apeldoorn_Apenheul_zoo_Bonobo.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "natataek",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Apeldoorn_Apenheul_zoo_Bonobo.jpg"
-    },
-    {
-      "species_id": 23,
-      "name": "Chimpanzee",
-      "file": "pan_troglodytes.jpg",
-      "source_file": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+      "species_id": 11,
+      "name": "Addax",
+      "file": "addax.jpg",
+      "source_file": "A_big_male_Addax_showing_as_the_power_of_his_horns.jpg",
       "license": "CC BY-SA 4.0",
-      "artist": "Giles Laurent",
-      "page_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+      "artist": "HaytemBouchri93",
+      "page_url": "https://commons.wikimedia.org/wiki/File:A_big_male_Addax_showing_as_the_power_of_his_horns.jpg"
     },
     {
-      "species_id": 24,
-      "name": "Okapi",
-      "file": "okapia_johnstoni.jpg",
-      "source_file": "Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
-      "license": "CC BY 2.0",
-      "artist": "Daniel Jolivet",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
-    },
-    {
-      "species_id": 25,
-      "name": "Asian Elephant",
-      "file": "elephas_maximus.jpg",
-      "source_file": "Elephas_maximus_(Bandipur).jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Yathin S Krishnappa",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg"
-    },
-    {
-      "species_id": 26,
-      "name": "Dhole",
-      "file": "cuon_alpinus.jpg",
-      "source_file": "Dhole_(Asiatic_wild_dog)_cropped.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Davidvraju",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Dhole_(Asiatic_wild_dog)_cropped.jpg"
-    },
-    {
-      "species_id": 27,
-      "name": "Iberian Lynx",
-      "file": "lynx_pardinus.jpg",
-      "source_file": "Lince_ibérico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_España,_2021-12-19,_DD_07.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Diego Delso",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Lince_ibérico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_España,_2021-12-19,_DD_07.jpg"
-    },
-    {
-      "species_id": 28,
-      "name": "Lion",
-      "file": "panthera_leo.jpg",
-      "source_file": "020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Giles Laurent",
-      "page_url": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
-    },
-    {
-      "species_id": 29,
-      "name": "Cheetah",
-      "file": "acinonyx_jubatus.jpg",
-      "source_file": "Male_cheetah_facing_left_in_South_Africa.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "AfricanConservation",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
-    },
-    {
-      "species_id": 30,
-      "name": "Giraffe",
-      "file": "giraffa_camelopardalis.jpg",
-      "source_file": "Rothschild's_giraffe_(Giraffa_camelopardalis_rothschildi)_-_Murchison_Falls_National_Park.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Thomas Fuhrmann",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Rothschild's_giraffe_(Giraffa_camelopardalis_rothschildi)_-_Murchison_Falls_National_Park.jpg"
-    },
-    {
-      "species_id": 31,
-      "name": "Snow Leopard",
-      "file": "panthera_uncia.jpg",
-      "source_file": "Irbis4.JPG",
-      "license": "Public domain",
-      "artist": "Irbis1983",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
-    },
-    {
-      "species_id": 32,
-      "name": "African Savanna Elephant",
-      "file": "loxodonta_africana.jpg",
-      "source_file": "178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Giles Laurent",
-      "page_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
-    },
-    {
-      "species_id": 33,
-      "name": "Black-footed Cat",
-      "file": "felis_nigripes.jpg",
-      "source_file": "Zoo_Wuppertal_Schwarzfusskatze.jpg",
-      "license": "CC BY 3.0",
-      "artist": "Patrick Ch. Apfeld, derivative editing by Poke2001",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Zoo_Wuppertal_Schwarzfusskatze.jpg"
-    },
-    {
-      "species_id": 34,
-      "name": "Quokka",
-      "file": "setonix_brachyurus.jpg",
-      "source_file": "Setonix_brachyurus_on_Rottnest_Island_1.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Christophe95",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg"
-    },
-    {
-      "species_id": 35,
-      "name": "Great White Shark",
-      "file": "carcharodon_carcharias.jpg",
-      "source_file": "White_shark.jpg",
-      "license": "CC BY 2.5",
-      "artist": "Pterantula (Terry Goss) at en.wikipedia",
-      "page_url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
-    },
-    {
-      "species_id": 38,
-      "name": "Sea Otter",
-      "file": "enhydra_lutris.jpg",
-      "source_file": "Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Marshal Hedin from San Diego",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
-    },
-    {
-      "species_id": 39,
-      "name": "Leatherback Turtle",
-      "file": "dermochelys_coriacea.jpg",
-      "source_file": "Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg",
-      "license": "Public domain",
-      "artist": "U.S. Fish and Wildlife Service Southeast Region",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg"
-    },
-    {
-      "species_id": 40,
-      "name": "Walrus",
-      "file": "odobenus_rosmarus.jpg",
-      "source_file": "Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Nixette",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
-    },
-    {
-      "species_id": 41,
-      "name": "Common Hippopotamus",
-      "file": "hippopotamus_amphibius.jpg",
-      "source_file": "Portrait_Hippopotamus_in_the_water.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Muhammad Mahdi Karim",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
-    },
-    {
-      "species_id": 42,
-      "name": "Gharial",
-      "file": "gavialis_gangeticus.jpg",
-      "source_file": "Gharial_(Gavialis_gangeticus)_male.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg"
-    },
-    {
-      "species_id": 43,
-      "name": "Shoebill",
-      "file": "balaeniceps_rex.jpg",
-      "source_file": "Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
-      "license": "CC BY 2.0",
-      "artist": "Bob Owen",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg"
-    },
-    {
-      "species_id": 45,
-      "name": "Pygmy Hippopotamus",
-      "file": "choeropsis_liberiensis.jpg",
-      "source_file": "Hexaprotodon_liberiensis_in_Edinburgh_Zoo.JPG",
-      "license": "CC BY-SA 3.0",
-      "artist": "Bardrock",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Hexaprotodon_liberiensis_in_Edinburgh_Zoo.JPG"
-    },
-    {
-      "species_id": 46,
-      "name": "Wild Camel",
-      "file": "camelus_ferus.jpg",
-      "source_file": "Wild_Bactrian_camel_on_road_east_of_Yarkand.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "John Hill",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Wild_Bactrian_camel_on_road_east_of_Yarkand.jpg"
-    },
-    {
-      "species_id": 47,
-      "name": "Dama Gazelle",
-      "file": "nanger_dama.jpg",
-      "source_file": "Gazella_dama_ruficollis_3zz.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Photo by David J. Stang",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Gazella_dama_ruficollis_3zz.jpg"
-    },
-    {
-      "species_id": 48,
-      "name": "Slender-horned Gazelle",
-      "file": "gazella_leptoceros.jpg",
-      "source_file": "Slender-horned_gazelle_(Cincinnati_Zoo).jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "FisherQueen",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Slender-horned_gazelle_(Cincinnati_Zoo).jpg"
-    },
-    {
-      "species_id": 49,
-      "name": "Dorcas Gazelle",
-      "file": "gazella_dorcas.jpg",
-      "source_file": "Maroccan dorcas gazelle (Gazella dorcas massaesyla).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Maroccan_dorcas_gazelle_(Gazella_dorcas_massaesyla).jpg"
-    },
-    {
-      "species_id": 50,
-      "name": "Bornean Orangutan",
-      "file": "pongo_pygmaeus.jpg",
-      "source_file": "Tanjung_Puting30477.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Nanosanchez",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg"
-    },
-    {
-      "species_id": 51,
-      "name": "Western Lowland Gorilla",
-      "file": "gorilla_gorilla.jpg",
-      "source_file": "Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Jackhynes",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Western_lowland_gorilla_(Gorilla_gorilla_gorilla)_closeup_eating.jpg"
-    },
-    {
-      "species_id": 52,
-      "name": "Sunda Pangolin",
-      "file": "manis_javanica.jpg",
-      "source_file": "Trenggiling Sunda Sunda Pangolin Manis javanica.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Frendi Apen Irawan",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Trenggiling_Sunda_Sunda_Pangolin_Manis_javanica.jpg"
-    },
-    {
-      "species_id": 53,
-      "name": "Indri",
-      "file": "indri_indri.jpg",
-      "source_file": "Indri_(Indri_indri).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri).jpg"
-    },
-    {
-      "species_id": 57,
-      "name": "Hawaiian Monk Seal",
-      "file": "neomonachus_schauinslandi.jpg",
-      "source_file": "Monachus_schauinslandi.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "N3kt0n",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Monachus_schauinslandi.jpg"
-    },
-    {
-      "species_id": 58,
-      "name": "Black-footed Ferret",
-      "file": "mustela_nigripes.jpg",
-      "source_file": "Mustela_nigripes_2.jpg",
-      "license": "Public domain",
-      "artist": "USFWS Mountain Prairie",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Mustela_nigripes_2.jpg"
-    },
-    {
-      "species_id": 59,
-      "name": "Grevy's Zebra",
-      "file": "equus_grevyi.jpg",
-      "source_file": "Grevy's_Zebra_Stallion.jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Rainbirder",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Grevy's_Zebra_Stallion.jpg"
-    },
-    {
-      "species_id": 60,
-      "name": "American Bison",
-      "file": "bison_bison.jpg",
-      "source_file": "American_bison_k5680-1.jpg",
-      "license": "Public domain",
-      "artist": "Jack Dykinga",
-      "page_url": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
-    },
-    {
-      "species_id": 61,
-      "name": "Ethiopian Wolf",
-      "file": "canis_simensis.jpg",
-      "source_file": "Ethiopian_wolf_(Canis_simensis_citernii).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ethiopian_wolf_(Canis_simensis_citernii).jpg"
-    },
-    {
-      "species_id": 63,
-      "name": "Giant Otter",
-      "file": "pteronura_brasiliensis.jpg",
-      "source_file": "Giant_otters_(Pteronura_brasiliensis).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
-    },
-    {
-      "species_id": 64,
-      "name": "Alligator Snapping Turtle",
-      "file": "macrochelys_temminckii.jpg",
-      "source_file": "Alligator Snapping Turtle (Macrochelys temminckii) (35856633000).jpg",
-      "license": "CC BY 2.0",
-      "artist": "Peter Paplanus",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Alligator_Snapping_Turtle_(Macrochelys_temminckii)_(35856633000).jpg"
-    },
-    {
-      "species_id": 65,
-      "name": "Nile Crocodile",
-      "file": "crocodylus_niloticus.jpg",
-      "source_file": "NileCrocodile.jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Dewet",
-      "page_url": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg"
-    },
-    {
-      "species_id": 66,
-      "name": "Sand Cat",
-      "file": "felis_margarita.jpg",
-      "source_file": "Persian_sand_CAT.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Payman sazesh",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Persian_sand_CAT.jpg"
-    },
-    {
-      "species_id": 67,
-      "name": "Nubian Ibex",
-      "file": "capra_nubiana.jpg",
-      "source_file": "PikiWiki_Israel_38769_Male_Ibex.jpg",
-      "license": "CC BY 2.5",
-      "artist": "netzach farbiash",
-      "page_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_38769_Male_Ibex.jpg"
-    },
-    {
-      "species_id": 68,
-      "name": "Mongolian Wild Ass",
-      "file": "equus_hemionus.jpg",
-      "source_file": "Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Alexxx1979",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg"
-    },
-    {
-      "species_id": 69,
-      "name": "Walia Ibex",
-      "file": "capra_walie.jpg",
-      "source_file": "Walia_ibex_3.jpg",
-      "license": "CC0",
-      "artist": "Leonard A. Floyd",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Walia_ibex_3.jpg"
-    },
-    {
-      "species_id": 70,
-      "name": "West Caucasian Tur",
-      "file": "capra_caucasica.jpg",
-      "source_file": "Capra_Caucasica.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Lion Key",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Capra_Caucasica.jpg"
-    },
-    {
-      "species_id": 71,
-      "name": "Nilgiri Tahr",
-      "file": "nilgiritragus_hylocrius.jpg",
-      "source_file": "Nilgiri_Tahr_at_Eravikulam_National_Park.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Aveek Bandyopadhyay",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Tahr_at_Eravikulam_National_Park.jpg"
-    },
-    {
-      "species_id": 72,
-      "name": "Barbary Macaque",
-      "file": "macaca_sylvanus.jpg",
-      "source_file": "Macaca_sylvanus.Mother_and_baby.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Vitold Muratov",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Macaca_sylvanus.Mother_and_baby.jpg"
-    },
-    {
-      "species_id": 73,
-      "name": "Spectacled Bear",
-      "file": "tremarctos_ornatus.jpg",
-      "source_file": "Tremarctos ornatus Maquipucuna.jpg",
-      "license": "CC BY 2.0",
-      "artist": "Santiago Ron",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Tremarctos_ornatus_Maquipucuna.jpg"
-    },
-    {
-      "species_id": 74,
-      "name": "Andean Cat",
-      "file": "leopardus_jacobita.jpg",
-      "source_file": "Andean_cat_1_Jim_Sanderson.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Jim Sanderson",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_cat_1_Jim_Sanderson.jpg"
-    },
-    {
-      "species_id": 75,
-      "name": "Barbary Sheep",
-      "file": "ammotragus_lervia.jpg",
-      "source_file": "BarbarySheep4.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Rei at English Wikipedia. Picture taken by Rei in July 2006.",
-      "page_url": "https://commons.wikimedia.org/wiki/File:BarbarySheep4.jpg"
-    },
-    {
-      "species_id": 76,
-      "name": "Urial",
-      "file": "ovis_vignei.jpg",
-      "source_file": "Ovis_vignei_bochariensis.jpg",
-      "license": "CC BY 2.0",
-      "artist": "jonsson (No real name given)",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ovis_vignei_bochariensis.jpg"
-    },
-    {
-      "species_id": 77,
-      "name": "Cape Vulture",
-      "file": "gyps_coprotheres.jpg",
-      "source_file": "Cape_vulture_(Gyps_coprotheres)_1.jpg",
+      "species_id": 145,
+      "name": "African Houbara",
+      "file": "chlamydotis_undulata.jpg",
+      "source_file": "Chlamydotis undulata 250544786.jpg",
       "license": "CC BY 4.0",
-      "artist": "(c) Timothy Whitehead, some rights reserved (CC BY)",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Cape_vulture_(Gyps_coprotheres)_1.jpg"
-    },
-    {
-      "species_id": 78,
-      "name": "Egyptian Vulture",
-      "file": "neophron_percnopterus.jpg",
-      "source_file": "Egyptian_Vulture,_Socotra.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Rod Waddington",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Vulture,_Socotra.jpg"
-    },
-    {
-      "species_id": 79,
-      "name": "Marine Iguana",
-      "file": "amblyrhynchus_cristatus.jpg",
-      "source_file": "Amblyrhynchus_cristatus_(3838137696).jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "RAF-YYC from Calgary, Canada",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_(3838137696).jpg"
-    },
-    {
-      "species_id": 80,
-      "name": "Galápagos Penguin",
-      "file": "spheniscus_mendiculus.jpg",
-      "source_file": "Galápagos_penguin_(Spheniscus_mendiculus)_male.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Galápagos_penguin_(Spheniscus_mendiculus)_male.jpg"
+      "artist": "Mourad Harzallah",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chlamydotis_undulata_250544786.jpg"
     },
     {
       "species_id": 81,
@@ -509,31 +41,166 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Wikimania_2018,_Cape_Town_(_1050602),_crop.jpg"
     },
     {
-      "species_id": 82,
-      "name": "Humboldt Penguin",
-      "file": "spheniscus_humboldti.jpg",
-      "source_file": "Humboldt_Penguin,_Chiloé,_CL-LL,_CL_imported_from_iNaturalist_photo_384752139.jpg",
+      "species_id": 32,
+      "name": "African Savanna Elephant",
+      "file": "loxodonta_africana.jpg",
+      "source_file": "178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Giles Laurent",
+      "page_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "species_id": 142,
+      "name": "African Spurred Tortoise",
+      "file": "centrochelys_sulcata.jpg",
+      "source_file": "Sulcata_Tortoise_(5)_(8679964197).jpg",
+      "license": "CC BY 2.0",
+      "artist": "John5199",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sulcata_Tortoise_(5)_(8679964197).jpg"
+    },
+    {
+      "species_id": 15,
+      "name": "African Wild Dog",
+      "file": "african_wild_dog.jpg",
+      "source_file": "African_Wild_Dog_at_Working_with_Wildlife.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "AfricanConservation",
+      "page_url": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg"
+    },
+    {
+      "species_id": 139,
+      "name": "African Wild Donkey",
+      "file": "equus_africanus.jpg",
+      "source_file": "Equus_africanus_somaliensis_-_Réserve_africaine_de_Sigean_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "H. Zell",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Equus_africanus_somaliensis_-_Réserve_africaine_de_Sigean_01.jpg"
+    },
+    {
+      "species_id": 64,
+      "name": "Alligator Snapping Turtle",
+      "file": "macrochelys_temminckii.jpg",
+      "source_file": "Alligator Snapping Turtle (Macrochelys temminckii) (35856633000).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Peter Paplanus",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alligator_Snapping_Turtle_(Macrochelys_temminckii)_(35856633000).jpg"
+    },
+    {
+      "species_id": 60,
+      "name": "American Bison",
+      "file": "bison_bison.jpg",
+      "source_file": "American_bison_k5680-1.jpg",
+      "license": "Public domain",
+      "artist": "Jack Dykinga",
+      "page_url": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
+    },
+    {
+      "species_id": 1,
+      "name": "Amur Leopard",
+      "file": "amur_leopard.jpg",
+      "source_file": "Panthera_pardus_orientalis_Colchester_Zoo_(1).jpg",
+      "license": "CC BY 2.0",
+      "artist": "William Warby",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Panthera_pardus_orientalis_Colchester_Zoo_(1).jpg"
+    },
+    {
+      "species_id": 74,
+      "name": "Andean Cat",
+      "file": "leopardus_jacobita.jpg",
+      "source_file": "Andean_cat_1_Jim_Sanderson.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Jim Sanderson",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_cat_1_Jim_Sanderson.jpg"
+    },
+    {
+      "species_id": 152,
+      "name": "Andean Condor",
+      "file": "vultur_gryphus.jpg",
+      "source_file": "Andean condor (Vultur gryphus) male Farellones.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_Farellones.jpg"
+    },
+    {
+      "species_id": 180,
+      "name": "Andean Flamingo",
+      "file": "phoenicoparrus_andinus.jpg",
+      "source_file": "Andean_Flamingo,_Salta,_AR_imported_from_iNaturalist_photo_171995487.jpg",
       "license": "CC BY 4.0",
-      "artist": "(c) Christoph Moning, some rights reserved (CC BY)",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Humboldt_Penguin,_Chiloé,_CL-LL,_CL_imported_from_iNaturalist_photo_384752139.jpg"
+      "artist": "(c) Luciano Massa, some rights reserved (CC BY)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_Flamingo,_Salta,_AR_imported_from_iNaturalist_photo_171995487.jpg"
     },
     {
-      "species_id": 83,
-      "name": "Mediterranean Monk Seal",
-      "file": "monachus_monachus.jpg",
-      "source_file": "Monachus_monachus_DSC_0274.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Marinko Babić",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg"
+      "species_id": 172,
+      "name": "Arabian Leopard",
+      "file": "panthera_pardus_nimr.jpg",
+      "source_file": "PikiWiki_Israel_14861_judean_desert_leopard_cropped.JPG",
+      "license": "CC BY 2.5",
+      "artist": "יוסי אוד",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_14861_judean_desert_leopard_cropped.JPG"
     },
     {
-      "species_id": 84,
-      "name": "Marine Otter",
-      "file": "lontra_felina.jpg",
-      "source_file": "Lfelina.jpg",
+      "species_id": 12,
+      "name": "Arabian Oryx",
+      "file": "arabian_oryx.jpg",
+      "source_file": "Arabian_oryx_(oryx_leucoryx).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg"
+    },
+    {
+      "species_id": 141,
+      "name": "Arabian Sand Gazelle",
+      "file": "gazella_marica.jpg",
+      "source_file": "Mountain_gazelle_(Gazella_gazella)_and_Arabian_sand_gazelle_(Gazella_marica).jpg",
       "license": "CC BY-SA 4.0",
-      "artist": "Sakura1994",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Lfelina.jpg"
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mountain_gazelle_(Gazella_gazella)_and_Arabian_sand_gazelle_(Gazella_marica).jpg"
+    },
+    {
+      "species_id": 25,
+      "name": "Asian Elephant",
+      "file": "elephas_maximus.jpg",
+      "source_file": "Elephas_maximus_(Bandipur).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Yathin S Krishnappa",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg"
+    },
+    {
+      "species_id": 144,
+      "name": "Asian Houbara",
+      "file": "chlamydotis_macqueenii.jpg",
+      "source_file": "MacQueens_Bustard_in_Greater_Rann_of_Kutch,_Gujarat,_India.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Kannan AS",
+      "page_url": "https://commons.wikimedia.org/wiki/File:MacQueens_Bustard_in_Greater_Rann_of_Kutch,_Gujarat,_India.jpg"
+    },
+    {
+      "species_id": 135,
+      "name": "Asian Narrow-headed Softshell Turtle",
+      "file": "chitra_chitra.jpg",
+      "source_file": "Dudhwalive chitra.JPG",
+      "license": "CC BY 3.0",
+      "artist": "User:Shailendra Singh",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dudhwalive_chitra.JPG"
+    },
+    {
+      "species_id": 157,
+      "name": "Asiatic Black Bear",
+      "file": "ursus_thibetanus.jpg",
+      "source_file": "Asian Black Bear Ursus thibetanus by Dr. Raju Kasambe 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Dr. Raju Kasambe",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Asian_Black_Bear_Ursus_thibetanus_by_Dr._Raju_Kasambe_01.jpg"
+    },
+    {
+      "species_id": 161,
+      "name": "Audouin's Gull",
+      "file": "larus_audouinii.jpg",
+      "source_file": "Korallenmöwe.jpg",
+      "license": "CC BY-SA 2.5",
+      "artist": "Andreas Trepte",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Korallenmöwe.jpg"
     },
     {
       "species_id": 85,
@@ -545,76 +212,31 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Neophoca_cinerea.JPG"
     },
     {
-      "species_id": 86,
-      "name": "Galápagos Fur Seal",
-      "file": "arctocephalus_galapagoensis.jpg",
-      "source_file": "Galapagos_Fur_Seal,_Santiago_Island.jpg",
+      "species_id": 17,
+      "name": "Axolotl",
+      "file": "axolotl.jpg",
+      "source_file": "Axolotl_ganz.jpg",
       "license": "CC BY-SA 3.0",
-      "artist": "D. Gordon E. Robertson",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Galapagos_Fur_Seal,_Santiago_Island.jpg"
+      "artist": "LoKiLeCh",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg"
     },
     {
-      "species_id": 87,
-      "name": "Mangrove Finch",
-      "file": "geospiza_heliobates.jpg",
-      "source_file": "Camarhynchus_heliobates.png",
-      "license": "CC BY 2.5",
-      "artist": "Michael Dvorak",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Camarhynchus_heliobates.png"
-    },
-    {
-      "species_id": 88,
-      "name": "Grand Cayman Blue Iguana",
-      "file": "cyclura_lewisi.jpg",
-      "source_file": "Blue_iguana_(Cyclura_lewisi)_male.JPG",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Blue_iguana_(Cyclura_lewisi)_male.JPG"
-    },
-    {
-      "species_id": 89,
-      "name": "Scimitar-horned Oryx",
-      "file": "oryx_dammah.jpg",
-      "source_file": "Oryx dammah 2.jpg",
+      "species_id": 72,
+      "name": "Barbary Macaque",
+      "file": "macaca_sylvanus.jpg",
+      "source_file": "Macaca_sylvanus.Mother_and_baby.jpg",
       "license": "CC BY-SA 3.0",
-      "artist": "Chrumps",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Oryx_dammah_2.jpg"
+      "artist": "Vitold Muratov",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Macaca_sylvanus.Mother_and_baby.jpg"
     },
     {
-      "species_id": 90,
-      "name": "Galápagos Sea Lion",
-      "file": "zalophus_wollebaeki.jpg",
-      "source_file": "Galapagos,_sea-lion,_female_(by_Casey_Klebba).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Casey Klebba",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Galapagos,_sea-lion,_female_(by_Casey_Klebba).jpg"
-    },
-    {
-      "species_id": 94,
-      "name": "Mountain Zebra",
-      "file": "equus_zebra.jpg",
-      "source_file": "Equus_zebra_hartmannae_-_Etosha_2015.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Yathin S Krishnappa",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Equus_zebra_hartmannae_-_Etosha_2015.jpg"
-    },
-    {
-      "species_id": 95,
-      "name": "Mountain Nyala",
-      "file": "tragelaphus_buxtoni.jpg",
-      "source_file": "Mountain_nyala_(Tragelaphus_buxtoni)_male.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Mountain_nyala_(Tragelaphus_buxtoni)_male.jpg"
-    },
-    {
-      "species_id": 96,
-      "name": "Wild Yak",
-      "file": "bos_mutus.jpg",
-      "source_file": "inaturalist_93028466.jpg",
-      "license": "CC BY-NC",
-      "artist": "Phil Benstead",
-      "page_url": "https://www.inaturalist.org/observations/93028466"
+      "species_id": 75,
+      "name": "Barbary Sheep",
+      "file": "ammotragus_lervia.jpg",
+      "source_file": "BarbarySheep4.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Rei at English Wikipedia. Picture taken by Rei in July 2006.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:BarbarySheep4.jpg"
     },
     {
       "species_id": 97,
@@ -626,67 +248,148 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Cetorhinus_maximus_by_greg_skomal.JPG"
     },
     {
-      "species_id": 98,
-      "name": "Helmeted Hornbill",
-      "file": "rhinoplax_vigil.jpg",
-      "source_file": "Helmeted_Hornbill.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Doug Janson",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Helmeted_Hornbill.jpg"
-    },
-    {
-      "species_id": 99,
-      "name": "Tapanuli Orangutan",
-      "file": "pongo_tapanuliensis.jpg",
-      "source_file": "Pongo_tapanuliensis.jpg",
-      "license": "CC BY 4.0",
-      "artist": "Tim Laman",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Pongo_tapanuliensis.jpg"
-    },
-    {
-      "species_id": 100,
-      "name": "Northern White-cheeked Gibbon",
-      "file": "nomascus_leucogenys.jpg",
-      "source_file": "Witwanggibbon_M.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Hasekamp at Dutch Wikipedia",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Witwanggibbon_M.jpg"
-    },
-    {
-      "species_id": 101,
-      "name": "Malay Tapir",
-      "file": "tapirus_indicus.jpg",
-      "source_file": "Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Rufus46",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
-    },
-    {
-      "species_id": 102,
-      "name": "Sumatran Rhinoceros",
-      "file": "dicerorhinus_sumatrensis.jpg",
-      "source_file": "Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG",
-      "license": "CC BY-SA 3.0",
-      "artist": "26Isabella",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG"
-    },
-    {
-      "species_id": 103,
-      "name": "Silvery Gibbon",
-      "file": "hylobates_moloch.jpg",
-      "source_file": "Moloch-20210525-Ctb.jpg",
+      "species_id": 171,
+      "name": "Beisa Oryx",
+      "file": "oryx_beisa.jpg",
+      "source_file": "Common_beisa_oryx_(Oryx_beisa_beisa)_female.jpg",
       "license": "CC BY-SA 4.0",
-      "artist": "Hamas Fathani",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Moloch-20210525-Ctb.jpg"
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Common_beisa_oryx_(Oryx_beisa_beisa)_female.jpg"
     },
     {
-      "species_id": 104,
-      "name": "Variegated Spider Monkey",
-      "file": "ateles_hybridus.jpg",
-      "source_file": "Ateles hybridus from Venezuela 2.jpg",
+      "species_id": 162,
+      "name": "Bermuda Petrel",
+      "file": "pterodroma_cahow.jpg",
+      "source_file": "Bermuda_Petrel_From_The_Crossley_ID_Guide_Eastern_Birds,_crop.jpg",
       "license": "CC BY-SA 3.0",
-      "artist": "Wilfredor",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ateles_hybridus_from_Venezuela_2.jpg"
+      "artist": "Richard Crossley",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bermuda_Petrel_From_The_Crossley_ID_Guide_Eastern_Birds,_crop.jpg"
+    },
+    {
+      "species_id": 147,
+      "name": "Bilby",
+      "file": "macrotis_lagotis.jpg",
+      "source_file": "Bilby_at_Sydney_Wildlife_World.jpg",
+      "license": "Public domain",
+      "artist": "Dcoetzee",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bilby_at_Sydney_Wildlife_World.jpg"
+    },
+    {
+      "species_id": 14,
+      "name": "Black Rhinoceros",
+      "file": "black_rhinoceros.jpg",
+      "source_file": "Black_Rhino_at_Working_with_Wildlife.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "AfricanConservation",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Black_Rhino_at_Working_with_Wildlife.jpg"
+    },
+    {
+      "species_id": 33,
+      "name": "Black-footed Cat",
+      "file": "felis_nigripes.jpg",
+      "source_file": "Zoo_Wuppertal_Schwarzfusskatze.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Patrick Ch. Apfeld, derivative editing by Poke2001",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Zoo_Wuppertal_Schwarzfusskatze.jpg"
+    },
+    {
+      "species_id": 58,
+      "name": "Black-footed Ferret",
+      "file": "mustela_nigripes.jpg",
+      "source_file": "Mustela_nigripes_2.jpg",
+      "license": "Public domain",
+      "artist": "USFWS Mountain Prairie",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mustela_nigripes_2.jpg"
+    },
+    {
+      "species_id": 158,
+      "name": "Blyth's Tragopan",
+      "file": "tragopan_blythii.jpg",
+      "source_file": "iNaturalist observation 223305515",
+      "license": "CC0",
+      "artist": "no rights reserved",
+      "page_url": "https://www.inaturalist.org/observations/223305515"
+    },
+    {
+      "species_id": 22,
+      "name": "Bonobo",
+      "file": "pan_paniscus.jpg",
+      "source_file": "Apeldoorn_Apenheul_zoo_Bonobo.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "natataek",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Apeldoorn_Apenheul_zoo_Bonobo.jpg"
+    },
+    {
+      "species_id": 50,
+      "name": "Bornean Orangutan",
+      "file": "pongo_pygmaeus.jpg",
+      "source_file": "Tanjung_Puting30477.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Nanosanchez",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg"
+    },
+    {
+      "species_id": 77,
+      "name": "Cape Vulture",
+      "file": "gyps_coprotheres.jpg",
+      "source_file": "Cape_vulture_(Gyps_coprotheres)_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cape_vulture_(Gyps_coprotheres)_1.jpg"
+    },
+    {
+      "species_id": 156,
+      "name": "Cheer Pheasant",
+      "file": "catreus_wallichii.jpg",
+      "source_file": "Cheer_Pheasant_the_Silver_King_of_the_Himalayas_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Shiv's fotografia",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cheer_Pheasant_the_Silver_King_of_the_Himalayas_07.jpg"
+    },
+    {
+      "species_id": 29,
+      "name": "Cheetah",
+      "file": "acinonyx_jubatus.jpg",
+      "source_file": "Male_cheetah_facing_left_in_South_Africa.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "AfricanConservation",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+    },
+    {
+      "species_id": 23,
+      "name": "Chimpanzee",
+      "file": "pan_troglodytes.jpg",
+      "source_file": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Giles Laurent",
+      "page_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "species_id": 133,
+      "name": "Chinese Alligator",
+      "file": "alligator_sinensis.jpg",
+      "source_file": "ChineseAlligator15.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "Greg Hume",
+      "page_url": "https://commons.wikimedia.org/wiki/File:ChineseAlligator15.JPG"
+    },
+    {
+      "species_id": 18,
+      "name": "Chinese Giant Salamander",
+      "file": "chinese_giant_salamander.jpg",
+      "source_file": "Velemlok_čínský_zoo_praha_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Petr Hamerník",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Velemlok_%C4%8D%C3%ADnsk%C3%BD_zoo_praha_1.jpg"
+    },
+    {
+      "species_id": 178,
+      "name": "Chinese Monal",
+      "file": "lophophorus_lhuysii.jpg",
+      "source_file": "Chinese_Monal_(Lophophorus_lhuysii),_Balangshan,_Aba,_Sichuan,_China_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "wangqg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chinese_Monal_(Lophophorus_lhuysii),_Balangshan,_Aba,_Sichuan,_China_1.jpg"
     },
     {
       "species_id": 105,
@@ -698,13 +401,193 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_pentadactyla_131662828.jpg"
     },
     {
-      "species_id": 106,
-      "name": "Southern Muriqui",
-      "file": "brachyteles_arachnoides.jpg",
-      "source_file": "Brachyteles_arachnoides_1.jpg",
-      "license": "CC BY 2.0",
-      "artist": "Leonardo Desordi Lobo",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Brachyteles_arachnoides_1.jpg"
+      "species_id": 41,
+      "name": "Common Hippopotamus",
+      "file": "hippopotamus_amphibius.jpg",
+      "source_file": "Portrait_Hippopotamus_in_the_water.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Muhammad Mahdi Karim",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
+    },
+    {
+      "species_id": 140,
+      "name": "Cuvier's Gazelle",
+      "file": "gazella_cuvieri.jpg",
+      "source_file": "Gazella cuvieri 205793790.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Mourad Harzallah",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gazella_cuvieri_205793790.jpg"
+    },
+    {
+      "species_id": 47,
+      "name": "Dama Gazelle",
+      "file": "nanger_dama.jpg",
+      "source_file": "Gazella_dama_ruficollis_3zz.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Photo by David J. Stang",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gazella_dama_ruficollis_3zz.jpg"
+    },
+    {
+      "species_id": 26,
+      "name": "Dhole",
+      "file": "cuon_alpinus.jpg",
+      "source_file": "Dhole_(Asiatic_wild_dog)_cropped.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Davidvraju",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dhole_(Asiatic_wild_dog)_cropped.jpg"
+    },
+    {
+      "species_id": 49,
+      "name": "Dorcas Gazelle",
+      "file": "gazella_dorcas.jpg",
+      "source_file": "Maroccan dorcas gazelle (Gazella dorcas massaesyla).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Maroccan_dorcas_gazelle_(Gazella_dorcas_massaesyla).jpg"
+    },
+    {
+      "species_id": 148,
+      "name": "Egyptian Tortoise",
+      "file": "testudo_kleinmanni.jpg",
+      "source_file": "Egyptian_tortoise.JPG",
+      "license": "Public domain",
+      "artist": "Mtsackid at English Wikipedia",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Egyptian_tortoise.JPG"
+    },
+    {
+      "species_id": 78,
+      "name": "Egyptian Vulture",
+      "file": "neophron_percnopterus.jpg",
+      "source_file": "Egyptian_Vulture,_Socotra.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Rod Waddington",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Vulture,_Socotra.jpg"
+    },
+    {
+      "species_id": 128,
+      "name": "Eld's Deer",
+      "file": "rucervus_eldii.jpg",
+      "source_file": "Panolia_eldii_thamin.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Hans Hillewaert",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Panolia_eldii_thamin.jpg"
+    },
+    {
+      "species_id": 61,
+      "name": "Ethiopian Wolf",
+      "file": "canis_simensis.jpg",
+      "source_file": "Ethiopian_wolf_(Canis_simensis_citernii).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ethiopian_wolf_(Canis_simensis_citernii).jpg"
+    },
+    {
+      "species_id": 160,
+      "name": "Flightless Cormorant",
+      "file": "nannopterum_harrisi.jpg",
+      "source_file": "Flightless Cormorant on Fernandina Island.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Dan",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Flightless_Cormorant_on_Fernandina_Island.jpg"
+    },
+    {
+      "species_id": 86,
+      "name": "Galápagos Fur Seal",
+      "file": "arctocephalus_galapagoensis.jpg",
+      "source_file": "Galapagos_Fur_Seal,_Santiago_Island.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "D. Gordon E. Robertson",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Galapagos_Fur_Seal,_Santiago_Island.jpg"
+    },
+    {
+      "species_id": 80,
+      "name": "Galápagos Penguin",
+      "file": "spheniscus_mendiculus.jpg",
+      "source_file": "Galápagos_penguin_(Spheniscus_mendiculus)_male.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Galápagos_penguin_(Spheniscus_mendiculus)_male.jpg"
+    },
+    {
+      "species_id": 90,
+      "name": "Galápagos Sea Lion",
+      "file": "zalophus_wollebaeki.jpg",
+      "source_file": "Galapagos,_sea-lion,_female_(by_Casey_Klebba).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Casey Klebba",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Galapagos,_sea-lion,_female_(by_Casey_Klebba).jpg"
+    },
+    {
+      "species_id": 127,
+      "name": "Gaur",
+      "file": "bos_gaurus.jpg",
+      "source_file": "Indian_Gaur_from_anaimalai_hills_JEG5290.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "PJeganathan",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Indian_Gaur_from_anaimalai_hills_JEG5290.jpg"
+    },
+    {
+      "species_id": 42,
+      "name": "Gharial",
+      "file": "gavialis_gangeticus.jpg",
+      "source_file": "Gharial_(Gavialis_gangeticus)_male.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg"
+    },
+    {
+      "species_id": 146,
+      "name": "Giant Kangaroo Rat",
+      "file": "dipodomys_ingens.jpg",
+      "source_file": "Dipodomys_ingens.jpg",
+      "license": "Public domain",
+      "artist": "Harrison, George",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dipodomys_ingens.jpg"
+    },
+    {
+      "species_id": 63,
+      "name": "Giant Otter",
+      "file": "pteronura_brasiliensis.jpg",
+      "source_file": "Giant_otters_(Pteronura_brasiliensis).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
+    },
+    {
+      "species_id": 20,
+      "name": "Giant Panda",
+      "file": "ailuropoda_melanoleuca.jpg",
+      "source_file": "Grosser_Panda.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "J. Patrick Fischer",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+    },
+    {
+      "species_id": 30,
+      "name": "Giraffe",
+      "file": "giraffa_camelopardalis.jpg",
+      "source_file": "Rothschild's_giraffe_(Giraffa_camelopardalis_rothschildi)_-_Murchison_Falls_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Thomas Fuhrmann",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rothschild's_giraffe_(Giraffa_camelopardalis_rothschildi)_-_Murchison_Falls_National_Park.jpg"
+    },
+    {
+      "species_id": null,
+      "name": "Gobi Bear",
+      "file": "gobi_bear.jpg",
+      "source_file": "Ursus_arctos_gobiensis.jpg",
+      "license": "CC BY-SA 1.0",
+      "artist": "Hunter J. Causey",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ursus_arctos_gobiensis.jpg"
+    },
+    {
+      "species_id": 126,
+      "name": "Goitered Gazelle",
+      "file": "gazella_subgutturosa.jpg",
+      "source_file": "Kuhertajagaselli_Korkeasaari.jpg",
+      "license": "Public domain",
+      "artist": "kallerna",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kuhertajagaselli_Korkeasaari.jpg"
     },
     {
       "species_id": 107,
@@ -725,40 +608,13 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Golden_Snub-nosed_Monkeys,_Qinling_Mountains_-_China.jpg"
     },
     {
-      "species_id": 110,
-      "name": "Great Hammerhead",
-      "file": "sphyrna_mokarran.jpg",
-      "source_file": "Great_hammerhead2.jpg",
+      "species_id": 88,
+      "name": "Grand Cayman Blue Iguana",
+      "file": "cyclura_lewisi.jpg",
+      "source_file": "Blue_iguana_(Cyclura_lewisi)_male.JPG",
       "license": "CC BY-SA 4.0",
-      "artist": "Albert kok",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Great_hammerhead2.jpg"
-    },
-    {
-      "species_id": 119,
-      "name": "Greater One-horned Rhino",
-      "file": "rhinoceros_unicornis.jpg",
-      "source_file": "Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Mayank1704",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg"
-    },
-    {
-      "species_id": 121,
-      "name": "Hirola",
-      "file": "beatragus_hunteri.jpg",
-      "source_file": "Beatragus_hunteri_176040791.jpg",
-      "license": "CC BY 4.0",
-      "artist": "Jan Ebr",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Beatragus_hunteri_176040791.jpg"
-    },
-    {
-      "species_id": 122,
-      "name": "Great Indian Bustard",
-      "file": "ardeotis_nigriceps.jpg",
-      "source_file": "Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Original: SVKMBFLY; this edit: MPF",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg"
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Blue_iguana_(Cyclura_lewisi)_male.JPG"
     },
     {
       "species_id": 123,
@@ -770,382 +626,94 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Drop_fúzatý_(Otis_tarda)_(2416576086).jpg"
     },
     {
-      "species_id": 124,
-      "name": "Nile Lechwe",
-      "file": "kobus_megaceros.jpg",
-      "source_file": "Voduška_abok_1_(cropped).jpg",
+      "species_id": 110,
+      "name": "Great Hammerhead",
+      "file": "sphyrna_mokarran.jpg",
+      "source_file": "Great_hammerhead2.jpg",
       "license": "CC BY-SA 4.0",
-      "artist": "File:Voduška_abok_1.jpg: Karelj\nderivative work: The0Quester",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Voduška_abok_1_(cropped).jpg"
+      "artist": "Albert kok",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Great_hammerhead2.jpg"
     },
     {
-      "species_id": 125,
-      "name": "Soemmerring's Gazelle",
-      "file": "nanger_soemmerringii.jpg",
-      "source_file": "Parc_national_de_Yangudi_Rassa-Gazelle_de_Soemmerring_(2).jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Ji-Elle",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Parc_national_de_Yangudi_Rassa-Gazelle_de_Soemmerring_(2).jpg"
-    },
-    {
-      "species_id": 126,
-      "name": "Goitered Gazelle",
-      "file": "gazella_subgutturosa.jpg",
-      "source_file": "Kuhertajagaselli_Korkeasaari.jpg",
-      "license": "Public domain",
-      "artist": "kallerna",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Kuhertajagaselli_Korkeasaari.jpg"
-    },
-    {
-      "species_id": 127,
-      "name": "Gaur",
-      "file": "bos_gaurus.jpg",
-      "source_file": "Indian_Gaur_from_anaimalai_hills_JEG5290.jpg",
+      "species_id": 122,
+      "name": "Great Indian Bustard",
+      "file": "ardeotis_nigriceps.jpg",
+      "source_file": "Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg",
       "license": "CC BY-SA 4.0",
-      "artist": "PJeganathan",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Indian_Gaur_from_anaimalai_hills_JEG5290.jpg"
+      "artist": "Original: SVKMBFLY; this edit: MPF",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg"
     },
     {
-      "species_id": 128,
-      "name": "Eld's Deer",
-      "file": "rucervus_eldii.jpg",
-      "source_file": "Panolia_eldii_thamin.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Hans Hillewaert",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Panolia_eldii_thamin.jpg"
-    },
-    {
-      "species_id": 132,
-      "name": "Orinoco Crocodile",
-      "file": "crocodylus_intermedius.jpg",
-      "source_file": "Orinoco_Crocodile.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Chrislorenz9",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Orinoco_Crocodile.jpg"
-    },
-    {
-      "species_id": 133,
-      "name": "Chinese Alligator",
-      "file": "alligator_sinensis.jpg",
-      "source_file": "ChineseAlligator15.JPG",
-      "license": "CC BY-SA 3.0",
-      "artist": "Greg Hume",
-      "page_url": "https://commons.wikimedia.org/wiki/File:ChineseAlligator15.JPG"
-    },
-    {
-      "species_id": 135,
-      "name": "Asian Narrow-headed Softshell Turtle",
-      "file": "chitra_chitra.jpg",
-      "source_file": "Dudhwalive chitra.JPG",
-      "license": "CC BY 3.0",
-      "artist": "User:Shailendra Singh",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Dudhwalive_chitra.JPG"
-    },
-    {
-      "species_id": 139,
-      "name": "African Wild Donkey",
-      "file": "equus_africanus.jpg",
-      "source_file": "Equus_africanus_somaliensis_-_Réserve_africaine_de_Sigean_01.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "H. Zell",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Equus_africanus_somaliensis_-_Réserve_africaine_de_Sigean_01.jpg"
-    },
-    {
-      "species_id": 140,
-      "name": "Cuvier's Gazelle",
-      "file": "gazella_cuvieri.jpg",
-      "source_file": "Gazella cuvieri 205793790.jpg",
-      "license": "CC BY 4.0",
-      "artist": "Mourad Harzallah",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Gazella_cuvieri_205793790.jpg"
-    },
-    {
-      "species_id": 141,
-      "name": "Arabian Sand Gazelle",
-      "file": "gazella_marica.jpg",
-      "source_file": "Mountain_gazelle_(Gazella_gazella)_and_Arabian_sand_gazelle_(Gazella_marica).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Mountain_gazelle_(Gazella_gazella)_and_Arabian_sand_gazelle_(Gazella_marica).jpg"
-    },
-    {
-      "species_id": 142,
-      "name": "African Spurred Tortoise",
-      "file": "centrochelys_sulcata.jpg",
-      "source_file": "Sulcata_Tortoise_(5)_(8679964197).jpg",
-      "license": "CC BY 2.0",
-      "artist": "John5199",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Sulcata_Tortoise_(5)_(8679964197).jpg"
-    },
-    {
-      "species_id": 143,
-      "name": "Mojave Desert Tortoise",
-      "file": "gopherus_agassizii.jpg",
-      "source_file": "Gopherus_agassizii.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Tigerhawkvok",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Gopherus_agassizii.jpg"
-    },
-    {
-      "species_id": 144,
-      "name": "Asian Houbara",
-      "file": "chlamydotis_macqueenii.jpg",
-      "source_file": "MacQueens_Bustard_in_Greater_Rann_of_Kutch,_Gujarat,_India.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Kannan AS",
-      "page_url": "https://commons.wikimedia.org/wiki/File:MacQueens_Bustard_in_Greater_Rann_of_Kutch,_Gujarat,_India.jpg"
-    },
-    {
-      "species_id": 145,
-      "name": "African Houbara",
-      "file": "chlamydotis_undulata.jpg",
-      "source_file": "Chlamydotis undulata 250544786.jpg",
-      "license": "CC BY 4.0",
-      "artist": "Mourad Harzallah",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Chlamydotis_undulata_250544786.jpg"
-    },
-    {
-      "species_id": 146,
-      "name": "Giant Kangaroo Rat",
-      "file": "dipodomys_ingens.jpg",
-      "source_file": "Dipodomys_ingens.jpg",
-      "license": "Public domain",
-      "artist": "Harrison, George",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Dipodomys_ingens.jpg"
-    },
-    {
-      "species_id": 147,
-      "name": "Bilby",
-      "file": "macrotis_lagotis.jpg",
-      "source_file": "Bilby_at_Sydney_Wildlife_World.jpg",
-      "license": "Public domain",
-      "artist": "Dcoetzee",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Bilby_at_Sydney_Wildlife_World.jpg"
-    },
-    {
-      "species_id": 148,
-      "name": "Egyptian Tortoise",
-      "file": "testudo_kleinmanni.jpg",
-      "source_file": "Egyptian_tortoise.JPG",
-      "license": "Public domain",
-      "artist": "Mtsackid at English Wikipedia",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Egyptian_tortoise.JPG"
-    },
-    {
-      "species_id": 149,
-      "name": "Takin",
-      "file": "budorcas_taxicolor.jpg",
-      "source_file": "iNaturalist observation 32698100",
-      "license": "CC BY 4.0",
-      "artist": "(c) Sheelagh Halsey, some rights reserved (CC BY)",
-      "page_url": "https://www.inaturalist.org/observations/32698100"
-    },
-    {
-      "species_id": 151,
-      "name": "Siberian Musk Deer",
-      "file": "moschus_moschiferus.jpg",
-      "source_file": "Moschus_moschiferus_in_Plzen_zoo_(12.02.2011).jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Николай Усик / http://paradoxusik.livejournal.com/",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Moschus_moschiferus_in_Plzen_zoo_(12.02.2011).jpg"
-    },
-    {
-      "species_id": 152,
-      "name": "Andean Condor",
-      "file": "vultur_gryphus.jpg",
-      "source_file": "Andean condor (Vultur gryphus) male Farellones.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_Farellones.jpg"
-    },
-    {
-      "species_id": 153,
-      "name": "Taruca",
-      "file": "hippocamelus_antisensis.jpg",
-      "source_file": "Hippocamelus_antisensis_351148860.jpg",
-      "license": "CC BY 4.0",
-      "artist": "Sebastián Saiter V.",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Hippocamelus_antisensis_351148860.jpg"
-    },
-    {
-      "species_id": 154,
-      "name": "Mainland Serow",
-      "file": "capricornis_sumatraensis.jpg",
-      "source_file": "Serow_Capricornis_sumatraensis.JPG",
-      "license": "Public domain",
-      "artist": "Melanochromis",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Serow_Capricornis_sumatraensis.JPG"
-    },
-    {
-      "species_id": 156,
-      "name": "Cheer Pheasant",
-      "file": "catreus_wallichii.jpg",
-      "source_file": "Cheer_Pheasant_the_Silver_King_of_the_Himalayas_07.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Shiv's fotografia",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Cheer_Pheasant_the_Silver_King_of_the_Himalayas_07.jpg"
-    },
-    {
-      "species_id": 157,
-      "name": "Asiatic Black Bear",
-      "file": "ursus_thibetanus.jpg",
-      "source_file": "Asian Black Bear Ursus thibetanus by Dr. Raju Kasambe 01.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Dr. Raju Kasambe",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Asian_Black_Bear_Ursus_thibetanus_by_Dr._Raju_Kasambe_01.jpg"
-    },
-    {
-      "species_id": 158,
-      "name": "Blyth's Tragopan",
-      "file": "tragopan_blythii.jpg",
-      "source_file": "iNaturalist observation 223305515",
-      "license": "CC0",
-      "artist": "no rights reserved",
-      "page_url": "https://www.inaturalist.org/observations/223305515"
-    },
-    {
-      "species_id": 159,
-      "name": "Yellow-eyed Penguin",
-      "file": "megadyptes_antipodes.jpg",
-      "source_file": "Pingüino de ojo amarillo (Megadyptes antipodes).jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Krzysztof Belczyński",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_ojo_amarillo_(Megadyptes_antipodes).jpg"
-    },
-    {
-      "species_id": 160,
-      "name": "Flightless Cormorant",
-      "file": "nannopterum_harrisi.jpg",
-      "source_file": "Flightless Cormorant on Fernandina Island.jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Dan",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Flightless_Cormorant_on_Fernandina_Island.jpg"
-    },
-    {
-      "species_id": 161,
-      "name": "Audouin's Gull",
-      "file": "larus_audouinii.jpg",
-      "source_file": "Korallenmöwe.jpg",
-      "license": "CC BY-SA 2.5",
-      "artist": "Andreas Trepte",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Korallenmöwe.jpg"
-    },
-    {
-      "species_id": 162,
-      "name": "Bermuda Petrel",
-      "file": "pterodroma_cahow.jpg",
-      "source_file": "Bermuda_Petrel_From_The_Crossley_ID_Guide_Eastern_Birds,_crop.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Richard Crossley",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Bermuda_Petrel_From_The_Crossley_ID_Guide_Eastern_Birds,_crop.jpg"
-    },
-    {
-      "species_id": 163,
-      "name": "West Indian Manatee",
-      "file": "trichechus_manatus.jpg",
-      "source_file": "Trichechus manatus, NOAA.jpg",
-      "license": "Public domain",
-      "artist": "NOAA",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Trichechus_manatus,_NOAA.jpg"
-    },
-    {
-      "species_id": 164,
-      "name": "Southern Rockhopper Penguin",
-      "file": "eudyptes_chrysocome.jpg",
-      "source_file": "Rockhopper_Penguin_on_Saunders_Island_(5586446214).jpg",
-      "license": "CC BY-SA 2.0",
-      "artist": "Liam Quinn from Canada",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Rockhopper_Penguin_on_Saunders_Island_(5586446214).jpg"
-    },
-    {
-      "species_id": 165,
-      "name": "Macaroni Penguin",
-      "file": "eudyptes_chrysolophus.jpg",
-      "source_file": "SGI-2016-South_Georgia_(Cooper_Bay)–Macaroni_penguin_(Eudyptes_chrysolophus)_01.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Godot13",
-      "page_url": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Cooper_Bay)–Macaroni_penguin_(Eudyptes_chrysolophus)_01.jpg"
-    },
-    {
-      "species_id": 166,
-      "name": "Snowy Albatross",
-      "file": "diomedea_exulans.jpg",
-      "source_file": "Diomedea_exulans_-_SE_Tasmania.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg"
-    },
-    {
-      "species_id": 167,
-      "name": "Waved Albatross",
-      "file": "phoebastria_irrorata.jpg",
-      "source_file": "Waved Albatross, walking, Española island, July 18, 2025.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "E bailey",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Waved_Albatross,_walking,_Espa%C3%B1ola_island,_July_18,_2025.jpg"
-    },
-    {
-      "species_id": 169,
-      "name": "Przewalski's Horse",
-      "file": "equus_ferus_przewalskii.jpg",
-      "source_file": "Przewalskis_horse_02.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Claudia Feh",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg"
-    },
-    {
-      "species_id": 170,
-      "name": "Saker Falcon",
-      "file": "falco_cherrug.jpg",
-      "source_file": "Falco_cherrug_(Marek_Szczepanek).jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Marek Szczepanek",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Falco_cherrug_(Marek_Szczepanek).jpg"
-    },
-    {
-      "species_id": 171,
-      "name": "Beisa Oryx",
-      "file": "oryx_beisa.jpg",
-      "source_file": "Common_beisa_oryx_(Oryx_beisa_beisa)_female.jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Common_beisa_oryx_(Oryx_beisa_beisa)_female.jpg"
-    },
-    {
-      "species_id": 172,
-      "name": "Arabian Leopard",
-      "file": "panthera_pardus_nimr.jpg",
-      "source_file": "PikiWiki_Israel_14861_judean_desert_leopard_cropped.JPG",
+      "species_id": 35,
+      "name": "Great White Shark",
+      "file": "carcharodon_carcharias.jpg",
+      "source_file": "White_shark.jpg",
       "license": "CC BY 2.5",
-      "artist": "יוסי אוד",
-      "page_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_14861_judean_desert_leopard_cropped.JPG"
+      "artist": "Pterantula (Terry Goss) at en.wikipedia",
+      "page_url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
     },
     {
-      "species_id": 173,
-      "name": "Lappet-faced Vulture",
-      "file": "torgos_tracheliotos.jpg",
-      "source_file": "2012-lappet-faced-vulture.jpg",
-      "license": "CC BY-SA 3.0",
-      "artist": "Yathin sk",
-      "page_url": "https://commons.wikimedia.org/wiki/File:2012-lappet-faced-vulture.jpg"
+      "species_id": 119,
+      "name": "Greater One-horned Rhino",
+      "file": "rhinoceros_unicornis.jpg",
+      "source_file": "Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Mayank1704",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg"
     },
     {
-      "species_id": 174,
-      "name": "Rüppell's Vulture",
-      "file": "gyps_rueppelli.jpg",
-      "source_file": "Rüppell's_griffon_vulture_(Gyps_rueppelli_rueppelli)_Serengeti.jpg",
+      "species_id": 6,
+      "name": "Green Sea Turtle",
+      "file": "green_sea_turtle.jpg",
+      "source_file": "Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
       "license": "CC BY-SA 4.0",
       "artist": "Charles J. Sharp",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Rüppell's_griffon_vulture_(Gyps_rueppelli_rueppelli)_Serengeti.jpg"
+      "page_url": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
     },
     {
-      "species_id": 175,
-      "name": "Mountain Tapir",
-      "file": "tapirus_pinchaque.jpg",
-      "source_file": "Tapirus_pinchaque_portrait.jpg",
-      "license": "CC BY 2.0",
-      "artist": "David Sifry",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Tapirus_pinchaque_portrait.jpg"
+      "species_id": 59,
+      "name": "Grevy's Zebra",
+      "file": "equus_grevyi.jpg",
+      "source_file": "Grevy's_Zebra_Stallion.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Rainbirder",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Grevy's_Zebra_Stallion.jpg"
+    },
+    {
+      "species_id": 57,
+      "name": "Hawaiian Monk Seal",
+      "file": "neomonachus_schauinslandi.jpg",
+      "source_file": "Monachus_schauinslandi.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "N3kt0n",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Monachus_schauinslandi.jpg"
+    },
+    {
+      "species_id": 7,
+      "name": "Hawksbill Turtle",
+      "file": "hawksbill_turtle.jpg",
+      "source_file": "Eretmochelys-imbricata-Kélonia-2.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "Thierry Caro",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+    },
+    {
+      "species_id": 98,
+      "name": "Helmeted Hornbill",
+      "file": "rhinoplax_vigil.jpg",
+      "source_file": "Helmeted_Hornbill.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Doug Janson",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Helmeted_Hornbill.jpg"
+    },
+    {
+      "species_id": 121,
+      "name": "Hirola",
+      "file": "beatragus_hunteri.jpg",
+      "source_file": "Beatragus_hunteri_176040791.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Jan Ebr",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Beatragus_hunteri_176040791.jpg"
     },
     {
       "species_id": 176,
@@ -1157,22 +725,67 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Huemul_macho_(Hippocamelus_bisulcus),.jpg"
     },
     {
-      "species_id": 177,
-      "name": "Volcano Rabbit",
-      "file": "romerolagus_diazi.jpg",
-      "source_file": "Romerolagus diazi 2018 (cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "artist": "ProtoplasmaKid",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Romerolagus_diazi_2018_(cropped).jpg"
+      "species_id": 82,
+      "name": "Humboldt Penguin",
+      "file": "spheniscus_humboldti.jpg",
+      "source_file": "Humboldt_Penguin,_Chiloé,_CL-LL,_CL_imported_from_iNaturalist_photo_384752139.jpg",
+      "license": "CC BY 4.0",
+      "artist": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Humboldt_Penguin,_Chiloé,_CL-LL,_CL_imported_from_iNaturalist_photo_384752139.jpg"
     },
     {
-      "species_id": 178,
-      "name": "Chinese Monal",
-      "file": "lophophorus_lhuysii.jpg",
-      "source_file": "Chinese_Monal_(Lophophorus_lhuysii),_Balangshan,_Aba,_Sichuan,_China_1.jpg",
-      "license": "CC BY 4.0",
-      "artist": "wangqg",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Chinese_Monal_(Lophophorus_lhuysii),_Balangshan,_Aba,_Sichuan,_China_1.jpg"
+      "species_id": 27,
+      "name": "Iberian Lynx",
+      "file": "lynx_pardinus.jpg",
+      "source_file": "Lince_ibérico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_España,_2021-12-19,_DD_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Diego Delso",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lince_ibérico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_España,_2021-12-19,_DD_07.jpg"
+    },
+    {
+      "species_id": 53,
+      "name": "Indri",
+      "file": "indri_indri.jpg",
+      "source_file": "Indri_(Indri_indri).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri).jpg"
+    },
+    {
+      "species_id": 21,
+      "name": "Koala",
+      "file": "phascolarctos_cinereus.jpg",
+      "source_file": "Koala_climbing_tree.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Diliff",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+    },
+    {
+      "species_id": 173,
+      "name": "Lappet-faced Vulture",
+      "file": "torgos_tracheliotos.jpg",
+      "source_file": "2012-lappet-faced-vulture.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Yathin sk",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2012-lappet-faced-vulture.jpg"
+    },
+    {
+      "species_id": 39,
+      "name": "Leatherback Turtle",
+      "file": "dermochelys_coriacea.jpg",
+      "source_file": "Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg",
+      "license": "Public domain",
+      "artist": "U.S. Fish and Wildlife Service Southeast Region",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg"
+    },
+    {
+      "species_id": 28,
+      "name": "Lion",
+      "file": "panthera_leo.jpg",
+      "source_file": "020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Giles Laurent",
+      "page_url": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
     },
     {
       "species_id": 179,
@@ -1184,13 +797,562 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Chinchilla_lanigera_(Wroclaw_zoo)-2.JPG"
     },
     {
-      "species_id": 180,
-      "name": "Andean Flamingo",
-      "file": "phoenicoparrus_andinus.jpg",
-      "source_file": "Andean_Flamingo,_Salta,_AR_imported_from_iNaturalist_photo_171995487.jpg",
+      "species_id": 165,
+      "name": "Macaroni Penguin",
+      "file": "eudyptes_chrysolophus.jpg",
+      "source_file": "SGI-2016-South_Georgia_(Cooper_Bay)–Macaroni_penguin_(Eudyptes_chrysolophus)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Godot13",
+      "page_url": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Cooper_Bay)–Macaroni_penguin_(Eudyptes_chrysolophus)_01.jpg"
+    },
+    {
+      "species_id": 154,
+      "name": "Mainland Serow",
+      "file": "capricornis_sumatraensis.jpg",
+      "source_file": "Serow_Capricornis_sumatraensis.JPG",
+      "license": "Public domain",
+      "artist": "Melanochromis",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Serow_Capricornis_sumatraensis.JPG"
+    },
+    {
+      "species_id": 101,
+      "name": "Malay Tapir",
+      "file": "tapirus_indicus.jpg",
+      "source_file": "Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Rufus46",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
+    },
+    {
+      "species_id": 87,
+      "name": "Mangrove Finch",
+      "file": "geospiza_heliobates.jpg",
+      "source_file": "Camarhynchus_heliobates.png",
+      "license": "CC BY 2.5",
+      "artist": "Michael Dvorak",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Camarhynchus_heliobates.png"
+    },
+    {
+      "species_id": 79,
+      "name": "Marine Iguana",
+      "file": "amblyrhynchus_cristatus.jpg",
+      "source_file": "Amblyrhynchus_cristatus_(3838137696).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "RAF-YYC from Calgary, Canada",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_(3838137696).jpg"
+    },
+    {
+      "species_id": 84,
+      "name": "Marine Otter",
+      "file": "lontra_felina.jpg",
+      "source_file": "Lfelina.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sakura1994",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lfelina.jpg"
+    },
+    {
+      "species_id": 83,
+      "name": "Mediterranean Monk Seal",
+      "file": "monachus_monachus.jpg",
+      "source_file": "Monachus_monachus_DSC_0274.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Marinko Babić",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg"
+    },
+    {
+      "species_id": 143,
+      "name": "Mojave Desert Tortoise",
+      "file": "gopherus_agassizii.jpg",
+      "source_file": "Gopherus_agassizii.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Tigerhawkvok",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gopherus_agassizii.jpg"
+    },
+    {
+      "species_id": 68,
+      "name": "Mongolian Wild Ass",
+      "file": "equus_hemionus.jpg",
+      "source_file": "Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Alexxx1979",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don_Zoo_Persian_onager_IMG_5268_1725.jpg"
+    },
+    {
+      "species_id": 3,
+      "name": "Mountain Gorilla",
+      "file": "mountain_gorilla.jpg",
+      "source_file": "Susa_group,_mountain_gorilla.jpg",
+      "license": "CC BY 2.0",
+      "artist": "https://www.flickr.com/photos/deepphoto/ d_proffer",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Susa_group,_mountain_gorilla.jpg"
+    },
+    {
+      "species_id": 95,
+      "name": "Mountain Nyala",
+      "file": "tragelaphus_buxtoni.jpg",
+      "source_file": "Mountain_nyala_(Tragelaphus_buxtoni)_male.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mountain_nyala_(Tragelaphus_buxtoni)_male.jpg"
+    },
+    {
+      "species_id": 175,
+      "name": "Mountain Tapir",
+      "file": "tapirus_pinchaque.jpg",
+      "source_file": "Tapirus_pinchaque_portrait.jpg",
+      "license": "CC BY 2.0",
+      "artist": "David Sifry",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tapirus_pinchaque_portrait.jpg"
+    },
+    {
+      "species_id": 94,
+      "name": "Mountain Zebra",
+      "file": "equus_zebra.jpg",
+      "source_file": "Equus_zebra_hartmannae_-_Etosha_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Yathin S Krishnappa",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Equus_zebra_hartmannae_-_Etosha_2015.jpg"
+    },
+    {
+      "species_id": 65,
+      "name": "Nile Crocodile",
+      "file": "crocodylus_niloticus.jpg",
+      "source_file": "NileCrocodile.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Dewet",
+      "page_url": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg"
+    },
+    {
+      "species_id": 124,
+      "name": "Nile Lechwe",
+      "file": "kobus_megaceros.jpg",
+      "source_file": "Voduška_abok_1_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "File:Voduška_abok_1.jpg: Karelj\nderivative work: The0Quester",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Voduška_abok_1_(cropped).jpg"
+    },
+    {
+      "species_id": 71,
+      "name": "Nilgiri Tahr",
+      "file": "nilgiritragus_hylocrius.jpg",
+      "source_file": "Nilgiri_Tahr_at_Eravikulam_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Aveek Bandyopadhyay",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Tahr_at_Eravikulam_National_Park.jpg"
+    },
+    {
+      "species_id": 100,
+      "name": "Northern White-cheeked Gibbon",
+      "file": "nomascus_leucogenys.jpg",
+      "source_file": "Witwanggibbon_M.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Hasekamp at Dutch Wikipedia",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Witwanggibbon_M.jpg"
+    },
+    {
+      "species_id": 67,
+      "name": "Nubian Ibex",
+      "file": "capra_nubiana.jpg",
+      "source_file": "PikiWiki_Israel_38769_Male_Ibex.jpg",
+      "license": "CC BY 2.5",
+      "artist": "netzach farbiash",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_38769_Male_Ibex.jpg"
+    },
+    {
+      "species_id": 24,
+      "name": "Okapi",
+      "file": "okapia_johnstoni.jpg",
+      "source_file": "Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Daniel Jolivet",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+    },
+    {
+      "species_id": 132,
+      "name": "Orinoco Crocodile",
+      "file": "crocodylus_intermedius.jpg",
+      "source_file": "Orinoco_Crocodile.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Chrislorenz9",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Orinoco_Crocodile.jpg"
+    },
+    {
+      "species_id": 169,
+      "name": "Przewalski's Horse",
+      "file": "equus_ferus_przewalskii.jpg",
+      "source_file": "Przewalskis_horse_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Claudia Feh",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg"
+    },
+    {
+      "species_id": 45,
+      "name": "Pygmy Hippopotamus",
+      "file": "choeropsis_liberiensis.jpg",
+      "source_file": "Hexaprotodon_liberiensis_in_Edinburgh_Zoo.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "Bardrock",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hexaprotodon_liberiensis_in_Edinburgh_Zoo.JPG"
+    },
+    {
+      "species_id": 34,
+      "name": "Quokka",
+      "file": "setonix_brachyurus.jpg",
+      "source_file": "Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Christophe95",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg"
+    },
+    {
+      "species_id": 2,
+      "name": "Red Panda",
+      "file": "red_panda.jpg",
+      "source_file": "Red_Panda,_Gentle_Tree-Dweller_of_the_Himalayas.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sunuwargr",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Red_Panda,_Gentle_Tree-Dweller_of_the_Himalayas.jpg"
+    },
+    {
+      "species_id": null,
+      "name": "Red Panda (home background)",
+      "file": "red_panda_background.jpg",
+      "source_file": "Red_Panda,_Gentle_Tree-Dweller_of_the_Himalayas.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sunuwargr",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Red_Panda,_Gentle_Tree-Dweller_of_the_Himalayas.jpg"
+    },
+    {
+      "species_id": 174,
+      "name": "Rüppell's Vulture",
+      "file": "gyps_rueppelli.jpg",
+      "source_file": "Rüppell's_griffon_vulture_(Gyps_rueppelli_rueppelli)_Serengeti.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Charles J. Sharp",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rüppell's_griffon_vulture_(Gyps_rueppelli_rueppelli)_Serengeti.jpg"
+    },
+    {
+      "species_id": 16,
+      "name": "Saiga Antelope",
+      "file": "saiga_antelope.jpg",
+      "source_file": "Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Andrey Giljov",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg"
+    },
+    {
+      "species_id": 170,
+      "name": "Saker Falcon",
+      "file": "falco_cherrug.jpg",
+      "source_file": "Falco_cherrug_(Marek_Szczepanek).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Marek Szczepanek",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Falco_cherrug_(Marek_Szczepanek).jpg"
+    },
+    {
+      "species_id": 66,
+      "name": "Sand Cat",
+      "file": "felis_margarita.jpg",
+      "source_file": "Persian_sand_CAT.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Payman sazesh",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Persian_sand_CAT.jpg"
+    },
+    {
+      "species_id": 89,
+      "name": "Scimitar-horned Oryx",
+      "file": "oryx_dammah.jpg",
+      "source_file": "Oryx dammah 2.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Chrumps",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oryx_dammah_2.jpg"
+    },
+    {
+      "species_id": 38,
+      "name": "Sea Otter",
+      "file": "enhydra_lutris.jpg",
+      "source_file": "Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Marshal Hedin from San Diego",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
+    },
+    {
+      "species_id": 43,
+      "name": "Shoebill",
+      "file": "balaeniceps_rex.jpg",
+      "source_file": "Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Bob Owen",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg"
+    },
+    {
+      "species_id": null,
+      "name": "Short-tailed Chinchilla",
+      "file": "chinchilla_chinchilla.jpg",
+      "source_file": "Chinchilla_brevicaudata.jpg",
+      "license": "Attribution",
+      "artist": "Uploaded by Salix with consent of the author : Jaime E. Jimenez, Laboratorio de Ecología, Universidad de Los Lagos. CHILE [1].",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chinchilla_brevicaudata.jpg"
+    },
+    {
+      "species_id": 151,
+      "name": "Siberian Musk Deer",
+      "file": "moschus_moschiferus.jpg",
+      "source_file": "Moschus_moschiferus_in_Plzen_zoo_(12.02.2011).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Николай Усик / http://paradoxusik.livejournal.com/",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Moschus_moschiferus_in_Plzen_zoo_(12.02.2011).jpg"
+    },
+    {
+      "species_id": 103,
+      "name": "Silvery Gibbon",
+      "file": "hylobates_moloch.jpg",
+      "source_file": "Moloch-20210525-Ctb.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Hamas Fathani",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Moloch-20210525-Ctb.jpg"
+    },
+    {
+      "species_id": 48,
+      "name": "Slender-horned Gazelle",
+      "file": "gazella_leptoceros.jpg",
+      "source_file": "Slender-horned_gazelle_(Cincinnati_Zoo).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "FisherQueen",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Slender-horned_gazelle_(Cincinnati_Zoo).jpg"
+    },
+    {
+      "species_id": 31,
+      "name": "Snow Leopard",
+      "file": "panthera_uncia.jpg",
+      "source_file": "Irbis4.JPG",
+      "license": "Public domain",
+      "artist": "Irbis1983",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+    },
+    {
+      "species_id": 166,
+      "name": "Snowy Albatross",
+      "file": "diomedea_exulans.jpg",
+      "source_file": "Diomedea_exulans_-_SE_Tasmania.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg"
+    },
+    {
+      "species_id": 125,
+      "name": "Soemmerring's Gazelle",
+      "file": "nanger_soemmerringii.jpg",
+      "source_file": "Parc_national_de_Yangudi_Rassa-Gazelle_de_Soemmerring_(2).jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Ji-Elle",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Parc_national_de_Yangudi_Rassa-Gazelle_de_Soemmerring_(2).jpg"
+    },
+    {
+      "species_id": 106,
+      "name": "Southern Muriqui",
+      "file": "brachyteles_arachnoides.jpg",
+      "source_file": "Brachyteles_arachnoides_1.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Leonardo Desordi Lobo",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Brachyteles_arachnoides_1.jpg"
+    },
+    {
+      "species_id": 164,
+      "name": "Southern Rockhopper Penguin",
+      "file": "eudyptes_chrysocome.jpg",
+      "source_file": "Rockhopper_Penguin_on_Saunders_Island_(5586446214).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Liam Quinn from Canada",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rockhopper_Penguin_on_Saunders_Island_(5586446214).jpg"
+    },
+    {
+      "species_id": 73,
+      "name": "Spectacled Bear",
+      "file": "tremarctos_ornatus.jpg",
+      "source_file": "Tremarctos ornatus Maquipucuna.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Santiago Ron",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tremarctos_ornatus_Maquipucuna.jpg"
+    },
+    {
+      "species_id": 4,
+      "name": "Sumatran Orangutan",
+      "file": "sumatran_orangutan.jpg",
+      "source_file": "Sumatra-Orang-Utan_im_Pongoland.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Fiver, der Hellseher",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sumatra-Orang-Utan_im_Pongoland.jpg"
+    },
+    {
+      "species_id": 102,
+      "name": "Sumatran Rhinoceros",
+      "file": "dicerorhinus_sumatrensis.jpg",
+      "source_file": "Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "26Isabella",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG"
+    },
+    {
+      "species_id": 5,
+      "name": "Sumatran Tiger",
+      "file": "sumatran_tiger.jpg",
+      "source_file": "Sumatran_Tiger_Berlin_Tierpark.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Captain Herbert",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sumatran_Tiger_Berlin_Tierpark.jpg"
+    },
+    {
+      "species_id": 52,
+      "name": "Sunda Pangolin",
+      "file": "manis_javanica.jpg",
+      "source_file": "Trenggiling Sunda Sunda Pangolin Manis javanica.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Frendi Apen Irawan",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Trenggiling_Sunda_Sunda_Pangolin_Manis_javanica.jpg"
+    },
+    {
+      "species_id": 149,
+      "name": "Takin",
+      "file": "budorcas_taxicolor.jpg",
+      "source_file": "iNaturalist observation 32698100",
       "license": "CC BY 4.0",
-      "artist": "(c) Luciano Massa, some rights reserved (CC BY)",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Andean_Flamingo,_Salta,_AR_imported_from_iNaturalist_photo_171995487.jpg"
+      "artist": "(c) Sheelagh Halsey, some rights reserved (CC BY)",
+      "page_url": "https://www.inaturalist.org/observations/32698100"
+    },
+    {
+      "species_id": 99,
+      "name": "Tapanuli Orangutan",
+      "file": "pongo_tapanuliensis.jpg",
+      "source_file": "Pongo_tapanuliensis.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Tim Laman",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pongo_tapanuliensis.jpg"
+    },
+    {
+      "species_id": 153,
+      "name": "Taruca",
+      "file": "hippocamelus_antisensis.jpg",
+      "source_file": "Hippocamelus_antisensis_351148860.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Sebastián Saiter V.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hippocamelus_antisensis_351148860.jpg"
+    },
+    {
+      "species_id": 76,
+      "name": "Urial",
+      "file": "ovis_vignei.jpg",
+      "source_file": "Ovis_vignei_bochariensis.jpg",
+      "license": "CC BY 2.0",
+      "artist": "jonsson (No real name given)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ovis_vignei_bochariensis.jpg"
+    },
+    {
+      "species_id": 104,
+      "name": "Variegated Spider Monkey",
+      "file": "ateles_hybridus.jpg",
+      "source_file": "Ateles hybridus from Venezuela 2.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Wilfredor",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ateles_hybridus_from_Venezuela_2.jpg"
+    },
+    {
+      "species_id": 177,
+      "name": "Volcano Rabbit",
+      "file": "romerolagus_diazi.jpg",
+      "source_file": "Romerolagus diazi 2018 (cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ProtoplasmaKid",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Romerolagus_diazi_2018_(cropped).jpg"
+    },
+    {
+      "species_id": 69,
+      "name": "Walia Ibex",
+      "file": "capra_walie.jpg",
+      "source_file": "Walia_ibex_3.jpg",
+      "license": "CC0",
+      "artist": "Leonard A. Floyd",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Walia_ibex_3.jpg"
+    },
+    {
+      "species_id": 40,
+      "name": "Walrus",
+      "file": "odobenus_rosmarus.jpg",
+      "source_file": "Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Nixette",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+    },
+    {
+      "species_id": 167,
+      "name": "Waved Albatross",
+      "file": "phoebastria_irrorata.jpg",
+      "source_file": "Waved Albatross, walking, Española island, July 18, 2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "E bailey",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Waved_Albatross,_walking,_Espa%C3%B1ola_island,_July_18,_2025.jpg"
+    },
+    {
+      "species_id": 70,
+      "name": "West Caucasian Tur",
+      "file": "capra_caucasica.jpg",
+      "source_file": "Capra_Caucasica.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Lion Key",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Capra_Caucasica.jpg"
+    },
+    {
+      "species_id": 163,
+      "name": "West Indian Manatee",
+      "file": "trichechus_manatus.jpg",
+      "source_file": "Trichechus manatus, NOAA.jpg",
+      "license": "Public domain",
+      "artist": "NOAA",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Trichechus_manatus,_NOAA.jpg"
+    },
+    {
+      "species_id": 51,
+      "name": "Western Lowland Gorilla",
+      "file": "gorilla_gorilla.jpg",
+      "source_file": "Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Jackhynes",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Western_lowland_gorilla_(Gorilla_gorilla_gorilla)_closeup_eating.jpg"
+    },
+    {
+      "species_id": 10,
+      "name": "Whale Shark",
+      "file": "whale_shark.jpg",
+      "source_file": "Similan_Dive_Center_-_great_whale_shark.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Abe Khao Lak",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+    },
+    {
+      "species_id": 46,
+      "name": "Wild Camel",
+      "file": "camelus_ferus.jpg",
+      "source_file": "Wild_Bactrian_camel_on_road_east_of_Yarkand.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "John Hill",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Wild_Bactrian_camel_on_road_east_of_Yarkand.jpg"
+    },
+    {
+      "species_id": 96,
+      "name": "Wild Yak",
+      "file": "bos_mutus.jpg",
+      "source_file": "inaturalist_93028466.jpg",
+      "license": "CC BY-NC",
+      "artist": "Phil Benstead",
+      "page_url": "https://www.inaturalist.org/observations/93028466"
+    },
+    {
+      "species_id": 159,
+      "name": "Yellow-eyed Penguin",
+      "file": "megadyptes_antipodes.jpg",
+      "source_file": "Pingüino de ojo amarillo (Megadyptes antipodes).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Krzysztof Belczyński",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_ojo_amarillo_(Megadyptes_antipodes).jpg"
     }
   ]
 }

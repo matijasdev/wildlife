@@ -137,9 +137,10 @@ pytest
 ```
 
 The test suite covers scoring, level boundaries, conservation ranking,
-population formatting, daily streaks/calendar helpers and achievement-to-sticker
-mapping. The tests are unit-level and do not require a running database. CI runs
-the same command through `.github/workflows/tests.yml`.
+population formatting, daily streaks/calendar helpers, achievement-to-sticker
+mapping and image attribution coverage. The tests are unit-level and do not
+require a running database. CI runs the same command through
+`.github/workflows/tests.yml`.
 
 ## Data and licensing
 
