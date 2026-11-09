@@ -7,6 +7,19 @@ journal of species, achievements, badges and biome progress as they play.
 The project is built as a server-rendered Flask application with PostgreSQL,
 SQLAlchemy Core and custom CSS.
 
+
+## About this project and AI use
+
+This is the **AI-collaboration project** in my portfolio. My other projects
+are conventionally hand-built. Here, I owned the product direction, constraints
+and review loop; the implementation, tests and documentation were produced with
+AI assistance under my direction.
+
+I did not write the application code myself. See
+[docs/ai-collaboration.md](docs/ai-collaboration.md) for an honest account of
+the division of labour, the review process, verification and current
+limitations.
+
 ## Screenshots
 
 | Home | Game |
